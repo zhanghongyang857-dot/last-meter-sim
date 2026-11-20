@@ -111,4 +111,10 @@ def park():
     exp_nav.run(robot, io, "park")
 
 
-{"teleop": teleop, "smoke": smoke, "b1": b1, "b2": b2, "vision": vision, "nav": nav, "park": park}[mode]()
+def avoid():
+    from lastmeter import exp_nav
+    exp_nav.run(robot, io, "avoid")
+
+
+{"teleop": teleop, "smoke": smoke, "b1": b1, "b2": b2, "vision": vision, "nav": nav, "park": park,
+ "avoid": avoid}[mode]()

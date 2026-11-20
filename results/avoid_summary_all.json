@@ -1,0 +1,4113 @@
+{
+  "static": [
+    {
+      "pickup": 0,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025173241674457,
+            -2.10760693461022,
+            -1.5508321351967513
+          ],
+          "estimate": [
+            -2.3021705241574977,
+            -2.108398831911083,
+            -1.5482405633165266
+          ],
+          "centre_error_cm": 4.2467739686804205,
+          "heading_error_deg": 1.1440743791139836,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08645065540607226,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_0",
+          "truth": [
+            -1.9958255783047931,
+            1.961877143680711,
+            1.546601409631672
+          ],
+          "estimate": [
+            -1.9952892100715558,
+            1.9618206847686133,
+            1.5481558115129939
+          ],
+          "centre_error_cm": 3.835072320609572,
+          "heading_error_deg": 1.3864770982711028,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.05393315217761609,
+          "time": 26.096,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.4137726785472644,
+            -0.6074338615510069,
+            -0.02396669898076696
+          ],
+          "estimate": [
+            3.4135535144170475,
+            -0.6082490098228558,
+            -0.02247505497280873
+          ],
+          "centre_error_cm": 3.6982172964813578,
+          "heading_error_deg": 1.3731907004584267,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08440969263491187,
+          "time": 63.664,
+          "arrived": true
+        }
+      ],
+      "duration_s": 63.04,
+      "stop_events": 10,
+      "replans": 0,
+      "events": [
+        {
+          "t": 33.456,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.4209302051569574
+        },
+        {
+          "t": 33.616,
+          "event": "RESUME",
+          "waited": 0.1599999999999966
+        },
+        {
+          "t": 34.176,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.243903470810395
+        },
+        {
+          "t": 34.256,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 46.256,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2661828692034597
+        },
+        {
+          "t": 47.456,
+          "event": "RESUME",
+          "waited": 1.2000000000000028
+        },
+        {
+          "t": 47.536,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26042148625486805
+        },
+        {
+          "t": 49.568,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2664519253815013
+        },
+        {
+          "t": 51.6,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26037060386661026
+        },
+        {
+          "t": 53.632,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26067744791356595
+        },
+        {
+          "t": 55.664,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26156537431289206
+        },
+        {
+          "t": 57.696,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26351796439682085
+        },
+        {
+          "t": 59.728,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2599706118296592
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.2511246193967426,
+        "min_clearance_to": "OBS_1",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_00"
+    },
+    {
+      "pickup": 2,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025555367991632,
+            -2.1074789236067564,
+            -1.550931504851141
+          ],
+          "estimate": [
+            -2.3020091233084377,
+            -2.10810963306219,
+            -1.5485493697520543
+          ],
+          "centre_error_cm": 4.259780165656359,
+          "heading_error_deg": 1.1383809173057722,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08344831454381395,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_2",
+          "truth": [
+            2.0342288792884116,
+            1.9904437904070789,
+            1.5460956132697101
+          ],
+          "estimate": [
+            2.0340898525499793,
+            1.990244334725316,
+            1.5475569257096553
+          ],
+          "centre_error_cm": 3.5537829409299717,
+          "heading_error_deg": 1.4154570951046042,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.024312754468916665,
+          "time": 37.888,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.430744686095409,
+            -0.5995737169443721,
+            -0.024534042545607145
+          ],
+          "estimate": [
+            3.4310537222860473,
+            -0.6003651305883971,
+            -0.023104500770977848
+          ],
+          "centre_error_cm": 1.9260031952409926,
+          "heading_error_deg": 1.405697092257685,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08496110422264425,
+          "time": 52.144,
+          "arrived": true
+        }
+      ],
+      "duration_s": 51.52,
+      "stop_events": 4,
+      "replans": 1,
+      "events": [
+        {
+          "t": 10.336,
+          "event": "REPLAN"
+        },
+        {
+          "t": 22.976,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.1030138093903745
+        },
+        {
+          "t": 23.056,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 23.616,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.9181866498986824
+        },
+        {
+          "t": 23.696,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 23.776,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.8880709502555857
+        },
+        {
+          "t": 23.856,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 24.416,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.6867261242642428
+        },
+        {
+          "t": 24.496000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.2397344053129099,
+        "min_clearance_to": "OBS_1",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_01"
+    },
+    {
+      "pickup": 1,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.302512338386229,
+            -2.1075687765105777,
+            -1.5508520361205411
+          ],
+          "estimate": [
+            -2.3021436276915552,
+            -2.108315600532585,
+            -1.5483559479185747
+          ],
+          "centre_error_cm": 4.250553576860564,
+          "heading_error_deg": 1.1429341401724173,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08328827625867395,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_1",
+          "truth": [
+            0.005015885287129027,
+            1.973787182613875,
+            1.5469196069950566
+          ],
+          "estimate": [
+            0.005261378281509502,
+            1.973853950760651,
+            1.5486083366395245
+          ],
+          "centre_error_cm": 2.668840385882921,
+          "heading_error_deg": 1.3682457322969892,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.02544106831754034,
+          "time": 30.496000000000002,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.419332265718261,
+            -0.6086631230517129,
+            -0.022769909537431875
+          ],
+          "estimate": [
+            3.4193877220508573,
+            -0.6092812459571959,
+            -0.020997454305786735
+          ],
+          "centre_error_cm": 3.186784628719802,
+          "heading_error_deg": 1.304619716389526,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.06206056164004657,
+          "time": 60.672000000000004,
+          "arrived": true
+        }
+      ],
+      "duration_s": 60.048,
+      "stop_events": 8,
+      "replans": 19,
+      "events": [
+        {
+          "t": 18.416,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.8142934227779297
+        },
+        {
+          "t": 18.576,
+          "event": "RESUME",
+          "waited": 0.16000000000000014
+        },
+        {
+          "t": 30.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 32.976,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.936,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.096000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.776,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.416000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.496,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.216,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.696,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.776,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.856,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.936,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.256,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.336,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.656,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.296,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 43.296,
+          "event": "REPLAN"
+        },
+        {
+          "t": 45.456,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2690535512785227
+        },
+        {
+          "t": 46.016,
+          "event": "RESUME",
+          "waited": 0.5599999999999952
+        },
+        {
+          "t": 46.096000000000004,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.265509917129376
+        },
+        {
+          "t": 48.128,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26005239522532286
+        },
+        {
+          "t": 50.160000000000004,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.25658118320120116
+        },
+        {
+          "t": 52.192,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26030835688402076
+        },
+        {
+          "t": 54.224000000000004,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2612879332581657
+        },
+        {
+          "t": 56.256,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2614346398395385
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.2171982897832659,
+        "min_clearance_to": "OBS_0",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_02"
+    },
+    {
+      "pickup": 0,
+      "dropoff": 0,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.302573689853608,
+            -2.10764582339288,
+            -1.5508419502461097
+          ],
+          "estimate": [
+            -2.302155826914756,
+            -2.1083633521933987,
+            -1.548406475682948
+          ],
+          "centre_error_cm": 4.243230085123456,
+          "heading_error_deg": 1.1435120182100234,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08303354835486634,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_0",
+          "truth": [
+            -1.9958585681236098,
+            1.9618742027624914,
+            1.5470100116197845
+          ],
+          "estimate": [
+            -1.995610231197306,
+            1.9621070152177404,
+            1.548736083144289
+          ],
+          "centre_error_cm": 3.8350070051857816,
+          "heading_error_deg": 1.3630659288516311,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.0340401040370198,
+          "time": 26.080000000000002,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_0",
+          "truth": [
+            3.4124062469839997,
+            0.9890403129372028,
+            -0.02345553631153533
+          ],
+          "estimate": [
+            3.4124722242886247,
+            0.9886609926935823,
+            -0.02196898350749024
+          ],
+          "centre_error_cm": 3.915871558596483,
+          "heading_error_deg": 1.3439032368668289,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.038501539182987966,
+          "time": 45.296,
+          "arrived": true
+        }
+      ],
+      "duration_s": 44.672,
+      "stop_events": 0,
+      "replans": 3,
+      "events": [
+        {
+          "t": 26.336000000000002,
+          "event": "REPLAN"
+        },
+        {
+          "t": 26.416,
+          "event": "REPLAN"
+        },
+        {
+          "t": 26.576,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.8201787095714689,
+        "min_clearance_to": "OBS_1",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_03"
+    },
+    {
+      "pickup": 1,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3024793320192236,
+            -2.107553196905886,
+            -1.5508715714408472
+          ],
+          "estimate": [
+            -2.302003602190648,
+            -2.1081862294677696,
+            -1.5485363273541788
+          ],
+          "centre_error_cm": 4.251915074612877,
+          "heading_error_deg": 1.1418148487674304,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.07918643155246723,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_1",
+          "truth": [
+            0.02016949116423209,
+            1.9675406236788993,
+            1.5475635326353432
+          ],
+          "estimate": [
+            0.020755786278157048,
+            1.9673779373013054,
+            1.5493040685857145
+          ],
+          "centre_error_cm": 3.821543516668195,
+          "heading_error_deg": 1.3313515107883211,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.06084478762119996,
+          "time": 28.512,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.418739152078138,
+            -0.6088556158944906,
+            -0.024931090050367134
+          ],
+          "estimate": [
+            3.4183333737636232,
+            -0.6094352984364919,
+            -0.0234818170261578
+          ],
+          "centre_error_cm": 3.2490960984011314,
+          "heading_error_deg": 1.4284462385466394,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.07075930257087404,
+          "time": 60.24,
+          "arrived": true
+        }
+      ],
+      "duration_s": 59.616,
+      "stop_events": 8,
+      "replans": 9,
+      "events": [
+        {
+          "t": 30.656000000000002,
+          "event": "REPLAN"
+        },
+        {
+          "t": 31.136,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.856,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.136,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.296,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.536,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.856,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.256,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.416000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 43.536,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2689156951468915
+        },
+        {
+          "t": 43.616,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 43.696,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26673995530270833
+        },
+        {
+          "t": 45.728,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.260302571272361
+        },
+        {
+          "t": 47.76,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.25864075763758576
+        },
+        {
+          "t": 49.792,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2612323500604343
+        },
+        {
+          "t": 51.824,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2605321877351081
+        },
+        {
+          "t": 53.856,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.25686369668483766
+        },
+        {
+          "t": 55.888,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2581810597968688
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.2811290436226977,
+        "min_clearance_to": "OBS_0",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_04"
+    },
+    {
+      "pickup": 0,
+      "dropoff": 0,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025359415116387,
+            -2.1076190105650934,
+            -1.5508344127813656
+          ],
+          "estimate": [
+            -2.3021934372490063,
+            -2.108356828959833,
+            -1.548356199547273
+          ],
+          "centre_error_cm": 4.245679291741325,
+          "heading_error_deg": 1.1439438831281037,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08134403195916426,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_0",
+          "truth": [
+            -1.9958793785296933,
+            1.9618367323500836,
+            1.5463739346180247
+          ],
+          "estimate": [
+            -1.995563438684509,
+            1.9620627212908004,
+            1.5478175872997355
+          ],
+          "centre_error_cm": 3.8385081985332636,
+          "heading_error_deg": 1.3995104564977983,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.03884443166033541,
+          "time": 26.080000000000002,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_0",
+          "truth": [
+            3.4129056020512123,
+            0.9888704576972129,
+            -0.023994662808117316
+          ],
+          "estimate": [
+            3.413055131896904,
+            0.9883709381655221,
+            -0.02232841217273684
+          ],
+          "centre_error_cm": 3.8728039855543495,
+          "heading_error_deg": 1.3747929097446485,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.05214201159268716,
+          "time": 45.136,
+          "arrived": true
+        }
+      ],
+      "duration_s": 44.512,
+      "stop_events": 0,
+      "replans": 11,
+      "events": [
+        {
+          "t": 28.016000000000002,
+          "event": "REPLAN"
+        },
+        {
+          "t": 31.216,
+          "event": "REPLAN"
+        },
+        {
+          "t": 31.296,
+          "event": "REPLAN"
+        },
+        {
+          "t": 31.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 31.696,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.496,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.576,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.976,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.056,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.256,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.7446012388678083,
+        "min_clearance_to": "OBS_0",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_05"
+    },
+    {
+      "pickup": 0,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025213201287107,
+            -2.1076711055183175,
+            -1.550838425678781
+          ],
+          "estimate": [
+            -2.3023213164007084,
+            -2.1083405955671983,
+            -1.5486583949615
+          ],
+          "centre_error_cm": 4.240391919661255,
+          "heading_error_deg": 1.1437139610425653,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.06987262817193135,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_0",
+          "truth": [
+            -1.995893012225201,
+            1.9617892271770867,
+            1.5468617906329323
+          ],
+          "estimate": [
+            -1.9952770658411199,
+            1.9617219614725205,
+            1.548392032831166
+          ],
+          "centre_error_cm": 3.843085359846484,
+          "heading_error_deg": 1.3715583658335255,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.061960844335225675,
+          "time": 26.080000000000002,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.4171038318929576,
+            -0.6096819040523951,
+            -0.023570350397361602
+          ],
+          "estimate": [
+            3.4170314725504953,
+            -0.6108163314619682,
+            -0.02221405442726297
+          ],
+          "centre_error_cm": 3.429135666908774,
+          "heading_error_deg": 1.3504815994133261,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.11367327839173182,
+          "time": 74.44800000000001,
+          "arrived": true
+        }
+      ],
+      "duration_s": 73.824,
+      "stop_events": 18,
+      "replans": 15,
+      "events": [
+        {
+          "t": 31.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 32.096000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 32.176,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.224348164345531
+        },
+        {
+          "t": 32.256,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 32.736000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 32.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.296,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.616,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.632,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 3.818220059572086
+        },
+        {
+          "t": 33.696,
+          "event": "RESUME",
+          "waited": 0.06400000000000006
+        },
+        {
+          "t": 33.776,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 3.818765209716825
+        },
+        {
+          "t": 33.856,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.872,
+          "event": "RESUME",
+          "waited": 0.09599999999999653
+        },
+        {
+          "t": 33.936,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.256,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.416000000000004,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 3.842611485114384
+        },
+        {
+          "t": 34.496,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 34.576,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.592,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": Infinity
+        },
+        {
+          "t": 34.656,
+          "event": "RESUME",
+          "waited": 0.06400000000000006
+        },
+        {
+          "t": 34.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.976,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.016,
+          "event": "REPLAN"
+        },
+        {
+          "t": 45.856,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2661408180873719
+        },
+        {
+          "t": 47.888,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2623214914553862
+        },
+        {
+          "t": 49.92,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26212432203817004
+        },
+        {
+          "t": 51.952,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26903725966191294
+        },
+        {
+          "t": 53.984,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2613401453074682
+        },
+        {
+          "t": 56.016,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2653131206268252
+        },
+        {
+          "t": 58.048,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2631711881156724
+        },
+        {
+          "t": 60.08,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2644034880714021
+        },
+        {
+          "t": 62.112,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.25824087888885106
+        },
+        {
+          "t": 64.144,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2565041622459805
+        },
+        {
+          "t": 66.176,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.25597638015376734
+        },
+        {
+          "t": 68.208,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2530635313120605
+        },
+        {
+          "t": 70.24,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2569465032517182
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.20079600768225453,
+        "min_clearance_to": "OBS_1",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_06"
+    },
+    {
+      "pickup": 0,
+      "dropoff": 0,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025733015142205,
+            -2.1075309809388885,
+            -1.550834784415047
+          ],
+          "estimate": [
+            -2.302361853676249,
+            -2.108150489546402,
+            -1.5487164671435225
+          ],
+          "centre_error_cm": 4.2546908944083555,
+          "heading_error_deg": 1.1439225900866226,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.06545999564359127,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_0",
+          "truth": [
+            -1.99568057333108,
+            1.9625117743225096,
+            1.5477193865619787
+          ],
+          "estimate": [
+            -1.9957694520530465,
+            1.9625764761666176,
+            1.5489765723054427
+          ],
+          "centre_error_cm": 3.773624929950816,
+          "heading_error_deg": 1.3224217385715638,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.010993523479465342,
+          "time": 26.128,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_0",
+          "truth": [
+            3.4137082535574352,
+            0.9879788941710308,
+            -0.02391843085337102
+          ],
+          "estimate": [
+            3.4135914649579617,
+            0.9873721190728391,
+            -0.022409140420573435
+          ],
+          "centre_error_cm": 3.8230849391593464,
+          "heading_error_deg": 1.3704251404736425,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.061791228888295635,
+          "time": 45.248,
+          "arrived": true
+        }
+      ],
+      "duration_s": 44.624,
+      "stop_events": 0,
+      "replans": 26,
+      "events": [
+        {
+          "t": 26.176000000000002,
+          "event": "REPLAN"
+        },
+        {
+          "t": 26.416,
+          "event": "REPLAN"
+        },
+        {
+          "t": 29.216,
+          "event": "REPLAN"
+        },
+        {
+          "t": 30.576,
+          "event": "REPLAN"
+        },
+        {
+          "t": 30.656000000000002,
+          "event": "REPLAN"
+        },
+        {
+          "t": 30.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 30.976,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.696,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.736000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.136,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.616,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.776,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.856,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.936,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.016,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.496,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.576,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.656,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.056,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.096000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.736000000000004,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.5439948073410864,
+        "min_clearance_to": "OBS_0",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_07"
+    },
+    {
+      "pickup": 2,
+      "dropoff": 0,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025607533442116,
+            -2.107645721795365,
+            -1.5508671810750898
+          ],
+          "estimate": [
+            -2.3023008468419954,
+            -2.1082966913216774,
+            -1.548639841285009
+          ],
+          "centre_error_cm": 4.24316195769794,
+          "heading_error_deg": 1.1420663981958348,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.07009370257602486,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_2",
+          "truth": [
+            1.9987064605924232,
+            1.9707206982757755,
+            1.5468953081252979
+          ],
+          "estimate": [
+            1.9987998631459214,
+            1.9710535366580957,
+            1.548917144579153
+          ],
+          "centre_error_cm": 2.9307861635696533,
+          "heading_error_deg": 1.369637954981116,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.034569556801546636,
+          "time": 35.472,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_0",
+          "truth": [
+            3.4130344574041227,
+            0.9851982607159334,
+            -0.023412571339736815
+          ],
+          "estimate": [
+            3.4130157015768003,
+            0.9845053504644835,
+            -0.022164564390706597
+          ],
+          "centre_error_cm": 3.9818875238272518,
+          "heading_error_deg": 1.3414415253158725,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.06931640481321287,
+          "time": 62.032000000000004,
+          "arrived": true
+        }
+      ],
+      "duration_s": 61.408,
+      "stop_events": 19,
+      "replans": 1,
+      "events": [
+        {
+          "t": 17.616,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 3.558213469673443
+        },
+        {
+          "t": 17.776,
+          "event": "RESUME",
+          "waited": 0.16000000000000014
+        },
+        {
+          "t": 18.256,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 3.370777343230986
+        },
+        {
+          "t": 18.336000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 18.416,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": Infinity
+        },
+        {
+          "t": 18.496,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 24.656,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.8162547534427032
+        },
+        {
+          "t": 24.736,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 24.816,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.8064599671055919
+        },
+        {
+          "t": 24.896,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 25.296,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.650898921824947
+        },
+        {
+          "t": 25.376,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 25.456,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.6387444372849
+        },
+        {
+          "t": 25.536,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 25.936,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.4877679158421258
+        },
+        {
+          "t": 26.016000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 26.096,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.4687235232249536
+        },
+        {
+          "t": 26.176000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 40.576,
+          "event": "REPLAN"
+        },
+        {
+          "t": 43.136,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2737385741400564
+        },
+        {
+          "t": 43.216,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 43.296,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26752605584459077
+        },
+        {
+          "t": 43.616,
+          "event": "RESUME",
+          "waited": 0.3200000000000003
+        },
+        {
+          "t": 43.696,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26777862308086975
+        },
+        {
+          "t": 45.728,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2623838934097166
+        },
+        {
+          "t": 47.76,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26068876085065074
+        },
+        {
+          "t": 49.792,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2668027658640344
+        },
+        {
+          "t": 51.824,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2624070358563557
+        },
+        {
+          "t": 53.856,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2588486263993618
+        },
+        {
+          "t": 55.888,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26000662690451426
+        },
+        {
+          "t": 57.92,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.25852540700511906
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.2031828863639431,
+        "min_clearance_to": "OBS_2",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_08"
+    },
+    {
+      "pickup": 0,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.302551419768647,
+            -2.107548963176349,
+            -1.5509151916428772
+          ],
+          "estimate": [
+            -2.30212937553986,
+            -2.108234703163585,
+            -1.5486439084954298
+          ],
+          "centre_error_cm": 4.252764124941355,
+          "heading_error_deg": 1.139315595289605,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08052084581940908,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_0",
+          "truth": [
+            -1.9960019947311396,
+            1.9618649412173257,
+            1.5460976283418078
+          ],
+          "estimate": [
+            -1.995585597513003,
+            1.9620474364621912,
+            1.5475173393875201
+          ],
+          "centre_error_cm": 3.8344057616374676,
+          "heading_error_deg": 1.4153416399779954,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.04546329922810119,
+          "time": 26.080000000000002,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.414591319524474,
+            -0.6077023244883596,
+            -0.02393236577485289
+          ],
+          "estimate": [
+            3.414231328037972,
+            -0.6081968753824067,
+            -0.022234523102705683
+          ],
+          "centre_error_cm": 3.6236727991664517,
+          "heading_error_deg": 1.3712235526624101,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.06116980114050754,
+          "time": 66.256,
+          "arrived": true
+        }
+      ],
+      "duration_s": 65.632,
+      "stop_events": 11,
+      "replans": 13,
+      "events": [
+        {
+          "t": 26.176000000000002,
+          "event": "REPLAN"
+        },
+        {
+          "t": 27.616,
+          "event": "REPLAN"
+        },
+        {
+          "t": 31.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 32.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 32.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.136,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.322426916773165
+        },
+        {
+          "t": 33.376,
+          "event": "RESUME",
+          "waited": 0.23999999999999488
+        },
+        {
+          "t": 33.856,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.936,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.282552424684655
+        },
+        {
+          "t": 34.096000000000004,
+          "event": "RESUME",
+          "waited": 0.1600000000000037
+        },
+        {
+          "t": 34.176,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.336,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.536,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.616,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.696,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.776,
+          "event": "REPLAN"
+        },
+        {
+          "t": 46.176,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2710299734171111
+        },
+        {
+          "t": 47.936,
+          "event": "RESUME",
+          "waited": 1.759999999999998
+        },
+        {
+          "t": 48.016,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26657518996309326
+        },
+        {
+          "t": 50.048,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2668263212587505
+        },
+        {
+          "t": 52.08,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2593459191270836
+        },
+        {
+          "t": 54.112,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26796734320402604
+        },
+        {
+          "t": 56.144,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2614468190773718
+        },
+        {
+          "t": 58.176,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.25970001486058003
+        },
+        {
+          "t": 60.208,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2597327918383675
+        },
+        {
+          "t": 62.24,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2568287763858912
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.17142454683708264,
+        "min_clearance_to": "OBS_2",
+        "mover_started_at": null
+      },
+      "tag": "avoid_static_09"
+    }
+  ],
+  "moving": [
+    {
+      "pickup": 2,
+      "dropoff": 0,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3024775808093327,
+            -2.1075172017883834,
+            -1.5508775046747718
+          ],
+          "estimate": [
+            -2.302143632918601,
+            -2.1083959273431345,
+            -1.548227229525619
+          ],
+          "centre_error_cm": 4.255498267601221,
+          "heading_error_deg": 1.1414748995046862,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.09400424428166629,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_2",
+          "truth": [
+            1.9991260128972899,
+            1.9824138527310315,
+            1.5467853155507814
+          ],
+          "estimate": [
+            1.999776508725815,
+            1.982294644433214,
+            1.5486846709324367
+          ],
+          "centre_error_cm": 1.7607851351642834,
+          "heading_error_deg": 1.3759400652786637,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.06613285425544717,
+          "time": 36.352000000000004,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_0",
+          "truth": [
+            3.413562971471482,
+            0.9862847771845715,
+            -0.025139955597393304
+          ],
+          "estimate": [
+            3.4134985142572334,
+            0.9867051611276307,
+            -0.023234965547312636
+          ],
+          "centre_error_cm": 3.8932818866155685,
+          "heading_error_deg": 1.4404133528769354,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.04252968281691253,
+          "time": 64.608,
+          "arrived": true
+        }
+      ],
+      "duration_s": 63.983999999999995,
+      "stop_events": 16,
+      "replans": 5,
+      "events": [
+        {
+          "t": 13.744,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.4728779636293818
+        },
+        {
+          "t": 16.336000000000002,
+          "event": "RESUME",
+          "waited": 2.5920000000000023
+        },
+        {
+          "t": 25.776,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.0062147481199446
+        },
+        {
+          "t": 25.856,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 26.256,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.8696212949183626
+        },
+        {
+          "t": 26.336000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 26.416,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.8506071202290943
+        },
+        {
+          "t": 26.496000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 27.056,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.6429777760161497
+        },
+        {
+          "t": 27.136,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 27.216,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.628347412823918
+        },
+        {
+          "t": 27.296,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 27.856,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.4210384033470662
+        },
+        {
+          "t": 27.936,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 36.576,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.656,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.616,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.576,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 44.176,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2704826477368032
+        },
+        {
+          "t": 46.208,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2667048605119877
+        },
+        {
+          "t": 48.24,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26878029421414606
+        },
+        {
+          "t": 50.272,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2654061488707149
+        },
+        {
+          "t": 52.304,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26101285841809174
+        },
+        {
+          "t": 54.336,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26166389470155693
+        },
+        {
+          "t": 56.368,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2611079594097493
+        },
+        {
+          "t": 58.4,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26099698367607593
+        },
+        {
+          "t": 60.432,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.25323146617648495
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.18971061261662747,
+        "min_clearance_to": "OBS_0",
+        "mover_started_at": 12.896
+      },
+      "mover_speed": 0.38482837645627344,
+      "tag": "avoid_moving_00"
+    },
+    {
+      "pickup": 2,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025279504644565,
+            -2.1075411244643805,
+            -1.550872525828842
+          ],
+          "estimate": [
+            -2.3021343060512756,
+            -2.108327368388845,
+            -1.5483725422514665
+          ],
+          "centre_error_cm": 4.2534064528328,
+          "heading_error_deg": 1.1417601663633072,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08792812023383954,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_2",
+          "truth": [
+            2.0007802988259447,
+            1.9750500744064983,
+            1.5466437351902333
+          ],
+          "estimate": [
+            2.000601199216886,
+            1.9752792514553388,
+            1.5486187984741488
+          ],
+          "centre_error_cm": 2.496212437632349,
+          "heading_error_deg": 1.3840520224000181,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.029085871085485656,
+          "time": 40.0,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.4301631590992696,
+            -0.5989158899896527,
+            -0.023475200888117987
+          ],
+          "estimate": [
+            3.429998558606114,
+            -0.5996200805527888,
+            -0.021995273627595423
+          ],
+          "centre_error_cm": 1.986644284806498,
+          "heading_error_deg": 1.3450299341109262,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.07231719515834009,
+          "time": 54.304,
+          "arrived": true
+        }
+      ],
+      "duration_s": 53.68,
+      "stop_events": 5,
+      "replans": 1,
+      "events": [
+        {
+          "t": 14.416,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.659489261685167
+        },
+        {
+          "t": 20.736,
+          "event": "RESUME",
+          "waited": 6.32
+        },
+        {
+          "t": 28.976,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.2098126815768
+        },
+        {
+          "t": 29.056,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 29.616,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.0030566363630964
+        },
+        {
+          "t": 29.696,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 29.776,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.976332242189332
+        },
+        {
+          "t": 29.856,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 30.416,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.787907624973451
+        },
+        {
+          "t": 30.496000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 42.656,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.19602919215809544,
+        "min_clearance_to": "OBS_1",
+        "mover_started_at": 12.656
+      },
+      "mover_speed": 0.2978968869671476,
+      "tag": "avoid_moving_01"
+    },
+    {
+      "pickup": 1,
+      "dropoff": 0,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.302597593905937,
+            -2.107617874915592,
+            -1.5508479269432793
+          ],
+          "estimate": [
+            -2.3022440132674107,
+            -2.1084677314980067,
+            -1.5482324994013483
+          ],
+          "centre_error_cm": 4.246165353316536,
+          "heading_error_deg": 1.1431695786867764,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.09204756806208875,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_1",
+          "truth": [
+            0.020183384730583676,
+            1.9676137611075843,
+            1.547545441798113
+          ],
+          "estimate": [
+            0.02056434115508848,
+            1.9676571624994164,
+            1.5493437912340142
+          ],
+          "centre_error_cm": 3.8160679878369232,
+          "heading_error_deg": 1.3323880394094603,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.03834207586769925,
+          "time": 32.672000000000004,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_0",
+          "truth": [
+            3.4141576937929177,
+            0.9825541400937244,
+            -0.023478150126866756
+          ],
+          "estimate": [
+            3.4141700115756666,
+            0.9821152242715993,
+            -0.022251027628839206
+          ],
+          "centre_error_cm": 3.9862625880787865,
+          "heading_error_deg": 1.3451989130440074,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.04390886319226184,
+          "time": 46.944,
+          "arrived": true
+        }
+      ],
+      "duration_s": 46.32,
+      "stop_events": 2,
+      "replans": 20,
+      "events": [
+        {
+          "t": 14.256,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.226321875791934
+        },
+        {
+          "t": 18.416,
+          "event": "RESUME",
+          "waited": 4.16
+        },
+        {
+          "t": 33.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.536,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.616,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.696,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.776,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.536,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.616,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.976,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.536,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.696,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.976,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 45.136,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.27471195065618825
+        },
+        {
+          "t": 45.216,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.7210415643144403,
+        "min_clearance_to": "MOVER",
+        "mover_started_at": 13.312000000000001
+      },
+      "mover_speed": 0.29801611006972145,
+      "tag": "avoid_moving_02"
+    },
+    {
+      "pickup": 1,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.302530094908692,
+            -2.1075884516064103,
+            -1.5508704249837937
+          ],
+          "estimate": [
+            -2.3021496968658037,
+            -2.1082648205349384,
+            -1.548518004123704
+          ],
+          "centre_error_cm": 4.248694878887851,
+          "heading_error_deg": 1.1418805359180024,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.07760010299680167,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_1",
+          "truth": [
+            0.02034069026334946,
+            1.9678671497796523,
+            1.5475725193911443
+          ],
+          "estimate": [
+            0.02093609668251907,
+            1.967660684745125,
+            1.5490406246956163
+          ],
+          "centre_error_cm": 3.8029774436260078,
+          "heading_error_deg": 1.330836607609392,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.0630187761282875,
+          "time": 35.184,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.4204376875621367,
+            -0.6051926688008837,
+            -0.02284641382994122
+          ],
+          "estimate": [
+            3.420556890666563,
+            -0.605335542879863,
+            -0.021278339027478225
+          ],
+          "centre_error_cm": 3.0014898399786856,
+          "heading_error_deg": 1.309003089464954,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.018607090731509325,
+          "time": 55.168,
+          "arrived": true
+        }
+      ],
+      "duration_s": 54.544000000000004,
+      "stop_events": 23,
+      "replans": 18,
+      "events": [
+        {
+          "t": 12.736,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.220940668425588
+        },
+        {
+          "t": 12.896,
+          "event": "RESUME",
+          "waited": 0.16000000000000014
+        },
+        {
+          "t": 12.912,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.184792460434837
+        },
+        {
+          "t": 13.376,
+          "event": "RESUME",
+          "waited": 0.46399999999999864
+        },
+        {
+          "t": 13.392,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.166356007770094
+        },
+        {
+          "t": 18.816,
+          "event": "RESUME",
+          "waited": 5.4239999999999995
+        },
+        {
+          "t": 18.832,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.176574621164671
+        },
+        {
+          "t": 18.896,
+          "event": "RESUME",
+          "waited": 0.06400000000000006
+        },
+        {
+          "t": 18.944,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.169530010700445
+        },
+        {
+          "t": 18.976,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 19.024,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.119392096724599
+        },
+        {
+          "t": 19.056,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 19.088,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.690785997150066
+        },
+        {
+          "t": 19.136,
+          "event": "RESUME",
+          "waited": 0.047999999999998266
+        },
+        {
+          "t": 19.168,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.655125364766976
+        },
+        {
+          "t": 19.216,
+          "event": "RESUME",
+          "waited": 0.04800000000000182
+        },
+        {
+          "t": 19.232,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.62060034549353
+        },
+        {
+          "t": 19.296,
+          "event": "RESUME",
+          "waited": 0.06400000000000006
+        },
+        {
+          "t": 19.36,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.617905823653918
+        },
+        {
+          "t": 19.376,
+          "event": "RESUME",
+          "waited": 0.01600000000000179
+        },
+        {
+          "t": 19.424,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.610773298450753
+        },
+        {
+          "t": 19.456,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 19.504,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.590692511696812
+        },
+        {
+          "t": 19.536,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 19.584,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.577673589282896
+        },
+        {
+          "t": 19.616,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 19.648,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.561584147705064
+        },
+        {
+          "t": 19.696,
+          "event": "RESUME",
+          "waited": 0.04800000000000182
+        },
+        {
+          "t": 19.84,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.539839206852158
+        },
+        {
+          "t": 19.856,
+          "event": "RESUME",
+          "waited": 0.01600000000000179
+        },
+        {
+          "t": 19.904,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.501915097156375
+        },
+        {
+          "t": 19.936,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 19.984,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.47627693872391
+        },
+        {
+          "t": 20.016000000000002,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 35.216,
+          "event": "REPLAN"
+        },
+        {
+          "t": 35.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.016,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.656,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.736000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 36.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.416000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 38.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.296,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.776,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.745532193688945
+        },
+        {
+          "t": 41.936,
+          "event": "RESUME",
+          "waited": 0.1599999999999966
+        },
+        {
+          "t": 42.496,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.643764205044273
+        },
+        {
+          "t": 42.576,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 42.656,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.6412471849029626
+        },
+        {
+          "t": 42.736000000000004,
+          "event": "RESUME",
+          "waited": 0.0800000000000054
+        },
+        {
+          "t": 42.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 43.136,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.5698150547700918
+        },
+        {
+          "t": 43.216,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 43.296,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.5648799397842588
+        },
+        {
+          "t": 43.376,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 44.096000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 44.176,
+          "event": "REPLAN"
+        },
+        {
+          "t": 44.416000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 45.776,
+          "event": "REPLAN"
+        },
+        {
+          "t": 47.856,
+          "event": "REPLAN"
+        },
+        {
+          "t": 50.576,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26680406296726766
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.19071988020570918,
+        "min_clearance_to": "OBS_1",
+        "mover_started_at": 12.0
+      },
+      "mover_speed": 0.25949850359814197,
+      "tag": "avoid_moving_03"
+    },
+    {
+      "pickup": 0,
+      "dropoff": 0,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.302624257462303,
+            -2.1076630829834424,
+            -1.550845633592368
+          ],
+          "estimate": [
+            -2.302207600007985,
+            -2.108322699236784,
+            -1.5485084171876113
+          ],
+          "centre_error_cm": 4.241817145629135,
+          "heading_error_deg": 1.143300978014942,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.07801903844002654,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_0",
+          "truth": [
+            -1.9957209801305427,
+            1.9623380532908155,
+            1.5483908868109624
+          ],
+          "estimate": [
+            -1.9953691689267792,
+            1.9622680172583857,
+            1.5499051515190654
+          ],
+          "centre_error_cm": 3.790425096171493,
+          "heading_error_deg": 1.2839476083627905,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.035871460652168854,
+          "time": 31.232,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_0",
+          "truth": [
+            3.412304158983782,
+            0.9892207626767274,
+            -0.024557400782213957
+          ],
+          "estimate": [
+            3.4123403707707882,
+            0.9893611729181258,
+            -0.022656890153210096
+          ],
+          "centre_error_cm": 3.920673905327291,
+          "heading_error_deg": 1.4070354206321174,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.014500458409210997,
+          "time": 50.464,
+          "arrived": true
+        }
+      ],
+      "duration_s": 49.84,
+      "stop_events": 1,
+      "replans": 3,
+      "events": [
+        {
+          "t": 13.056000000000001,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.7376203959247745
+        },
+        {
+          "t": 18.176000000000002,
+          "event": "RESUME",
+          "waited": 5.120000000000001
+        },
+        {
+          "t": 31.296,
+          "event": "REPLAN"
+        },
+        {
+          "t": 32.016,
+          "event": "REPLAN"
+        },
+        {
+          "t": 32.096000000000004,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.6052039118139884,
+        "min_clearance_to": "OBS_1",
+        "mover_started_at": 12.0
+      },
+      "mover_speed": 0.36845551471195503,
+      "tag": "avoid_moving_04"
+    },
+    {
+      "pickup": 2,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025353518479874,
+            -2.107548508478201,
+            -1.5508293637506196
+          ],
+          "estimate": [
+            -2.302180905580083,
+            -2.108336894148081,
+            -1.5483671275246504
+          ],
+          "centre_error_cm": 4.252713417829223,
+          "heading_error_deg": 1.1442331712804523,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08643981266197309,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_2",
+          "truth": [
+            2.0020756416678798,
+            1.9754894524684825,
+            1.5483498022846762
+          ],
+          "estimate": [
+            2.0023610596990933,
+            1.9757331464062111,
+            1.5496867750388166
+          ],
+          "centre_error_cm": 2.459827694429463,
+          "heading_error_deg": 1.286301578322294,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.03753001303323408,
+          "time": 41.088,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.430327337192914,
+            -0.599564943012953,
+            -0.022713865444362494
+          ],
+          "estimate": [
+            3.4303422601898954,
+            -0.600274660569044,
+            -0.020998467403664678
+          ],
+          "centre_error_cm": 1.9677472818003936,
+          "heading_error_deg": 1.3014086263900067,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.07098744292215438,
+          "time": 55.376,
+          "arrived": true
+        }
+      ],
+      "duration_s": 54.752,
+      "stop_events": 5,
+      "replans": 3,
+      "events": [
+        {
+          "t": 14.24,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.657663233896704
+        },
+        {
+          "t": 21.536,
+          "event": "RESUME",
+          "waited": 7.296000000000001
+        },
+        {
+          "t": 30.016000000000002,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.185012529591448
+        },
+        {
+          "t": 30.096,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 30.576,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.006927287781111
+        },
+        {
+          "t": 30.736,
+          "event": "RESUME",
+          "waited": 0.16000000000000014
+        },
+        {
+          "t": 31.296,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.8201799766818976
+        },
+        {
+          "t": 31.376,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 31.456,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.7971453222674074
+        },
+        {
+          "t": 31.536,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 41.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 44.336,
+          "event": "REPLAN"
+        },
+        {
+          "t": 44.976,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.20714598930703826,
+        "min_clearance_to": "OBS_1",
+        "mover_started_at": 12.048
+      },
+      "mover_speed": 0.2522240395884128,
+      "tag": "avoid_moving_05"
+    },
+    {
+      "pickup": 2,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025252245588934,
+            -2.1075714359463156,
+            -1.5508564039127941
+          ],
+          "estimate": [
+            -2.3022065341131355,
+            -2.108382849146698,
+            -1.5483934205437357
+          ],
+          "centre_error_cm": 4.250364462878959,
+          "heading_error_deg": 1.1426838841105185,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.0871753968716128,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_2",
+          "truth": [
+            1.9971474303074148,
+            1.9934784506721692,
+            1.5469726226519387
+          ],
+          "estimate": [
+            1.9970244171170362,
+            1.9935432762130139,
+            1.548801606260559
+          ],
+          "centre_error_cm": 0.7118128931565204,
+          "heading_error_deg": 1.3652081589095189,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.013904889698568918,
+          "time": 38.768,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.429888008054887,
+            -0.6006075381159962,
+            -0.024433025490830398
+          ],
+          "estimate": [
+            3.429845304822274,
+            -0.600930599105789,
+            -0.022536035863523207
+          ],
+          "centre_error_cm": 2.0121166033873,
+          "heading_error_deg": 1.3999092413601435,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.03258710929210254,
+          "time": 53.056000000000004,
+          "arrived": true
+        }
+      ],
+      "duration_s": 52.432,
+      "stop_events": 7,
+      "replans": 3,
+      "events": [
+        {
+          "t": 16.528,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.371109464922836
+        },
+        {
+          "t": 16.576,
+          "event": "RESUME",
+          "waited": 0.04800000000000182
+        },
+        {
+          "t": 16.592,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.335966461537018
+        },
+        {
+          "t": 16.896,
+          "event": "RESUME",
+          "waited": 0.30400000000000205
+        },
+        {
+          "t": 16.912,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.332825468902706
+        },
+        {
+          "t": 21.216,
+          "event": "RESUME",
+          "waited": 4.304000000000002
+        },
+        {
+          "t": 28.256,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.8693949594423631
+        },
+        {
+          "t": 28.336000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 28.896,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.6760490369057983
+        },
+        {
+          "t": 28.976,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 29.056,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.6559498707454348
+        },
+        {
+          "t": 29.136,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 29.696,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.4521985954995131
+        },
+        {
+          "t": 29.776,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 38.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.536,
+          "event": "REPLAN"
+        },
+        {
+          "t": 45.216,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.21777144391439274,
+        "min_clearance_to": "OBS_0",
+        "mover_started_at": 15.76
+      },
+      "mover_speed": 0.2890879364377176,
+      "tag": "avoid_moving_06"
+    },
+    {
+      "pickup": 2,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3024888792315803,
+            -2.1075552504573194,
+            -1.5508215885364887
+          ],
+          "estimate": [
+            -2.3021601628903285,
+            -2.1083331534241183,
+            -1.5483573918625895
+          ],
+          "centre_error_cm": 4.251765849115248,
+          "heading_error_deg": 1.1446786582349806,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08445042680534513,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_2",
+          "truth": [
+            1.9998022126328092,
+            1.9790777465041218,
+            1.5467414887809818
+          ],
+          "estimate": [
+            2.000625706377294,
+            1.9789799412951037,
+            1.5484686395840679
+          ],
+          "centre_error_cm": 2.092318836096465,
+          "heading_error_deg": 1.3784511542178937,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08292814999241398,
+          "time": 38.928,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.4293474460663775,
+            -0.5989239926026819,
+            -0.022551259026571242
+          ],
+          "estimate": [
+            3.4296472095764985,
+            -0.5986570905473741,
+            -0.02073919291014099
+          ],
+          "centre_error_cm": 2.068056517361833,
+          "heading_error_deg": 1.2920919649288363,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.040136625310001846,
+          "time": 53.248000000000005,
+          "arrived": true
+        }
+      ],
+      "duration_s": 52.624,
+      "stop_events": 17,
+      "replans": 6,
+      "events": [
+        {
+          "t": 16.336000000000002,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.419255068511467
+        },
+        {
+          "t": 16.416,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 16.576,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.358178501815533
+        },
+        {
+          "t": 17.296,
+          "event": "RESUME",
+          "waited": 0.7199999999999989
+        },
+        {
+          "t": 17.312,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.3544966732797645
+        },
+        {
+          "t": 19.456,
+          "event": "RESUME",
+          "waited": 2.1439999999999984
+        },
+        {
+          "t": 19.472,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.2435030802507487
+        },
+        {
+          "t": 19.696,
+          "event": "RESUME",
+          "waited": 0.2240000000000002
+        },
+        {
+          "t": 19.712,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.2298293395792579
+        },
+        {
+          "t": 19.936,
+          "event": "RESUME",
+          "waited": 0.2240000000000002
+        },
+        {
+          "t": 19.952,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.2389481197530328
+        },
+        {
+          "t": 20.416,
+          "event": "RESUME",
+          "waited": 0.46399999999999864
+        },
+        {
+          "t": 20.432000000000002,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.2369189283272035
+        },
+        {
+          "t": 20.656,
+          "event": "RESUME",
+          "waited": 0.22399999999999665
+        },
+        {
+          "t": 20.672,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.2454676704870247
+        },
+        {
+          "t": 20.976,
+          "event": "RESUME",
+          "waited": 0.3039999999999985
+        },
+        {
+          "t": 20.992,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.350328625896164
+        },
+        {
+          "t": 21.056,
+          "event": "RESUME",
+          "waited": 0.06400000000000006
+        },
+        {
+          "t": 21.072,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.3735166801429233
+        },
+        {
+          "t": 21.456,
+          "event": "RESUME",
+          "waited": 0.38400000000000034
+        },
+        {
+          "t": 21.472,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.310381933157805
+        },
+        {
+          "t": 21.616,
+          "event": "RESUME",
+          "waited": 0.14399999999999835
+        },
+        {
+          "t": 21.632,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.307856842208614
+        },
+        {
+          "t": 21.776,
+          "event": "RESUME",
+          "waited": 0.14399999999999835
+        },
+        {
+          "t": 27.776,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.209599256515503
+        },
+        {
+          "t": 27.856,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 27.936,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.1871159076690674
+        },
+        {
+          "t": 28.016000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 28.416,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.038149356842041
+        },
+        {
+          "t": 28.496000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 28.576,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.0215020179748535
+        },
+        {
+          "t": 28.656000000000002,
+          "event": "RESUME",
+          "waited": 0.08000000000000185
+        },
+        {
+          "t": 29.216,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.8120675086975098
+        },
+        {
+          "t": 29.296,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 38.976,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.136,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.216,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.216,
+          "event": "REPLAN"
+        },
+        {
+          "t": 42.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 46.656,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.20331801219948392,
+        "min_clearance_to": "OBS_0",
+        "mover_started_at": 15.792
+      },
+      "mover_speed": 0.3640990846501481,
+      "tag": "avoid_moving_07"
+    },
+    {
+      "pickup": 1,
+      "dropoff": 1,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.3025167302318916,
+            -2.107557125194133,
+            -1.5509001017169395
+          ],
+          "estimate": [
+            -2.302051198306873,
+            -2.1082459607240343,
+            -1.5484991766444767
+          ],
+          "centre_error_cm": 4.251742646076541,
+          "heading_error_deg": 1.1401801843589994,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.08313930240658945,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_1",
+          "truth": [
+            0.01975287455310966,
+            1.9669848167327382,
+            1.5473592346013392
+          ],
+          "estimate": [
+            0.02016571658425009,
+            1.9669400918362796,
+            1.5491341539283057
+          ],
+          "centre_error_cm": 3.8473086427810452,
+          "heading_error_deg": 1.3430569258995586,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.041525758155557625,
+          "time": 33.312,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_1",
+          "truth": [
+            3.418556985625103,
+            -0.6074853670021475,
+            -0.023601023067064526
+          ],
+          "estimate": [
+            3.4187394020311754,
+            -0.6071293710034339,
+            -0.021494255344873578
+          ],
+          "centre_error_cm": 3.2321724461062225,
+          "heading_error_deg": 1.3522390139336955,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.04000111202260221,
+          "time": 64.112,
+          "arrived": true
+        }
+      ],
+      "duration_s": 63.488,
+      "stop_events": 26,
+      "replans": 16,
+      "events": [
+        {
+          "t": 12.48,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.836811819830683
+        },
+        {
+          "t": 16.656,
+          "event": "RESUME",
+          "waited": 4.175999999999998
+        },
+        {
+          "t": 16.688,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.718967081846554
+        },
+        {
+          "t": 16.736,
+          "event": "RESUME",
+          "waited": 0.04800000000000182
+        },
+        {
+          "t": 16.784,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.653926962883394
+        },
+        {
+          "t": 16.816,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 16.832,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.566320670116333
+        },
+        {
+          "t": 16.896,
+          "event": "RESUME",
+          "waited": 0.06400000000000006
+        },
+        {
+          "t": 16.944,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.547947160414216
+        },
+        {
+          "t": 16.976,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 17.008,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.470553877304769
+        },
+        {
+          "t": 17.056,
+          "event": "RESUME",
+          "waited": 0.04800000000000182
+        },
+        {
+          "t": 17.088,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.42168757219937
+        },
+        {
+          "t": 17.136,
+          "event": "RESUME",
+          "waited": 0.047999999999998266
+        },
+        {
+          "t": 17.2,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.373164701633551
+        },
+        {
+          "t": 17.216,
+          "event": "RESUME",
+          "waited": 0.01600000000000179
+        },
+        {
+          "t": 17.264,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.294086159992849
+        },
+        {
+          "t": 17.296,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 17.328,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.169580482394206
+        },
+        {
+          "t": 17.376,
+          "event": "RESUME",
+          "waited": 0.04800000000000182
+        },
+        {
+          "t": 17.408,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.137738081259014
+        },
+        {
+          "t": 17.456,
+          "event": "RESUME",
+          "waited": 0.047999999999998266
+        },
+        {
+          "t": 17.6,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.685439806795733
+        },
+        {
+          "t": 17.616,
+          "event": "RESUME",
+          "waited": 0.015999999999998238
+        },
+        {
+          "t": 17.632,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.6198765545609675
+        },
+        {
+          "t": 17.696,
+          "event": "RESUME",
+          "waited": 0.06400000000000006
+        },
+        {
+          "t": 17.76,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.61960495780709
+        },
+        {
+          "t": 17.776,
+          "event": "RESUME",
+          "waited": 0.015999999999998238
+        },
+        {
+          "t": 17.84,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.602279717724329
+        },
+        {
+          "t": 17.856,
+          "event": "RESUME",
+          "waited": 0.01600000000000179
+        },
+        {
+          "t": 33.376,
+          "event": "REPLAN"
+        },
+        {
+          "t": 33.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.096000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.176,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 34.976,
+          "event": "REPLAN"
+        },
+        {
+          "t": 37.936,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.456,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.536,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.616,
+          "event": "REPLAN"
+        },
+        {
+          "t": 39.856,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.97945728185944
+        },
+        {
+          "t": 40.016,
+          "event": "RESUME",
+          "waited": 0.1599999999999966
+        },
+        {
+          "t": 40.416000000000004,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.496,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.840094522838909
+        },
+        {
+          "t": 40.656,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.672000000000004,
+          "event": "RESUME",
+          "waited": 0.17600000000000193
+        },
+        {
+          "t": 40.816,
+          "event": "REPLAN"
+        },
+        {
+          "t": 40.896,
+          "event": "REPLAN"
+        },
+        {
+          "t": 41.136,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.714436454060433
+        },
+        {
+          "t": 41.216,
+          "event": "RESUME",
+          "waited": 0.0799999999999983
+        },
+        {
+          "t": 41.376,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 2.658062587509596
+        },
+        {
+          "t": 41.456,
+          "event": "RESUME",
+          "waited": 0.0800000000000054
+        },
+        {
+          "t": 46.656,
+          "event": "REPLAN"
+        },
+        {
+          "t": 48.736000000000004,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2683960501868464
+        },
+        {
+          "t": 49.456,
+          "event": "RESUME",
+          "waited": 0.7199999999999989
+        },
+        {
+          "t": 49.536,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2666154641571512
+        },
+        {
+          "t": 51.568,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2595622712661452
+        },
+        {
+          "t": 53.6,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26162436656794097
+        },
+        {
+          "t": 55.632,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2616179197517605
+        },
+        {
+          "t": 57.664,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.2655580656013947
+        },
+        {
+          "t": 59.696,
+          "event": "STOP",
+          "reason": "obstacle ahead",
+          "gap": 0.26059145732122846
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.18707530633060693,
+        "min_clearance_to": "OBS_0",
+        "mover_started_at": 12.0
+      },
+      "mover_speed": 0.33594868457027915,
+      "tag": "avoid_moving_08"
+    },
+    {
+      "pickup": 0,
+      "dropoff": 0,
+      "stops": [
+        {
+          "zone": "card_view",
+          "truth": [
+            -2.302443644774067,
+            -2.1075085209246702,
+            -1.550918744210324
+          ],
+          "estimate": [
+            -2.301977872437935,
+            -2.108300600593388,
+            -1.5483731822822095
+          ],
+          "centre_error_cm": 4.256168692369941,
+          "heading_error_deg": 1.1391120481684631,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.0918876526363531,
+          "time": 8.768,
+          "arrived": true
+        },
+        {
+          "zone": "pickup_0",
+          "truth": [
+            -1.9959256450385607,
+            1.962484775318193,
+            1.5467445378991105
+          ],
+          "estimate": [
+            -1.9954459555660413,
+            1.9625173913815688,
+            1.5482428343786214
+          ],
+          "centre_error_cm": 3.773582450773083,
+          "heading_error_deg": 1.378276452617885,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.04807970441216165,
+          "time": 29.456,
+          "arrived": true
+        },
+        {
+          "zone": "dropoff_0",
+          "truth": [
+            3.412291580065798,
+            0.9889736322484374,
+            -0.023097402362149633
+          ],
+          "estimate": [
+            3.4124021698217963,
+            0.988289104820068,
+            -0.021973123637816675
+          ],
+          "centre_error_cm": 3.9287475354454267,
+          "heading_error_deg": 1.3233836730666786,
+          "footprint_inside": true,
+          "estimate_error_cm": 0.06934031254052322,
+          "time": 48.688,
+          "arrived": true
+        }
+      ],
+      "duration_s": 48.064,
+      "stop_events": 22,
+      "replans": 2,
+      "events": [
+        {
+          "t": 12.336,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 1.3097351802958102
+        },
+        {
+          "t": 14.816,
+          "event": "RESUME",
+          "waited": 2.4800000000000004
+        },
+        {
+          "t": 14.848,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 6.088909980639591
+        },
+        {
+          "t": 14.896,
+          "event": "RESUME",
+          "waited": 0.04800000000000004
+        },
+        {
+          "t": 14.928,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 6.067932453810346
+        },
+        {
+          "t": 14.976,
+          "event": "RESUME",
+          "waited": 0.04800000000000004
+        },
+        {
+          "t": 15.040000000000001,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 6.058559060496385
+        },
+        {
+          "t": 15.056000000000001,
+          "event": "RESUME",
+          "waited": 0.016000000000000014
+        },
+        {
+          "t": 15.104000000000001,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.9201725652868475
+        },
+        {
+          "t": 15.136000000000001,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 15.184000000000001,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.737271047245233
+        },
+        {
+          "t": 15.216000000000001,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 15.248000000000001,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.634219250483128
+        },
+        {
+          "t": 15.296000000000001,
+          "event": "RESUME",
+          "waited": 0.04800000000000004
+        },
+        {
+          "t": 15.328000000000001,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.537676038393456
+        },
+        {
+          "t": 15.376,
+          "event": "RESUME",
+          "waited": 0.047999999999998266
+        },
+        {
+          "t": 15.408,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.455959100199724
+        },
+        {
+          "t": 15.456,
+          "event": "RESUME",
+          "waited": 0.04800000000000004
+        },
+        {
+          "t": 15.52,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 5.438774035957041
+        },
+        {
+          "t": 15.536,
+          "event": "RESUME",
+          "waited": 0.016000000000000014
+        },
+        {
+          "t": 15.6,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.969352131019735
+        },
+        {
+          "t": 15.616,
+          "event": "RESUME",
+          "waited": 0.016000000000000014
+        },
+        {
+          "t": 15.664,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.86536267720878
+        },
+        {
+          "t": 15.696,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 15.744,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.854731862773409
+        },
+        {
+          "t": 15.776,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 15.824,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.840618636758766
+        },
+        {
+          "t": 15.856,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 15.92,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.830744476019159
+        },
+        {
+          "t": 15.936,
+          "event": "RESUME",
+          "waited": 0.016000000000000014
+        },
+        {
+          "t": 16.080000000000002,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.8921885296265835
+        },
+        {
+          "t": 16.096,
+          "event": "RESUME",
+          "waited": 0.015999999999998238
+        },
+        {
+          "t": 16.128,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.8057914651633205
+        },
+        {
+          "t": 16.176000000000002,
+          "event": "RESUME",
+          "waited": 0.04800000000000182
+        },
+        {
+          "t": 16.240000000000002,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.77818297252748
+        },
+        {
+          "t": 16.256,
+          "event": "RESUME",
+          "waited": 0.015999999999998238
+        },
+        {
+          "t": 16.464,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.635800419832801
+        },
+        {
+          "t": 16.496,
+          "event": "RESUME",
+          "waited": 0.03200000000000003
+        },
+        {
+          "t": 16.512,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.595766367570433
+        },
+        {
+          "t": 16.576,
+          "event": "RESUME",
+          "waited": 0.06400000000000006
+        },
+        {
+          "t": 16.88,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.18558187735975
+        },
+        {
+          "t": 16.896,
+          "event": "RESUME",
+          "waited": 0.01600000000000179
+        },
+        {
+          "t": 16.928,
+          "event": "STOP",
+          "reason": "moving obstacle",
+          "gap": 4.161663084368706
+        },
+        {
+          "t": 16.976,
+          "event": "RESUME",
+          "waited": 0.047999999999998266
+        },
+        {
+          "t": 29.536,
+          "event": "REPLAN"
+        },
+        {
+          "t": 30.416,
+          "event": "REPLAN"
+        }
+      ],
+      "referee": {
+        "contacts": 0,
+        "min_clearance": 0.7037441690588752,
+        "min_clearance_to": "MOVER",
+        "mover_started_at": 12.0
+      },
+      "mover_speed": 0.37207430249631446,
+      "tag": "avoid_moving_09"
+    }
+  ]
+}

@@ -66,7 +66,28 @@ def run_park(robot, io):
 
 
 def run(robot, io, mode):
-    res = run_nav(robot, io) if mode == "nav" else run_park(robot, io)
+    res = {"nav": run_nav, "park": run_park, "avoid": run_avoid}[mode](robot, io)
     with open(os.environ["LM_OUT"], "w") as f:
         json.dump(res, f, indent=2)
     print(mode.upper(), "done", json.dumps(res)[:600])
+
+
+def run_avoid(robot, io):
+    """start -> card view -> pickup -> drop-off with random static boxes (and optionally the moving box)."""
+    from .avoid import ObstacleMonitor
+    truth = TruthListener(robot, io.dt_ms)
+    events = []
+    log = lambda kind, **kw: events.append({"t": io.time(), "event": kind, **kw})  # noqa: E731
+    agent = Agent(robot, io, log=log, inflate=0.38)
+    mon = ObstacleMonitor(agent, log=log)
+    k, j = int(os.environ["LM_PICKUP"]), int(os.environ["LM_DROPOFF"])
+    t0 = io.time()
+    stops = []
+    for zone in (A.CARD_VIEW, A.PICKUPS[k], A.DROPOFFS[j]):
+        ok = agent.go_to((zone.x, zone.y), zone.yaw, v_max=0.5, timeout=90, on_step=mon)
+        rep = stop_report(agent, truth, zone)
+        rep["arrived"] = ok
+        stops.append(rep)
+    return {"pickup": k, "dropoff": j, "stops": stops, "duration_s": io.time() - t0,
+            "stop_events": mon.stops, "replans": mon.replans, "events": events,
+            "mapped_obstacle_cells": [agent.map.centre(i, j) for i, j in zip(*agent.map.dynamic.nonzero())][::3]}

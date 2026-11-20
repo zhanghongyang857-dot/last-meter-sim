@@ -55,12 +55,15 @@ class GridMap:
 
     def add_points(self, pts):
         """Mark world points (N x 2) as obstacles (e.g. LiDAR returns that do not belong to the map)."""
+        new = np.zeros_like(self.dynamic)
         for x, y in pts:
             i, j = self.cell(x, y)
             if 0 <= i < self.nx and 0 <= j < self.ny:
-                self.dynamic[i, j] = True
-        self.dynamic = binary_dilation(self.dynamic, iterations=1)
-        self._update()
+                new[i, j] = True
+        new = binary_dilation(new, iterations=1)   # dilate only the new points, once
+        if (new & ~self.dynamic).any():
+            self.dynamic |= new
+            self._update()
 
     def free(self, x, y):
         i, j = self.cell(x, y)
@@ -136,6 +139,7 @@ class PurePursuit:
         self.v_max, self.w_max = v_max, w_max
         self.turn_in_place = turn_in_place   # rad: rotate on the spot above this heading error
         self.seg = 0
+        self.hold = False
 
     def command(self, pose):
         x, y, yaw = pose

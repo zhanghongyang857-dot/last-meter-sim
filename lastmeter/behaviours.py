@@ -14,7 +14,7 @@ TRACK_EFFECTIVE = 0.585   # from the B1 calibration spin (results/b1_table.md)
 
 
 class Agent:
-    def __init__(self, robot, io, start_guess=None, log=None):
+    def __init__(self, robot, io, start_guess=None, log=None, inflate=0.33):
         self.robot, self.io = robot, io
         self.angles = io.scan_angles()
         self.log = log or (lambda *a, **k: None)
@@ -24,7 +24,7 @@ class Agent:
         odo = WheelOdometry(track_width=TRACK_EFFECTIVE)
         odo.reset(*guess, io.wheel_angles())
         self.loc = Localizer(odo, MapMatcher())
-        self.map = GridMap()
+        self.map = GridMap(inflate=inflate)
         self._last_scan_t = -1.0
         self.scan_pts = None
         self.relocalise()
@@ -92,6 +92,10 @@ class Agent:
                     self.tick()
                     continue
                 follower = PurePursuit(path, v_max=v_max)
+            if getattr(follower, "hold", False):
+                self.io.set_velocity(0.0, 0.0)
+                self.tick()
+                continue
             v, w, d = follower.command(self.pose)
             if d < tol:
                 break
