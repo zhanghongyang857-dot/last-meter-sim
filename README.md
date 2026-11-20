@@ -95,7 +95,7 @@ LM_MODE=smoke LM_QUIT_AFTER=8 tools/run_batch.sh            # sensor check
 .venv/bin/python experiments/mission_test.py 10             # full mission
 ```
 
-Every experiment script also accepts `--skip-runs` to rebuild its table from the logged runs. Tested with Webots R2025a (nightly 19/11/2026) on macOS 27; on macOS 27 the nightly build is needed (port-check fix), `QT_PLUGIN_PATH` must point at Webots' bundled Qt plugins (set in `tools/run_batch.sh`), and `tools/make_silent_webots.sh` makes a windowless copy for batch runs.
+Every experiment script also accepts `--skip-runs` to rebuild its table from the logged runs. Tested with Webots R2025a (nightly 19/11/2026) on macOS 27; on macOS 27 the nightly build is needed (port-check fix), `QT_PLUGIN_PATH` must point at Webots' bundled Qt plugins (set in `tools/run_batch.sh`), and `tools/make_silent_webots.sh` makes a windowless copy for batch runs (with App Nap disabled; `tools/check_video.py` checks a recording for black frames).
 
 ```
 lastmeter/     robot I/O, odometry, ICP, planning, avoidance, vision, behaviours, mission
