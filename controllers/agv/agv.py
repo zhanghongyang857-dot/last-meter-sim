@@ -7,6 +7,7 @@ Mode comes from the LM_MODE environment variable, or else the first controller a
   b2      stopping-distance experiment (see lastmeter/exp_b2.py)
   vision  task-card / item recognition test (see lastmeter/exp_vision.py)
   nav     navigation stop-accuracy test; park  parking test (see lastmeter/exp_nav.py)
+  avoid   obstacle test; mission  the full delivery mission (lastmeter/mission.py)
 """
 import json
 import os
@@ -116,5 +117,10 @@ def avoid():
     exp_nav.run(robot, io, "avoid")
 
 
+def mission():
+    from lastmeter import exp_mission
+    exp_mission.run(robot, io)
+
+
 {"teleop": teleop, "smoke": smoke, "b1": b1, "b2": b2, "vision": vision, "nav": nav, "park": park,
- "avoid": avoid}[mode]()
+ "avoid": avoid, "mission": mission}[mode]()

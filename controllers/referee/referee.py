@@ -78,7 +78,8 @@ mover_active = False
 mover_started_at = None
 obstacles = [(f"OBS_{k}", A.STATIC_OBSTACLE_SIZE / 2) for k in range(3)] + [("MOVER", A.MOVER_SIZE / 2)]
 ref_out = os.environ.get("LM_REFEREE_OUT")
-stats = {"contacts": 0, "min_clearance": math.inf, "min_clearance_to": None, "mover_started_at": None}
+stats = {"contacts": 0, "contacts_by": {}, "min_clearance": math.inf, "min_clearance_to": None,
+         "mover_started_at": None}
 in_contact = {name: False for name, _ in obstacles}
 last_write = 0.0
 
@@ -118,6 +119,7 @@ while sup.step(dt) != -1:
             touching = c < 0.005
             if touching and not in_contact[name]:
                 stats["contacts"] += 1
+                stats["contacts_by"][name] = stats["contacts_by"].get(name, 0) + 1
             in_contact[name] = touching
         if t - last_write >= 1.0:
             last_write = t

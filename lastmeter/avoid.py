@@ -5,8 +5,9 @@
 3. A track whose centroid moves faster than 0.08 m/s over the last ~0.5 s is "moving".
 4. Static clusters go into the planner's map (then replan if the path is blocked); moving clusters near
    the path make the robot stop and wait until the corridor is clear.
-5. Independently, any point inside the driving corridor closer than the stopping distance triggers a stop
-   (the B2 formula, with this simulation's latency).
+5. Independently, any unmapped point inside the driving corridor closer than the stopping distance
+   triggers a stop (the B2 formula). Mapped walls and fixtures are left to the planner, so the robot can
+   still stop close to a station sign and turn away from it.
 """
 import math
 from collections import deque
@@ -75,6 +76,7 @@ class ObstacleMonitor:
         self.tracks = []
         self.log = log or (lambda *a, **k: None)
         self._last_scan = None
+        self.obs_robot = None
         self.waiting = False
         self.wait_started = None
         self.stops = 0
@@ -92,7 +94,9 @@ class ObstacleMonitor:
         world = transform(pts, pose)
         d, _ = self.map_tree.query(world)
         inside = (np.abs(world[:, 0]) < A.ARENA_X / 2 - 0.05) & (np.abs(world[:, 1]) < A.ARENA_Y / 2 - 0.05)
-        obs = world[(d > OFF_MAP) & inside]
+        off_map = (d > OFF_MAP) & inside
+        obs = world[off_map]
+        self.obs_robot = pts[off_map]          # the same points in the robot frame, for the safety stop
         clusters = [c.mean(0) for c in cluster(obs)]
         # associate
         new_tracks = []
@@ -128,8 +132,9 @@ class ObstacleMonitor:
         return False
 
     def _corridor_gap(self, agent, half_width=A.ROBOT_WIDTH / 2 + 0.05):
-        pts = agent.scan_pts
-        if pts is None:
+        """Gap to the nearest *unmapped* point in the driving corridor (walls and fixtures are the planner's job)."""
+        pts = self.obs_robot
+        if pts is None or len(pts) == 0:
             return math.inf
         ok = (pts[:, 0] > 0) & (np.abs(pts[:, 1]) < half_width)
         return float(pts[ok, 0].min() - A.ROBOT_LENGTH / 2) if ok.any() else math.inf

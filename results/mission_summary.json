@@ -1,0 +1,1252 @@
+[
+ {
+  "tag": "mission_00",
+  "scene": {
+   "card": 0,
+   "pickup": 0,
+   "dropoff": 0,
+   "items": [
+    1,
+    0,
+    2
+   ],
+   "scene": {
+    "OBS_0": [
+     0.7367707944562947,
+     0.09562290970089626
+    ],
+    "OBS_1": [
+     -0.6761713936433899,
+     0.22840856135969845
+    ],
+    "OBS_2": [
+     1.2477721050170352,
+     0.8586345964168913
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.17794563956158,
+     -2.1001375503958166,
+     0.004742948519091647
+    ]
+   },
+   "mover": {
+    "from": [
+     -3.386152809526786,
+     -0.5317968880273046
+    ],
+    "to": [
+     -0.9923992053123651,
+     -0.7048393172476243
+    ],
+    "speed": 0.26344974550319894,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    11,
+    "green"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 85.92,
+  "status": "completed",
+  "stops": 3,
+  "replans": 15,
+  "min_clearance_cm": 21.979990540549565,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 8.064,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 1, drop-off station 1"
+   },
+   {
+    "t": 8.096,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 1"
+   },
+   {
+    "t": 30.816,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 11, colour green"
+   },
+   {
+    "t": 34.16,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 1"
+   },
+   {
+    "t": 34.224,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 1"
+   },
+   {
+    "t": 53.856,
+    "state": "DELIVERED",
+    "msg": "delivered item 11 (green) to drop-off station 1"
+   },
+   {
+    "t": 53.888,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 85.888,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 85.92,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_01",
+  "scene": {
+   "card": 4,
+   "pickup": 2,
+   "dropoff": 0,
+   "items": [
+    1,
+    2,
+    0
+   ],
+   "scene": {
+    "OBS_0": [
+     0.9788345059489243,
+     0.4079510825338266
+    ],
+    "OBS_1": [
+     0.20130073281673067,
+     -0.9505213968784472
+    ],
+    "OBS_2": [
+     10,
+     2
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.2156550664638144,
+     -2.3545831070510372,
+     -0.02715121576001252
+    ]
+   },
+   "mover": {
+    "from": [
+     -1.1996528938870732,
+     0.5796820604284881
+    ],
+    "to": [
+     0.46701554620065433,
+     -1.1472274076142175
+    ],
+    "speed": 0.3800837924142718,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    10,
+    "red"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 82.08,
+  "status": "completed",
+  "stops": 5,
+  "replans": 6,
+  "min_clearance_cm": 20.927664931770586,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 8.96,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 3, drop-off station 1"
+   },
+   {
+    "t": 8.992,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 3"
+   },
+   {
+    "t": 36.864,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 10, colour red"
+   },
+   {
+    "t": 39.872,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 3"
+   },
+   {
+    "t": 39.936,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 1"
+   },
+   {
+    "t": 50.0,
+    "state": "DELIVERED",
+    "msg": "delivered item 10 (red) to drop-off station 1"
+   },
+   {
+    "t": 50.032,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 82.048,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 82.08,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_02",
+  "scene": {
+   "card": 3,
+   "pickup": 1,
+   "dropoff": 1,
+   "items": [
+    2,
+    1,
+    0
+   ],
+   "scene": {
+    "OBS_0": [
+     0.895642042844832,
+     0.12800025830020179
+    ],
+    "OBS_1": [
+     -0.18353522254448507,
+     -0.7151748913211657
+    ],
+    "OBS_2": [
+     -0.9827655417521053,
+     0.401414639604037
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.2302787349539814,
+     -2.2141906740383366,
+     0.16043836095865557
+    ]
+   },
+   "mover": {
+    "from": [
+     -1.9817363838780457,
+     0.8997716149989745
+    ],
+    "to": [
+     0.11743296084198529,
+     -0.26362344352056133
+    ],
+    "speed": 0.3339694079779986,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    11,
+    "green"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 84.016,
+  "status": "completed",
+  "stops": 6,
+  "replans": 23,
+  "min_clearance_cm": 42.10191137329697,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 8.336,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 2, drop-off station 2"
+   },
+   {
+    "t": 8.368,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 2"
+   },
+   {
+    "t": 33.072,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 11, colour green"
+   },
+   {
+    "t": 36.512,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 2"
+   },
+   {
+    "t": 36.576,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 2"
+   },
+   {
+    "t": 54.144,
+    "state": "DELIVERED",
+    "msg": "delivered item 11 (green) to drop-off station 2"
+   },
+   {
+    "t": 54.176,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 83.984,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 84.016,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_03",
+  "scene": {
+   "card": 5,
+   "pickup": 2,
+   "dropoff": 1,
+   "items": [
+    1,
+    2,
+    0
+   ],
+   "scene": {
+    "OBS_0": [
+     -0.7734185161786321,
+     0.6636839996134629
+    ],
+    "OBS_1": [
+     -1.2758800872707063,
+     -0.700312500362952
+    ],
+    "OBS_2": [
+     0.9933083933063622,
+     0.9213424244258916
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.1785812243137097,
+     -2.12921691689039,
+     -0.04889160666594725
+    ]
+   },
+   "mover": {
+    "from": [
+     -1.4135088351318288,
+     0.3732862101573865
+    ],
+    "to": [
+     0.2531596049558985,
+     -1.3536232578853191
+    ],
+    "speed": 0.3199984161309154,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    10,
+    "red"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 82.4,
+  "status": "completed",
+  "stops": 13,
+  "replans": 4,
+  "min_clearance_cm": 19.394717919629155,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 8.192,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 3, drop-off station 2"
+   },
+   {
+    "t": 8.224,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 3"
+   },
+   {
+    "t": 35.024,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 10, colour red"
+   },
+   {
+    "t": 38.032,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 3"
+   },
+   {
+    "t": 38.096,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 2"
+   },
+   {
+    "t": 52.416,
+    "state": "DELIVERED",
+    "msg": "delivered item 10 (red) to drop-off station 2"
+   },
+   {
+    "t": 52.448,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 82.368,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 82.4,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_04",
+  "scene": {
+   "card": 3,
+   "pickup": 1,
+   "dropoff": 1,
+   "items": [
+    1,
+    0,
+    2
+   ],
+   "scene": {
+    "OBS_0": [
+     -0.11009549659706352,
+     0.6238025888558325
+    ],
+    "OBS_1": [
+     1.2017709593433936,
+     -0.48233769159137174
+    ],
+    "OBS_2": [
+     -0.9194674330321961,
+     0.8329613955919823
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.4631325483315765,
+     -2.3195078713278767,
+     0.016263165183697564
+    ]
+   },
+   "mover": {
+    "from": [
+     0.03548884954712084,
+     -0.4114791225960779
+    ],
+    "to": [
+     -2.0636804951729104,
+     0.751915935923458
+    ],
+    "speed": 0.2871756417164418,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    10,
+    "red"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 91.856,
+  "status": "completed",
+  "stops": 5,
+  "replans": 18,
+  "min_clearance_cm": 22.42306180455217,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 9.024,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 2, drop-off station 2"
+   },
+   {
+    "t": 9.056,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 2"
+   },
+   {
+    "t": 41.376,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 10, colour red"
+   },
+   {
+    "t": 44.304,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 2"
+   },
+   {
+    "t": 44.368,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 2"
+   },
+   {
+    "t": 61.968,
+    "state": "DELIVERED",
+    "msg": "delivered item 10 (red) to drop-off station 2"
+   },
+   {
+    "t": 62.0,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 91.824,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 91.856,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_05",
+  "scene": {
+   "card": 4,
+   "pickup": 2,
+   "dropoff": 0,
+   "items": [
+    0,
+    1,
+    2
+   ],
+   "scene": {
+    "OBS_0": [
+     -1.2866591452438305,
+     0.3291626510480856
+    ],
+    "OBS_1": [
+     0.19313733578303682,
+     0.8524062477042609
+    ],
+    "OBS_2": [
+     10,
+     2
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.1557198390603394,
+     -2.2240973540530424,
+     0.1527210432529707
+    ]
+   },
+   "mover": {
+    "from": [
+     -1.0415953412599284,
+     0.7322259774988721
+    ],
+    "to": [
+     0.6250730988277992,
+     -0.9946834905438336
+    ],
+    "speed": 0.3381901776021901,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    12,
+    "blue"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 81.264,
+  "status": "completed",
+  "stops": 6,
+  "replans": 1,
+  "min_clearance_cm": 23.780981481974994,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 8.208,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 3, drop-off station 1"
+   },
+   {
+    "t": 8.24,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 3"
+   },
+   {
+    "t": 35.776,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 12, colour blue"
+   },
+   {
+    "t": 39.184,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 3"
+   },
+   {
+    "t": 39.248,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 1"
+   },
+   {
+    "t": 49.328,
+    "state": "DELIVERED",
+    "msg": "delivered item 12 (blue) to drop-off station 1"
+   },
+   {
+    "t": 49.36,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 81.232,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 81.264,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_06",
+  "scene": {
+   "card": 4,
+   "pickup": 2,
+   "dropoff": 0,
+   "items": [
+    2,
+    1,
+    0
+   ],
+   "scene": {
+    "OBS_0": [
+     0.43824267101523207,
+     0.8701118250987847
+    ],
+    "OBS_1": [
+     -0.5043887501953177,
+     -0.1759217025278912
+    ],
+    "OBS_2": [
+     0.8007869808837353,
+     0.040061843498166994
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.4213211555003933,
+     -2.4943472505842905,
+     -0.1374851909200422
+    ]
+   },
+   "mover": {
+    "from": [
+     0.9926877844920775,
+     -0.6398925729841228
+    ],
+    "to": [
+     -0.6739806555956499,
+     1.087016895058583
+    ],
+    "speed": 0.3750699728880277,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    10,
+    "red"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 79.376,
+  "status": "completed",
+  "stops": 2,
+  "replans": 6,
+  "min_clearance_cm": 39.8624772893213,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 9.456,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 3, drop-off station 1"
+   },
+   {
+    "t": 9.488,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 3"
+   },
+   {
+    "t": 33.248,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 10, colour red"
+   },
+   {
+    "t": 37.024,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 3"
+   },
+   {
+    "t": 37.088,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 1"
+   },
+   {
+    "t": 47.28,
+    "state": "DELIVERED",
+    "msg": "delivered item 10 (red) to drop-off station 1"
+   },
+   {
+    "t": 47.312,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 79.344,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 79.376,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_07",
+  "scene": {
+   "card": 5,
+   "pickup": 2,
+   "dropoff": 1,
+   "items": [
+    1,
+    0,
+    2
+   ],
+   "scene": {
+    "OBS_0": [
+     -0.44782386142562625,
+     -0.39265655800491017
+    ],
+    "OBS_1": [
+     1.166833627321685,
+     0.14323643771716976
+    ],
+    "OBS_2": [
+     0.7928404006653083,
+     -0.6922188313117352
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.2921545082122514,
+     -2.326556972791722,
+     -0.057100588668514154
+    ]
+   },
+   "mover": {
+    "from": [
+     0.6814202954602647,
+     -0.940301893793896
+    ],
+    "to": [
+     -0.9852481446274627,
+     0.7866075742488098
+    ],
+    "speed": 0.3321030934145567,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    12,
+    "blue"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 93.616,
+  "status": "completed",
+  "stops": 9,
+  "replans": 15,
+  "min_clearance_cm": 16.7195535869795,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 8.928,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 3, drop-off station 2"
+   },
+   {
+    "t": 8.96,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 3"
+   },
+   {
+    "t": 46.176,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 12, colour blue"
+   },
+   {
+    "t": 49.232,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 3"
+   },
+   {
+    "t": 49.296,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 2"
+   },
+   {
+    "t": 63.616,
+    "state": "DELIVERED",
+    "msg": "delivered item 12 (blue) to drop-off station 2"
+   },
+   {
+    "t": 63.648,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 93.584,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 93.616,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_08",
+  "scene": {
+   "card": 0,
+   "pickup": 0,
+   "dropoff": 0,
+   "items": [
+    0,
+    2,
+    1
+   ],
+   "scene": {
+    "OBS_0": [
+     -0.1252657722156667,
+     0.5094193911679494
+    ],
+    "OBS_1": [
+     0.9823239419849334,
+     -0.7417204432837321
+    ],
+    "OBS_2": [
+     10,
+     2
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.288025378529061,
+     -2.185836419812839,
+     0.00588268850701478
+    ]
+   },
+   "mover": {
+    "from": [
+     -0.9263791386033255,
+     0.20843827222742334
+    ],
+    "to": [
+     -3.3201327428177465,
+     0.3814807014477429
+    ],
+    "speed": 0.3491834377993361,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    10,
+    "red"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 84.4,
+  "status": "completed",
+  "stops": 13,
+  "replans": 14,
+  "min_clearance_cm": 56.25733879285689,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 8.496,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 1, drop-off station 1"
+   },
+   {
+    "t": 8.528,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 1"
+   },
+   {
+    "t": 29.68,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 10, colour red"
+   },
+   {
+    "t": 33.088,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 1"
+   },
+   {
+    "t": 33.152,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 1"
+   },
+   {
+    "t": 52.32,
+    "state": "DELIVERED",
+    "msg": "delivered item 10 (red) to drop-off station 1"
+   },
+   {
+    "t": 52.352,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 84.368,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 84.4,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ },
+ {
+  "tag": "mission_09",
+  "scene": {
+   "card": 1,
+   "pickup": 0,
+   "dropoff": 1,
+   "items": [
+    1,
+    2,
+    0
+   ],
+   "scene": {
+    "OBS_0": [
+     0.9569194674828119,
+     -0.23362931154803546
+    ],
+    "OBS_1": [
+     -0.8132831640946008,
+     -0.6506101002776075
+    ],
+    "OBS_2": [
+     -0.09382033725257033,
+     0.9984866943992383
+    ],
+    "MOVER": [
+     10,
+     3
+    ],
+    "AGV": [
+     -3.1740023988016324,
+     -2.3849318937429773,
+     -0.11276143602011747
+    ]
+   },
+   "mover": {
+    "from": [
+     -3.352926668886702,
+     -0.07216860917280747
+    ],
+    "to": [
+     -0.9591730646722811,
+     -0.24521103839312702
+    ],
+    "speed": 0.2680158431014998,
+    "trigger": 2.0,
+    "after": 12.0
+   },
+   "expect_item": [
+    11,
+    "green"
+   ]
+  },
+  "scores": {
+   "1 autonomous start": 5,
+   "2 read task card": 10,
+   "3 reach pickup": 10,
+   "4 identify item": 15,
+   "5 static obstacles": 10,
+   "6 moving obstacle": 10,
+   "7 deliver and report": 15,
+   "8 status log": 5,
+   "9 park precisely": 20
+  },
+  "penalty": 0,
+  "total": 100,
+  "mover_started": true,
+  "mover_engaged": true,
+  "time_s": 86.88,
+  "status": "completed",
+  "stops": 4,
+  "replans": 23,
+  "min_clearance_cm": 22.20608214419623,
+  "status_log": [
+   {
+    "t": 0.64,
+    "state": "START",
+    "msg": "autonomous start"
+   },
+   {
+    "t": 9.168,
+    "state": "READ_CARD",
+    "msg": "card read: pickup station 1, drop-off station 2"
+   },
+   {
+    "t": 9.2,
+    "state": "GO_PICKUP",
+    "msg": "to pickup station 1"
+   },
+   {
+    "t": 31.376,
+    "state": "IDENTIFY",
+    "msg": "item identified: code 11, colour green"
+   },
+   {
+    "t": 34.752,
+    "state": "AT_PICKUP",
+    "msg": "stopped at pickup station 1"
+   },
+   {
+    "t": 34.816,
+    "state": "GO_DROPOFF",
+    "msg": "to drop-off station 2"
+   },
+   {
+    "t": 57.008,
+    "state": "DELIVERED",
+    "msg": "delivered item 11 (green) to drop-off station 2"
+   },
+   {
+    "t": 57.04,
+    "state": "PARK",
+    "msg": "parking"
+   },
+   {
+    "t": 86.848,
+    "state": "PARKED",
+    "msg": "parked"
+   },
+   {
+    "t": 86.88,
+    "state": "DONE",
+    "msg": "mission complete"
+   }
+  ]
+ }
+]

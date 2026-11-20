@@ -110,13 +110,13 @@ class Agent:
         return True
 
     # --- parking ---------------------------------------------------------------------------------
-    def park(self, bay=A.PARK_BAY, approach=1.0, v=0.1, max_tries=2):
+    def park(self, bay=A.PARK_BAY, approach=1.0, v=0.1, max_tries=2, on_step=None):
         """Staged parking: pre-park pose -> align -> slow straight entry with lateral/heading PID -> check."""
         yaw = bay.yaw
         fx, fy = math.cos(yaw), math.sin(yaw)
         pre = (bay.x - approach * fx, bay.y - approach * fy)
         for attempt in range(1, max_tries + 1):
-            if not self.go_to(pre, yaw, v_max=0.4, tol=0.03):
+            if not self.go_to(pre, yaw, v_max=0.4, tol=0.03, on_step=on_step):
                 return {"ok": False, "attempts": attempt, "reason": "pre-park unreachable"}
             self.relocalise(15)
             self.rotate_to(yaw, tol_deg=1.0)
