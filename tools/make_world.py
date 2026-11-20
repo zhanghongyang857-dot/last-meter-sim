@@ -60,34 +60,35 @@ def tag_plate(tag_id, x, y, z, yaw, size=0.16):
 def item_box(i, station):
     tag_id, colour, (r, g, b) = A.ITEMS[i]
     x, y = station.x, station.y + station.sy / 2 + 0.2
-    s = 0.25
+    s, h = A.ITEM_SIZE, A.ITEM_HEIGHT
     return f"""DEF ITEM_{i} Solid {{
-  translation {x} {y} {s / 2}
+  translation {x} {y} {h / 2}
   children [
     Shape {{
       appearance PBRAppearance {{ baseColor {r} {g} {b} roughness 1 metalness 0 }}
-      geometry Box {{ size {s} {s} {s} }}
+      geometry Box {{ size {s} {s} {h} }}
     }}
-    {tag_plate(tag_id, 0, -s / 2 - 0.003, 0, -1.5708)}
+    {tag_plate(tag_id, 0, -s / 2 - 0.003, 0.0, -1.5708)}
   ]
   name "item_{colour}"
-  boundingObject Box {{ size {s} {s} {s} }}
+  boundingObject Box {{ size {s} {s} {h} }}
 }}
 """
 
 
-def obstacle(defname, x, y, size, rgb):
+def obstacle(defname, x, y, size, rgb, height=None):
     r, g, b = rgb
+    h = height or size
     return f"""DEF {defname} Solid {{
-  translation {x} {y} {size / 2}
+  translation {x} {y} {h / 2}
   children [
     Shape {{
       appearance PBRAppearance {{ baseColor {r} {g} {b} roughness 1 metalness 0 }}
-      geometry Box {{ size {size} {size} {size} }}
+      geometry Box {{ size {size} {size} {h} }}
     }}
   ]
   name "{defname.lower()}"
-  boundingObject Box {{ size {size} {size} {size} }}
+  boundingObject Box {{ size {size} {size} {h} }}
 }}
 """
 
@@ -163,8 +164,8 @@ DEF FLOOR Solid {{
 
     # static obstacles and the moving box (the referee moves them)
     for k, (x, y) in enumerate([(-0.8, 0.5), (0.3, -0.6), (0.9, 0.7)]):
-        out.append(obstacle(f"OBS_{k}", x, y, A.STATIC_OBSTACLE_SIZE, (0.6, 0.45, 0.3)))
-    out.append(obstacle("MOVER", 0.0, 1.6, A.MOVER_SIZE, (0.95, 0.5, 0.1)))
+        out.append(obstacle(f"OBS_{k}", x, y, A.STATIC_OBSTACLE_SIZE, (0.6, 0.45, 0.3), A.OBSTACLE_HEIGHT))
+    out.append(obstacle("MOVER", 0.0, 1.6, A.MOVER_SIZE, (0.95, 0.5, 0.1), A.OBSTACLE_HEIGHT))
 
     # the AGV: Pioneer 3-AT with an M10P-like LiDAR and an Astra-like RGB-D camera
     out.append(f"""DEF AGV Pioneer3at {{

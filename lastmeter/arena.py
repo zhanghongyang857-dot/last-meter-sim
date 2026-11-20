@@ -46,8 +46,11 @@ DROPOFFS = [
 PARK_BAY = Zone("park_bay", 2.0, -2.5, 0.8, 0.6, 0.0)
 
 OBSTACLE_ZONE = Zone("obstacle_zone", 0.0, 0.0, 3.0, 2.4)
-STATIC_OBSTACLE_SIZE = 0.3
+STATIC_OBSTACLE_SIZE = 0.3   # footprint (m)
 MOVER_SIZE = 0.35
+OBSTACLE_HEIGHT = 0.45       # taller than the LiDAR plane (0.32 m) so the 2D scan sees it
+ITEM_SIZE = 0.25
+ITEM_HEIGHT = 0.4
 
 # item boxes behind each pickup station: (tag id, colour name, rgb)
 ITEMS = [
