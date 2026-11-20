@@ -32,7 +32,8 @@ LM_MODE=smoke LM_QUIT_AFTER=8 tools/run_batch.sh   # headless sensor check -> re
 `controllers/*/runtime.ini` points Webots at `.venv/bin/python`; edit the path on another machine.
 
 macOS 27 notes: Webots R2025a needs the nightly build (port-check fix), and `QT_PLUGIN_PATH`
-must point at the bundled Qt plugins (set in `tools/run_batch.sh`).
+must point at the bundled Qt plugins (set in `tools/run_batch.sh`). `tools/make_silent_webots.sh`
+makes a windowless copy so batch runs do not pop up windows.
 
 ## Layout
 

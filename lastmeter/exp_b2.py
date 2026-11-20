@@ -2,7 +2,7 @@
 
 The robot accelerates along y = START.y towards a box and brakes as soon as a LiDAR scan
 shows the box inside the trigger distance. Logged per run (truth used only for evaluation):
-  t_cross   first time the true front gap fell below the trigger distance
+  t_cross   first time the true front gap fell below the trigger distance (truth aligned to the robot clock)
   t_detect  scan time at which the robot saw it (and commanded the stop)
   t_stop    time the robot came to rest
   travel_cross_to_stop, travel_detect_to_stop, final_gap
@@ -51,7 +51,11 @@ def run(robot, io):
     speed_at_detect = None
     while io.step():
         tr = truth.update()
-        t, x = tr[0], tr[1]
+        # the referee's packet arrives one step late: carry the truth forward to the robot's clock
+        t = io.time()
+        x = tr[1] + (tr[1] - prev_x if prev_x is not None else 0.0) * ((t - tr[0]) / (io.dt_ms / 1000)) \
+            if prev_x is not None else tr[1]
+        x_truth = tr[1]
         gap_true = face - (x + HALF_LEN)
         if t_cross is None and gap_true <= trigger:
             t_cross, x_cross = t, x
@@ -61,13 +65,13 @@ def run(robot, io):
                 last_scan = io.time()
                 if front_gap(io.scan(), angles) <= trigger:
                     t_detect, x_detect = t, x
-                    speed_at_detect = (x - prev_x) / (io.dt_ms / 1000) if prev_x is not None else None
+                    speed_at_detect = (x_truth - prev_x) / (io.dt_ms / 1000) if prev_x is not None else None
         else:
             io.set_velocity(0.0, 0.0)
-            if prev_x is not None and abs(x - prev_x) < 1e-4 and t_stop is None and t - t_detect > 0.1:
-                t_stop, x_stop = t, x
+            if prev_x is not None and abs(x_truth - prev_x) < 1e-4 and t_stop is None and t - t_detect > 0.1:
+                t_stop, x_stop = t, x_truth
                 break
-        prev_x = x
+        prev_x = x_truth
         if t > 40:
             break
     res = {

@@ -4,3 +4,4 @@ __pycache__/
 results/raw/
 .venv/
 protos/
+.webots-batch/

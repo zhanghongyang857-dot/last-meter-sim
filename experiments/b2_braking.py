@@ -23,6 +23,7 @@ SPEEDS = [0.2, 0.35, 0.5, 0.7]
 DECELS = [0.0, 1.0, 0.5]           # 0 = simulated physics only
 TRIGGER = 1.0
 SCAN_S = 0.08
+STEP_S = 0.016   # one control step: the stop command takes effect on the next physics step
 SCENE = {"OBS_1": [3.0, 2.0], "OBS_2": [-3.0, 2.0], "MOVER": [3.2, -2.0]}
 
 
@@ -54,7 +55,7 @@ def main(skip_runs=False):
         "5 runs per row, box shifted so the crossing falls at different points of the 80 ms scan cycle. "
         "Distances are from the moment the true gap crossed the trigger to standstill.",
         "",
-        "| Decel limit | Speed (m/s) | Detection delay (ms), mean / max | Travel after crossing (cm), mean / max | Estimate (cm) |",
+        "| Decel limit | Speed (m/s) | Detection delay (ms), min / mean / max | Travel after crossing (cm), mean / max | Upper estimate (cm) |",
         "|---|---|---|---|---|",
     ]
     for a in DECELS:
@@ -63,23 +64,39 @@ def main(skip_runs=False):
             dd = np.array([r["detect_delay"] for r in rs]) * 1000
             tr = np.array([r["travel_cross_to_stop"] for r in rs]) * 100
             if a:
-                est = 100 * (v * SCAN_S + v * v / (2 * a))
-                est_s = f"{est:.1f} (worst-case scan wait + v²/2a)"
+                est = 100 * (v * (SCAN_S + STEP_S) + v * v / (2 * a))
+                est_s = f"{est:.1f}"
             else:
                 est_s = "— (physics only)"
             label = f"{a} m/s²" if a else "none (physics)"
-            lines.append(f"| {label} | {v} | {dd.mean():.0f} / {dd.max():.0f} | {tr.mean():.1f} / {tr.max():.1f} | {est_s} |")
+            lines.append(f"| {label} | {v} | {dd.min():.0f} / {dd.mean():.0f} / {dd.max():.0f} | {tr.mean():.1f} / {tr.max():.1f} | {est_s} |")
     lines += [
+        "",
+        "Upper estimate: d = v·(T_scan + T_step) + v²/(2a), with T_scan = 80 ms (worst-case wait for the next scan) "
+        "and T_step = 16 ms (the stop command acts on the next control step).",
         "",
         "## Reading the results",
         "",
-        "- The detection delay is bounded by the scan period: the box is seen at the first scan after it crosses the trigger, 0–80 ms later.",
-        "- With a 1 m/s² ramp the robot needs about 0.3 m from 0.7 m/s; the simulation adds no processing or motor latency, so on the real robot we add the measured latency budget (about 0.15 s, 0.1 m at 0.7 m/s) and a 0.15 m margin, giving the ~0.6 m trigger distance used in the proposal.",
-        "- Halving the speed to 0.35 m/s cuts the distance by more than a factor of three (27 cm to 7.5 cm at 1 m/s²), which is why the obstacle zone is driven at 0.35 m/s.",
+        "- The box is seen at the first scan after it crosses the trigger, so the delay is bounded by the 80 ms scan period. "
+        "A small negative delay means the scan triggered slightly early: the 3 cm LiDAR noise can put a point inside the "
+        "trigger before the true gap reaches it, which matters most at low speed.",
+        "- With a 1 m/s² ramp the robot needs about 0.3 m from 0.7 m/s, inside the upper estimate in every run.",
+        "- Halving the speed to 0.35 m/s cuts the distance by more than a factor of three (27 cm to 7.5 cm at 1 m/s²), "
+        "which is why the obstacle zone is driven at 0.35 m/s.",
+        "",
+        "## From the measurement to the trigger distance on the real robot",
+        "",
+        "d_trigger = v·(T_scan + T_lat) + v²/(2a) + margin",
+        "",
+        "T_scan = 0.083 s (12 Hz) is measured here; T_lat (perception, planning and command latency on the Raspberry Pi) "
+        "and a (the base controller's deceleration) are **assumptions** until we can measure them on the real robot: "
+        "with T_lat = 0.15 s, a = 1.0 m/s² and a 0.15 m margin, d_trigger ≈ 0.16 + 0.25 + 0.15 ≈ 0.56 m at 0.7 m/s and "
+        "≈ 0.08 + 0.06 + 0.15 ≈ 0.29 m at 0.35 m/s.",
         "",
         "## Limits",
         "",
-        "The simulated motors stop almost instantly when no ramp is applied; the real base controller's deceleration is unknown until training, so the 1.0 and 0.5 m/s² rows bracket it. Processing and command latency are zero in simulation.",
+        "The simulated motors stop almost instantly when no ramp is applied; the real base controller's deceleration is unknown "
+        "until training, so the 1.0 and 0.5 m/s² rows bracket it. Processing latency is zero in simulation.",
     ]
     (OUT / "b2_table.md").write_text("\n".join(lines) + "\n")
     plot(results)
@@ -97,8 +114,8 @@ def plot(results):
         ax.scatter([r["speed"] for r in rs], [100 * r["travel_cross_to_stop"] for r in rs], color=c, s=18,
                    label=f"measured, {'physics only' if not a else f'{a} m/s² ramp'}")
         if a:
-            ax.plot(vv, 100 * (vv * SCAN_S + vv ** 2 / (2 * a)), color=c, ls="--", lw=1,
-                    label=f"estimate, {a} m/s²")
+            ax.plot(vv, 100 * (vv * (SCAN_S + STEP_S) + vv ** 2 / (2 * a)), color=c, ls="--", lw=1,
+                    label=f"upper estimate, {a} m/s²")
     ax.set_xlabel("speed (m/s)")
     ax.set_ylabel("travel from trigger crossing to stop (cm)")
     ax.set_title("B2: stopping distance, 12 Hz LiDAR")

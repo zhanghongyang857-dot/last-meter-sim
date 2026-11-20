@@ -5,8 +5,11 @@ set -u
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 WORLD="${1:-$ROOT/worlds/delivery_arena.wbt}"
 LIMIT="${2:-300}"
-WEBOTS=/Applications/Webots.app/Contents/MacOS/webots
-export QT_PLUGIN_PATH=/Applications/Webots.app/Contents/lib/webots/qt/plugins
+# Prefer a local copy marked LSBackgroundOnly (no window, no Dock icon); see tools/make_silent_webots.sh.
+APP=/Applications/Webots.app
+[ -d "$ROOT/.webots-batch/Webots.app" ] && APP="$ROOT/.webots-batch/Webots.app"
+WEBOTS="$APP/Contents/MacOS/webots"
+export QT_PLUGIN_PATH="$APP/Contents/lib/webots/qt/plugins"
 export QT_QPA_PLATFORM_PLUGIN_PATH=$QT_PLUGIN_PATH/platforms
 "$WEBOTS" --batch --mode=fast --no-rendering --minimize --stdout --stderr "$WORLD" &
 PID=$!
