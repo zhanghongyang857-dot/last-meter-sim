@@ -34,9 +34,9 @@ CARD_STAND = (-2.3, -2.95)          # task card on the south wall, read from the
 CARD_VIEW = Zone("card_view", -2.3, -2.15, 0.7, 0.7, -1.5708)
 
 PICKUPS = [
-    Zone("pickup_0", -2.0, 2.45, 0.7, 0.7, 1.5708),
-    Zone("pickup_1", 0.0, 2.45, 0.7, 0.7, 1.5708),
-    Zone("pickup_2", 2.0, 2.45, 0.7, 0.7, 1.5708),
+    Zone("pickup_0", -2.0, 2.0, 0.7, 0.7, 1.5708),
+    Zone("pickup_1", 0.0, 2.0, 0.7, 0.7, 1.5708),
+    Zone("pickup_2", 2.0, 2.0, 0.7, 0.7, 1.5708),
 ]
 DROPOFFS = [
     Zone("dropoff_0", 3.45, 1.0, 0.7, 0.7, 0.0),
@@ -58,6 +58,12 @@ ITEMS = [
     (11, "green", (0.1, 0.7, 0.2)),
     (12, "blue", (0.1, 0.3, 0.9)),
 ]
+
+
+def item_xy(station_index: int) -> tuple[float, float]:
+    """Centre of the item box that belongs to a pickup station (against the north wall)."""
+    st = PICKUPS[station_index]
+    return st.x, ARENA_Y / 2 - ITEM_SIZE / 2 - 0.075
 
 
 def task_card_id(pickup: int, dropoff: int) -> int:

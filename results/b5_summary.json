@@ -1,0 +1,721 @@
+[
+  {
+    "tag": "card1_o0",
+    "target": "card",
+    "offset": "side 0 cm, yaw -20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o1",
+    "target": "card",
+    "offset": "side 0 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      0,
+      1
+    ],
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o2",
+    "target": "card",
+    "offset": "side 0 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o3",
+    "target": "card",
+    "offset": "side 15 cm, yaw -20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o4",
+    "target": "card",
+    "offset": "side 15 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      0,
+      1
+    ],
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o5",
+    "target": "card",
+    "offset": "side 15 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o6",
+    "target": "card",
+    "offset": "side 30 cm, yaw -20\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      0,
+      1
+    ],
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o7",
+    "target": "card",
+    "offset": "side 30 cm, yaw +0\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o8",
+    "target": "card",
+    "offset": "side 30 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card1_o9",
+    "target": "card",
+    "offset": "0.4 m further",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      0,
+      1
+    ],
+    "expect": [
+      0,
+      1
+    ]
+  },
+  {
+    "tag": "card4_o0",
+    "target": "card",
+    "offset": "side 0 cm, yaw -20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o1",
+    "target": "card",
+    "offset": "side 0 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      2,
+      0
+    ],
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o2",
+    "target": "card",
+    "offset": "side 0 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o3",
+    "target": "card",
+    "offset": "side 15 cm, yaw -20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o4",
+    "target": "card",
+    "offset": "side 15 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      2,
+      0
+    ],
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o5",
+    "target": "card",
+    "offset": "side 15 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o6",
+    "target": "card",
+    "offset": "side 30 cm, yaw -20\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      2,
+      0
+    ],
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o7",
+    "target": "card",
+    "offset": "side 30 cm, yaw +0\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o8",
+    "target": "card",
+    "offset": "side 30 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "card4_o9",
+    "target": "card",
+    "offset": "0.4 m further",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      2,
+      0
+    ],
+    "expect": [
+      2,
+      0
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o0",
+    "target": "item",
+    "offset": "side 0 cm, yaw -20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o1",
+    "target": "item",
+    "offset": "side 0 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      10,
+      "red"
+    ],
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o2",
+    "target": "item",
+    "offset": "side 0 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o3",
+    "target": "item",
+    "offset": "side 15 cm, yaw -20\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      10,
+      "red"
+    ],
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o4",
+    "target": "item",
+    "offset": "side 15 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      10,
+      "red"
+    ],
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o5",
+    "target": "item",
+    "offset": "side 15 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o6",
+    "target": "item",
+    "offset": "side 30 cm, yaw -20\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      10,
+      "red"
+    ],
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o7",
+    "target": "item",
+    "offset": "side 30 cm, yaw +0\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o8",
+    "target": "item",
+    "offset": "side 30 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s0_o9",
+    "target": "item",
+    "offset": "0.4 m further",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      10,
+      "red"
+    ],
+    "expect": [
+      10,
+      "red"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o0",
+    "target": "item",
+    "offset": "side 0 cm, yaw -20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o1",
+    "target": "item",
+    "offset": "side 0 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      11,
+      "green"
+    ],
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o2",
+    "target": "item",
+    "offset": "side 0 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o3",
+    "target": "item",
+    "offset": "side 15 cm, yaw -20\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      11,
+      "green"
+    ],
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o4",
+    "target": "item",
+    "offset": "side 15 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      11,
+      "green"
+    ],
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o5",
+    "target": "item",
+    "offset": "side 15 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o6",
+    "target": "item",
+    "offset": "side 30 cm, yaw -20\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      11,
+      "green"
+    ],
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o7",
+    "target": "item",
+    "offset": "side 30 cm, yaw +0\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o8",
+    "target": "item",
+    "offset": "side 30 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s1_o9",
+    "target": "item",
+    "offset": "0.4 m further",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      11,
+      "green"
+    ],
+    "expect": [
+      11,
+      "green"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o0",
+    "target": "item",
+    "offset": "side 0 cm, yaw -20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o1",
+    "target": "item",
+    "offset": "side 0 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      12,
+      "blue"
+    ],
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o2",
+    "target": "item",
+    "offset": "side 0 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o3",
+    "target": "item",
+    "offset": "side 15 cm, yaw -20\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      12,
+      "blue"
+    ],
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o4",
+    "target": "item",
+    "offset": "side 15 cm, yaw +0\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      12,
+      "blue"
+    ],
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o5",
+    "target": "item",
+    "offset": "side 15 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o6",
+    "target": "item",
+    "offset": "side 30 cm, yaw -20\u00b0",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      12,
+      "blue"
+    ],
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o7",
+    "target": "item",
+    "offset": "side 30 cm, yaw +0\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o8",
+    "target": "item",
+    "offset": "side 30 cm, yaw +20\u00b0",
+    "correct": false,
+    "code_correct": false,
+    "frames": 30,
+    "result": null,
+    "expect": [
+      12,
+      "blue"
+    ]
+  },
+  {
+    "tag": "item_p0_s2_o9",
+    "target": "item",
+    "offset": "0.4 m further",
+    "correct": true,
+    "code_correct": true,
+    "frames": 4,
+    "result": [
+      12,
+      "blue"
+    ],
+    "expect": [
+      12,
+      "blue"
+    ]
+  }
+]

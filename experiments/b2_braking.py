@@ -88,7 +88,7 @@ def main(skip_runs=False):
         "",
         "d_trigger = v·(T_scan + T_lat) + v²/(2a) + margin",
         "",
-        "T_scan = 0.083 s (12 Hz) is measured here; T_lat (perception, planning and command latency on the Raspberry Pi) "
+        "T_scan = 0.083 s is the nominal M10P period (12 Hz; the simulation uses 80 ms); T_lat (perception, planning and command latency on the Raspberry Pi) "
         "and a (the base controller's deceleration) are **assumptions** until we can measure them on the real robot: "
         "with T_lat = 0.15 s, a = 1.0 m/s² and a 0.15 m margin, d_trigger ≈ 0.16 + 0.25 + 0.15 ≈ 0.56 m at 0.7 m/s and "
         "≈ 0.08 + 0.06 + 0.15 ≈ 0.29 m at 0.35 m/s.",

@@ -59,7 +59,7 @@ def tag_plate(tag_id, x, y, z, yaw, size=0.16):
 
 def item_box(i, station):
     tag_id, colour, (r, g, b) = A.ITEMS[i]
-    x, y = station.x, station.y + station.sy / 2 + 0.2
+    x, y = A.item_xy(i)
     s, h = A.ITEM_SIZE, A.ITEM_HEIGHT
     return f"""DEF ITEM_{i} Solid {{
   translation {x} {y} {h / 2}

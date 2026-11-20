@@ -31,8 +31,9 @@ def arena_map_points(step=0.02) -> np.ndarray:
     pts = [_rect_points(0, 0, 2 * hx, 2 * hy, step)]                      # inner wall faces
     cx, cy = A.CARD_STAND
     pts.append(_rect_points(cx, cy, 0.3, 0.04, step))
-    for st in A.PICKUPS:
-        pts.append(_rect_points(st.x, st.y + st.sy / 2 + 0.2, A.ITEM_SIZE, A.ITEM_SIZE, step))
+    for i in range(len(A.PICKUPS)):
+        ix, iy = A.item_xy(i)
+        pts.append(_rect_points(ix, iy, A.ITEM_SIZE, A.ITEM_SIZE, step))
     for z in A.DROPOFFS:
         pts.append(_rect_points(z.x + z.sx / 2 + 0.15, z.y, 0.2, 0.2, step))
     return np.vstack(pts)
