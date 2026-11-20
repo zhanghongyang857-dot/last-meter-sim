@@ -55,27 +55,27 @@ Pose {
   ]
 }  # start
 Pose {
-  translation -2.0 2.335 0.0005
+  translation -2.0 2.365 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.95 0.75 0.1 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # pickup_0_n
 Pose {
-  translation -2.0 1.6649999999999998 0.0005
+  translation -2.0 1.635 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.95 0.75 0.1 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # pickup_0_s
 Pose {
-  translation -1.6649999999999998 2.0 0.0005
+  translation -1.635 2.0 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -85,7 +85,7 @@ Pose {
   ]
 }  # pickup_0_e
 Pose {
-  translation -2.335 2.0 0.0005
+  translation -2.365 2.0 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -95,27 +95,27 @@ Pose {
   ]
 }  # pickup_0_w
 Pose {
-  translation 0.0 2.335 0.0005
+  translation 0.0 2.365 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.95 0.75 0.1 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # pickup_1_n
 Pose {
-  translation 0.0 1.6649999999999998 0.0005
+  translation 0.0 1.635 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.95 0.75 0.1 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # pickup_1_s
 Pose {
-  translation 0.33499999999999996 2.0 0.0005
+  translation 0.365 2.0 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -125,7 +125,7 @@ Pose {
   ]
 }  # pickup_1_e
 Pose {
-  translation -0.33499999999999996 2.0 0.0005
+  translation -0.365 2.0 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -135,27 +135,27 @@ Pose {
   ]
 }  # pickup_1_w
 Pose {
-  translation 2.0 2.335 0.0005
+  translation 2.0 2.365 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.95 0.75 0.1 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # pickup_2_n
 Pose {
-  translation 2.0 1.6649999999999998 0.0005
+  translation 2.0 1.635 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.95 0.75 0.1 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # pickup_2_s
 Pose {
-  translation 2.335 2.0 0.0005
+  translation 2.365 2.0 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -165,7 +165,7 @@ Pose {
   ]
 }  # pickup_2_e
 Pose {
-  translation 1.6649999999999998 2.0 0.0005
+  translation 1.635 2.0 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -175,27 +175,27 @@ Pose {
   ]
 }  # pickup_2_w
 Pose {
-  translation 3.45 1.3350000000000002 0.0005
+  translation 3.45 1.365 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.2 0.5 0.95 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # dropoff_0_n
 Pose {
-  translation 3.45 0.665 0.0005
+  translation 3.45 0.635 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.2 0.5 0.95 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # dropoff_0_s
 Pose {
-  translation 3.785 1.0 0.0005
+  translation 3.8150000000000004 1.0 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -205,7 +205,7 @@ Pose {
   ]
 }  # dropoff_0_e
 Pose {
-  translation 3.115 1.0 0.0005
+  translation 3.085 1.0 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -215,27 +215,27 @@ Pose {
   ]
 }  # dropoff_0_w
 Pose {
-  translation 3.45 -0.265 0.0005
+  translation 3.45 -0.235 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.2 0.5 0.95 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # dropoff_1_n
 Pose {
-  translation 3.45 -0.9349999999999999 0.0005
+  translation 3.45 -0.965 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.2 0.5 0.95 roughness 1 metalness 0 }
-      geometry Box { size 0.7 0.03 0.001 }
+      geometry Box { size 0.76 0.03 0.001 }
     }
   ]
 }  # dropoff_1_s
 Pose {
-  translation 3.785 -0.6 0.0005
+  translation 3.8150000000000004 -0.6 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -245,7 +245,7 @@ Pose {
   ]
 }  # dropoff_1_e
 Pose {
-  translation 3.115 -0.6 0.0005
+  translation 3.085 -0.6 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -255,27 +255,27 @@ Pose {
   ]
 }  # dropoff_1_w
 Pose {
-  translation 2.0 -2.2125000000000004 0.0005
+  translation 2.0 -2.1875 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.95 0.95 0.95 roughness 1 metalness 0 }
-      geometry Box { size 0.8 0.025 0.001 }
+      geometry Box { size 0.8500000000000001 0.025 0.001 }
     }
   ]
 }  # park_bay_n
 Pose {
-  translation 2.0 -2.7874999999999996 0.0005
+  translation 2.0 -2.8125 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
       appearance PBRAppearance { baseColor 0.95 0.95 0.95 roughness 1 metalness 0 }
-      geometry Box { size 0.8 0.025 0.001 }
+      geometry Box { size 0.8500000000000001 0.025 0.001 }
     }
   ]
 }  # park_bay_s
 Pose {
-  translation 2.3874999999999997 -2.5 0.0005
+  translation 2.4125 -2.5 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {
@@ -285,7 +285,7 @@ Pose {
   ]
 }  # park_bay_e
 Pose {
-  translation 1.6125 -2.5 0.0005
+  translation 1.5875000000000001 -2.5 0.0005
   rotation 0 0 1 0.0
   children [
     Shape {

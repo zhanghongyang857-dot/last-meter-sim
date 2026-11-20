@@ -29,13 +29,13 @@ def floor_patch(name, x, y, sx, sy, rgb, yaw=0.0):
 
 
 def outline(name, zone, rgb, w=0.03):
-    """Four thin lines around a zone (what the referee sees as the box)."""
+    """Four thin lines drawn just outside a zone, so the zone's inside is its full nominal size."""
     x, y, sx, sy = zone.x, zone.y, zone.sx, zone.sy
     parts = [
-        floor_patch(f"{name}_n", x, y + sy / 2 - w / 2, sx, w, rgb),
-        floor_patch(f"{name}_s", x, y - sy / 2 + w / 2, sx, w, rgb),
-        floor_patch(f"{name}_e", x + sx / 2 - w / 2, y, w, sy, rgb),
-        floor_patch(f"{name}_w", x - sx / 2 + w / 2, y, w, sy, rgb),
+        floor_patch(f"{name}_n", x, y + sy / 2 + w / 2, sx + 2 * w, w, rgb),
+        floor_patch(f"{name}_s", x, y - sy / 2 - w / 2, sx + 2 * w, w, rgb),
+        floor_patch(f"{name}_e", x + sx / 2 + w / 2, y, w, sy, rgb),
+        floor_patch(f"{name}_w", x - sx / 2 - w / 2, y, w, sy, rgb),
     ]
     return "".join(parts)
 

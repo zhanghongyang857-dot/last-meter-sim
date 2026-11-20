@@ -6,6 +6,7 @@ Mode comes from the LM_MODE environment variable, or else the first controller a
   b1      odometry drift experiment (see lastmeter/exp_b1.py)
   b2      stopping-distance experiment (see lastmeter/exp_b2.py)
   vision  task-card / item recognition test (see lastmeter/exp_vision.py)
+  nav     navigation stop-accuracy test; park  parking test (see lastmeter/exp_nav.py)
 """
 import json
 import os
@@ -100,4 +101,14 @@ def vision():
     exp_vision.run(robot, io)
 
 
-{"teleop": teleop, "smoke": smoke, "b1": b1, "b2": b2, "vision": vision}[mode]()
+def nav():
+    from lastmeter import exp_nav
+    exp_nav.run(robot, io, "nav")
+
+
+def park():
+    from lastmeter import exp_nav
+    exp_nav.run(robot, io, "park")
+
+
+{"teleop": teleop, "smoke": smoke, "b1": b1, "b2": b2, "vision": vision, "nav": nav, "park": park}[mode]()

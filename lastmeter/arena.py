@@ -72,3 +72,34 @@ def task_card_id(pickup: int, dropoff: int) -> int:
 
 def decode_task_card(tag_id: int) -> tuple[int, int]:
     return tag_id // 2, tag_id % 2
+
+# Pioneer 3-AT wheels (from the Webots PROTO): centres at (±0.1331, ±0.197) m, radius 0.11 m, width 0.095 m.
+WHEEL_CENTRES = [(0.1331, 0.197), (-0.1331, 0.197), (0.1331, -0.197), (-0.1331, -0.197)]
+WHEEL_HALF_LEN = 0.11
+WHEEL_HALF_WIDTH = 0.0475
+
+
+def wheel_corners(x, y, yaw):
+    """Ground-contact rectangles of the four wheels in the world frame: list of 4x2 arrays."""
+    import math
+    c, s = math.cos(yaw), math.sin(yaw)
+    out = []
+    for wx, wy in WHEEL_CENTRES:
+        pts = []
+        for dx, dy in ((1, 1), (1, -1), (-1, -1), (-1, 1)):
+            px, py = wx + dx * WHEEL_HALF_LEN, wy + dy * WHEEL_HALF_WIDTH
+            pts.append((x + c * px - s * py, y + s * px + c * py))
+        out.append(pts)
+    return out
+
+
+def footprint_corners(x, y, yaw):
+    import math
+    c, s = math.cos(yaw), math.sin(yaw)
+    hl, hw = ROBOT_LENGTH / 2, ROBOT_WIDTH / 2
+    return [(x + c * px - s * py, y + s * px + c * py) for px, py in ((hl, hw), (hl, -hw), (-hl, -hw), (-hl, hw))]
+
+
+def inside(zone, pts, margin=0.0):
+    """True if every point lies inside the (axis-aligned) zone shrunk by `margin`."""
+    return all(abs(px - zone.x) <= zone.sx / 2 - margin and abs(py - zone.y) <= zone.sy / 2 - margin for px, py in pts)
