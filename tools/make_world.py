@@ -121,8 +121,8 @@ WorldInfo {{
   basicTimeStep 16
 }}
 Viewpoint {{
-  orientation -0.5 0.5 0.7 1.9
-  position 0 -7.5 8.5
+  orientation -0.4682 0.4682 0.7493 1.8554
+  position -0.000 -5.341 10.336
 }}
 Background {{ skyColor [ 0.85 0.88 0.92 ] }}
 DirectionalLight {{ direction -0.3 0.4 -1 intensity 2.5 castShadows FALSE }}
@@ -206,6 +206,11 @@ DEF FLOOR Solid {{
       name "truth"
       channel 7
     }}
+    Emitter {{
+      name "status"
+      channel 8
+      range -1
+    }}
   ]
 }}
 DEF REFEREE Robot {{
@@ -213,7 +218,10 @@ DEF REFEREE Robot {{
   controller "referee"
   controllerArgs [ ]
   supervisor TRUE
-  children [ Emitter {{ name "truth_tx" channel 7 range -1 }} ]
+  children [
+    Emitter {{ name "truth_tx" channel 7 range -1 }}
+    Receiver {{ name "status_rx" channel 8 }}
+  ]
 }}
 """)
     return "".join(out)

@@ -8,6 +8,7 @@ Environment variables (set when launching Webots in batch mode):
   LM_ITEMS       JSON list: LM_ITEMS[station] = index of the item box placed at that station
   LM_MOVER       JSON {"from": [x, y], "to": [x, y], "speed": m/s, "trigger": m, "after": s}: push the MOVER
                  box from -> to once the AGV is within `trigger` of the crossing midpoint (not before `after`)
+  LM_MOVIE       mp4 path: record the 3D view (needs rendering) with the robot's status log overlaid
   LM_REFEREE_OUT JSON path: contacts with obstacles and minimum clearance (rewritten every second)
 """
 import json
@@ -82,6 +83,26 @@ stats = {"contacts": 0, "contacts_by": {}, "min_clearance": math.inf, "min_clear
          "mover_started_at": None}
 in_contact = {name: False for name, _ in obstacles}
 last_write = 0.0
+status_rx = sup.getDevice("status_rx")
+status_rx.enable(dt)
+status_lines = []
+movie = os.environ.get("LM_MOVIE")
+done_at = None
+if movie:
+    sup.movieStartRecording(movie, 1280, 720, 0, 90, 1, False)
+
+
+def overlay(t):
+    sup.setLabel(0, f"Last Meter Sim  t = {t:5.1f} s", 0.01, 0.01, 0.06, 0x202020, 0.0, "Arial")
+    for i, line in enumerate(status_lines[-8:]):
+        sup.setLabel(1 + i, line, 0.01, 0.07 + 0.045 * i, 0.05, 0x0B3D91, 0.0, "Lucida Console")
+
+
+def finish():
+    if movie:
+        sup.movieStopRecording()
+        while not sup.movieIsReady():
+            sup.step(dt)
 
 while sup.step(dt) != -1:
     x, y, _ = agv.getPosition()
@@ -108,6 +129,11 @@ while sup.step(dt) != -1:
                 mover_active = False
             else:
                 f.setSFVec3f([px + step * (gx - px) / d, py + step * (gy - py) / d, pz])
+    while status_rx.getQueueLength() > 0:
+        status_lines.append(status_rx.getString())
+        status_rx.nextPacket()
+    if movie:
+        overlay(t)
     if ref_out:
         for name, half in obstacles:
             ox, oy, _ = sup.getFromDef(name).getPosition()
@@ -125,9 +151,12 @@ while sup.step(dt) != -1:
             last_write = t
             with open(ref_out, "w") as fh:
                 json.dump(stats, fh)
-    if t >= quit_after:
+    if movie and status_lines and "DONE" in status_lines[-1] and done_at is None:
+        done_at = t
+    if t >= quit_after or (done_at is not None and t > done_at + 3.0):
         if ref_out:
             with open(ref_out, "w") as fh:
                 json.dump(stats, fh)
+        finish()
         sup.simulationQuit(0)
         break

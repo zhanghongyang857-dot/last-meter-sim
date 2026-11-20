@@ -34,7 +34,12 @@ class Mission:
     def log(self, state, msg):
         t = round(self.io.time(), 3)
         self.status.append({"t": t, "state": state, "msg": msg})
-        print(f"[{t:7.2f} s] {state:<12} {msg}")
+        line = f"[{t:7.2f} s] {state:<12} {msg}"
+        print(line)
+        try:
+            self.io.robot.getDevice("status").send(line.encode())
+        except Exception:   # older worlds without the status emitter
+            pass
         self.on_event(state)
 
     # --- perception ------------------------------------------------------------------------------

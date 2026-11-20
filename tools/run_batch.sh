@@ -11,7 +11,9 @@ APP=/Applications/Webots.app
 WEBOTS="$APP/Contents/MacOS/webots"
 export QT_PLUGIN_PATH="$APP/Contents/lib/webots/qt/plugins"
 export QT_QPA_PLATFORM_PLUGIN_PATH=$QT_PLUGIN_PATH/platforms
-"$WEBOTS" --batch --mode=fast --no-rendering --minimize --stdout --stderr "$WORLD" &
+RENDER_FLAG=--no-rendering
+[ "${LM_RENDER:-0}" = "1" ] && RENDER_FLAG=""        # needed for movie recording
+"$WEBOTS" --batch --mode=fast $RENDER_FLAG --minimize --stdout --stderr "$WORLD" &
 PID=$!
 for ((i = 0; i < LIMIT; i++)); do
   kill -0 "$PID" 2>/dev/null || { wait "$PID"; exit $?; }
