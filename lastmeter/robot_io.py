@@ -33,11 +33,17 @@ class RobotIO:
         self.camera = robot.getDevice("camera")
         self.depth = robot.getDevice("depth")
         self.camera_on = False
+        self.accel_limit = None   # m/s^2; models the base controller's velocity ramp when set
+        self._v = 0.0
 
     # --- actuation -------------------------------------------------------------------
     def set_velocity(self, v: float, w: float) -> None:
         """Body velocity command: v forward (m/s), w yaw rate (rad/s), clipped to the platform limit."""
         v = max(-TOP_SPEED, min(TOP_SPEED, v))
+        if self.accel_limit:
+            dv = self.accel_limit * self.dt_ms / 1000
+            v = max(self._v - dv, min(self._v + dv, v))
+        self._v = v
         left = (v - w * TRACK_WIDTH / 2) / WHEEL_RADIUS
         right = (v + w * TRACK_WIDTH / 2) / WHEEL_RADIUS
         scale = max(1.0, abs(left) / MAX_WHEEL_SPEED, abs(right) / MAX_WHEEL_SPEED)

@@ -46,7 +46,8 @@ def load(path):
 
 
 def yaw_err(a, b):
-    return np.degrees(np.abs(np.angle(np.exp(1j * (a - b)))))
+    """Cumulative heading error (deg): both headings unwrapped, so a 230° error is not folded to 130°."""
+    return np.degrees(np.abs(np.unwrap(a) - np.unwrap(b)))
 
 
 def errors(d, prefix):
@@ -110,7 +111,43 @@ def write_table(calib, rows):
             f"| {r['route']} | {r['param']} {unit[r['route']]} | {r['raw_pos_end']:.1f} | {r['raw_yaw_end']:.1f} | "
             f"{r['cal_pos_end']:.1f} | {r['cal_yaw_end']:.1f} | {r['icp_pos_end']:.1f} | {r['icp_yaw_end']:.2f} | "
             f"{r['icp_pos_max']:.1f} | {r['icp_yaw_max']:.2f} |")
+    lines += METHOD_AND_READING
     (OUT / "b1_table.md").write_text("\n".join(lines) + "\n")
+
+
+METHOD_AND_READING = [
+    "",
+    "## Method",
+    "",
+    "- Routes (open-loop velocity commands from the start zone): straight 3 m; spin in place 2 turns; "
+    "square with 1 m sides and 90° turn commands at 0.8 rad/s. One run per speed, 5 speeds per route "
+    "(15 runs); the simulation is deterministic, so repeating a run with the same speed gives the same result.",
+    "- Heading error is cumulative (both headings unwrapped), so errors above 180° are not folded back.",
+    "- Ground truth: the Webots supervisor (referee), used only for evaluation. All three estimators start "
+    "from the true start pose because this experiment measures drift, not initial localisation.",
+    "- ICP: scan-to-map point-to-point ICP on every LiDAR scan (12.5 Hz, every 2nd of 1636 points), map = "
+    "walls, task-card stand, item boxes and drop-off signs; the 4 random obstacles are not in the map.",
+    "- Raw = geometric track width 0.40 m; calibrated = effective track width from the calibration spin, "
+    "computed from encoders vs ICP only (the truth-based value is the same, 0.585 m).",
+    "",
+    "## Reading the results",
+    "",
+    "- **Straight lines are fine, turns are not.** Driving straight, heading error stays at 0° and position "
+    "error is 0.3–3.9 cm over 3 m (growing with speed). Turning on the spot, the encoders report about 1.46× "
+    "the real rotation: two commanded turns end about 230° off.",
+    "- **One calibration helps but is not enough.** With the effective track width the square closes to "
+    "about 6 cm / 2°, but the residual spin error grows with turn rate (0.8° at 0.5 rad/s, 3.2° at 2.0 rad/s): "
+    "slip depends on speed, so a single constant cannot remove it.",
+    "- **Scan-to-map ICP bounds the error.** With the known walls and fixtures as the map, the error stays "
+    "below 1 cm and about 1° on every route.",
+    "",
+    "## Limits",
+    "",
+    "The simulated floor friction, a perfectly known map, a small wall-rich arena and Gaussian 3 cm LiDAR noise "
+    "make this a best case. On the real robot we expect larger slip variation (floor, load, battery), map "
+    "differences and occlusions by people and obstacles, so the plan is to repeat the calibration spin on the "
+    "real floor and keep the speed-dependent turn limit.",
+]
 
 
 def plot(track):
@@ -118,20 +155,25 @@ def plot(track):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
-    fig, axes = plt.subplots(1, 3, figsize=(15, 4.2))
-    for ax, (route, p) in zip(axes, [("straight", 0.5), ("spin", 1.2), ("square", 0.4)]):
-        d = load(RAW / f"b1_{route}_{p}.csv")
-        x = d["t"] - d["t"][0]
-        for name, pre, style in (("raw odometry", "r", "C3-"), ("calibrated odometry", "c", "C1--"),
-                                 ("odometry + ICP", "l", "C0-")):
-            _, yaw = errors(d, pre)
-            ax.plot(x, yaw, style, label=name)
-        ax.set_title(f"{route} ({p} {'rad/s' if route == 'spin' else 'm/s'})")
+    fig, axes = plt.subplots(1, 3, figsize=(15, 4.4))
+    estimators = (("raw odometry", "r", "C3", ":"), ("calibrated odometry", "c", "C1", "--"),
+                  ("odometry + ICP", "l", "C0", "-"))
+    for ax, (route, params) in zip(axes, ROUTES.items()):
+        for name, pre, colour, ls in estimators:
+            for i, p in enumerate(params):
+                d = load(RAW / f"b1_{route}_{p}.csv")
+                _, yaw = errors(d, pre)
+                ax.plot(d["t"] - d["t"][0], yaw, color=colour, ls=ls, lw=1, alpha=0.4 + 0.12 * i,
+                        label=name if i == len(params) - 1 else None)
+        unit = "rad/s" if route == "spin" else "m/s"
+        ax.set_title(f"{route}: {len(params)} runs, {params[0]}–{params[-1]} {unit}")
+        ax.set_yscale("symlog", linthresh=0.1)
+        ax.set_ylim(0, 500)
         ax.set_xlabel("time (s)")
-        ax.set_ylabel("heading error (°)")
-        ax.grid(alpha=0.3)
-    axes[0].legend()
-    fig.suptitle("B1: heading error against ground truth")
+        ax.set_ylabel("cumulative heading error (°)")
+        ax.grid(alpha=0.3, which="both")
+    axes[0].legend(fontsize=8)
+    fig.suptitle("B1: heading error against ground truth (darker = faster run)")
     fig.tight_layout()
     fig.savefig(OUT / "b1_heading_error.png", dpi=150)
 

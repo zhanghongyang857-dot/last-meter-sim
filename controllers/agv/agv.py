@@ -4,6 +4,7 @@ Mode comes from the LM_MODE environment variable, or else the first controller a
   teleop  drive with the arrow keys (GUI)
   smoke   short scripted drive that checks every sensor and writes results/smoke.json
   b1      odometry drift experiment (see lastmeter/exp_b1.py)
+  b2      stopping-distance experiment (see lastmeter/exp_b2.py)
 """
 import json
 import os
@@ -88,4 +89,9 @@ def b1():
     exp_b1.run(robot, io)
 
 
-{"teleop": teleop, "smoke": smoke, "b1": b1}[mode]()
+def b2():
+    from lastmeter import exp_b2
+    exp_b2.run(robot, io)
+
+
+{"teleop": teleop, "smoke": smoke, "b1": b1, "b2": b2}[mode]()
