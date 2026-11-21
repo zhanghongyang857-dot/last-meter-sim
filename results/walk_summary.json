@@ -1,0 +1,46 @@
+[
+ {
+  "scene": 0,
+  "speed": 1.028139321400286,
+  "contacts": 0,
+  "contacts_by": {},
+  "clear_cm": 62.26495232735492,
+  "mover_started": true,
+  "arrived": true,
+  "engaged": true,
+  "leg_s": 17.951999999999998
+ },
+ {
+  "scene": 1,
+  "speed": 0.9449173141094228,
+  "contacts": 0,
+  "contacts_by": {},
+  "clear_cm": 47.992250478485076,
+  "mover_started": true,
+  "arrived": true,
+  "engaged": true,
+  "leg_s": 18.624
+ },
+ {
+  "scene": 2,
+  "speed": 1.1302783145597,
+  "contacts": 0,
+  "contacts_by": {},
+  "clear_cm": 32.74958227966373,
+  "mover_started": true,
+  "arrived": true,
+  "engaged": true,
+  "leg_s": 19.312
+ },
+ {
+  "scene": 3,
+  "speed": 1.0398982537214507,
+  "contacts": 0,
+  "contacts_by": {},
+  "clear_cm": 18.839103829396088,
+  "mover_started": true,
+  "arrived": true,
+  "engaged": true,
+  "leg_s": 29.92
+ }
+]

@@ -89,5 +89,5 @@ def run_avoid(robot, io):
         rep["arrived"] = ok
         stops.append(rep)
     return {"pickup": k, "dropoff": j, "stops": stops, "duration_s": io.time() - t0,
-            "stop_events": mon.stops, "replans": mon.replans, "events": events,
+            "stop_events": mon.stops, "yields": mon.yields, "policy": mon.policy, "replans": mon.replans, "events": events,
             "mapped_obstacle_cells": [agent.map.centre(i, j) for i, j in zip(*agent.map.dynamic.nonzero())][::3]}

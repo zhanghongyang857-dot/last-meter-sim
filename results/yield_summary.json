@@ -1,0 +1,245 @@
+[
+ {
+  "scene": 0,
+  "wait": {
+   "leg_s": 23.264000000000003,
+   "mission_s": 45.584,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 37.95564229976234,
+   "mover_started": true,
+   "waited_s": 3.5199999999999996,
+   "stops": 1,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 21.104,
+   "mission_s": 43.552,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 29.947682360175843,
+   "mover_started": true,
+   "waited_s": 0.12799999999999656,
+   "stops": 4,
+   "yields": 4
+  }
+ },
+ {
+  "scene": 1,
+  "wait": {
+   "leg_s": 32.432,
+   "mission_s": 54.816,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 20.684605537755353,
+   "mover_started": true,
+   "waited_s": 3.9200000000000053,
+   "stops": 5,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 30.384,
+   "mission_s": 52.784,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 20.682897647096933,
+   "mover_started": true,
+   "waited_s": 0.399999999999995,
+   "stops": 5,
+   "yields": 3
+  }
+ },
+ {
+  "scene": 2,
+  "wait": {
+   "leg_s": 23.152,
+   "mission_s": 48.752,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 56.620333326618365,
+   "mover_started": true,
+   "waited_s": 3.4079999999999995,
+   "stops": 2,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 20.832,
+   "mission_s": 46.4,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 31.345871862661024,
+   "mover_started": true,
+   "waited_s": 0.01600000000000179,
+   "stops": 1,
+   "yields": 14
+  }
+ },
+ {
+  "scene": 3,
+  "wait": {
+   "leg_s": 27.424,
+   "mission_s": 49.808,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 26.74250701503732,
+   "mover_started": true,
+   "waited_s": 3.8560000000000016,
+   "stops": 4,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 29.216,
+   "mission_s": 51.584,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 35.75088247373108,
+   "mover_started": true,
+   "waited_s": 0,
+   "stops": 0,
+   "yields": 25
+  }
+ },
+ {
+  "scene": 4,
+  "wait": {
+   "leg_s": 24.448,
+   "mission_s": 46.784,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 30.641753641803604,
+   "mover_started": true,
+   "waited_s": 4.703999999999999,
+   "stops": 2,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 22.56,
+   "mission_s": 45.072,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 30.724905065001156,
+   "mover_started": true,
+   "waited_s": 0.19199999999999307,
+   "stops": 3,
+   "yields": 3
+  }
+ },
+ {
+  "scene": 5,
+  "wait": {
+   "leg_s": 20.752,
+   "mission_s": 48.128,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 36.48653436944529,
+   "mover_started": true,
+   "waited_s": 3.4400000000000013,
+   "stops": 1,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 18.784,
+   "mission_s": 46.048,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 26.198503752290847,
+   "mover_started": true,
+   "waited_s": 0,
+   "stops": 0,
+   "yields": 16
+  }
+ },
+ {
+  "scene": 6,
+  "wait": {
+   "leg_s": 25.904000000000003,
+   "mission_s": 48.208,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 67.70744088653122,
+   "mover_started": true,
+   "waited_s": 6.159999999999998,
+   "stops": 1,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 22.064,
+   "mission_s": 44.4,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 31.277864378747537,
+   "mover_started": true,
+   "waited_s": 0,
+   "stops": 0,
+   "yields": 4
+  }
+ },
+ {
+  "scene": 7,
+  "wait": {
+   "leg_s": 24.32,
+   "mission_s": 50.016,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 51.00723612441822,
+   "mover_started": true,
+   "waited_s": 4.448,
+   "stops": 17,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 21.52,
+   "mission_s": 47.2,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 31.8875825538074,
+   "mover_started": true,
+   "waited_s": 0.03200000000000003,
+   "stops": 2,
+   "yields": 2
+  }
+ },
+ {
+  "scene": 8,
+  "wait": {
+   "leg_s": 21.68,
+   "mission_s": 52.32,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 19.79833554898146,
+   "mover_started": true,
+   "waited_s": 4.687999999999999,
+   "stops": 5,
+   "yields": 0
+  },
+  "predict": {
+   "leg_s": 19.36,
+   "mission_s": 50.192,
+   "arrived": true,
+   "inside": true,
+   "contacts": 0,
+   "clear_cm": 21.023568994081266,
+   "mover_started": true,
+   "waited_s": 0.5120000000000005,
+   "stops": 7,
+   "yields": 9
+  }
+ }
+]

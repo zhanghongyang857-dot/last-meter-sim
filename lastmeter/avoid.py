@@ -5,11 +5,16 @@
 3. A track whose centroid moves faster than 0.08 m/s over the last ~0.5 s is "moving".
 4. Static clusters go into the planner's map (then replan if the path is blocked); moving clusters near
    the path make the robot stop and wait until the corridor is clear.
+   Policy "predict" (LM_MOVER_POLICY=predict) replaces the stop-and-wait rule with predictive yielding:
+   roll the robot forward along its path and the box along its tracked velocity for 3 s, and pick the
+   highest speed (100/75/50/30/15 % of the limit) that keeps the centres >= CLEAR_R apart; 0 means stop.
+   The robot then slows down and passes behind the box instead of standing still.
 5. Independently, any unmapped point inside the driving corridor closer than the stopping distance
    triggers a stop (the B2 formula). Mapped walls and fixtures are left to the planner, so the robot can
    still stop close to a station sign and turn away from it.
 """
 import math
+import os
 from collections import deque
 
 import numpy as np
@@ -22,6 +27,9 @@ MOVING_SPEED = 0.08      # m/s
 CLUSTER_GAP = 0.15
 OFF_MAP = 0.15
 ZONE_SPEED = 0.35        # m/s in and near the obstacle zone
+CLEAR_R = 0.70           # m between robot and box centres (half-diagonals 0.35 + 0.18, plus 0.17 margin)
+HORIZON = 3.0            # s of prediction for the "predict" policy
+SPEED_STEPS = (1.0, 0.75, 0.5, 0.3, 0.15)
 
 
 def stop_distance(v, t_react=0.1, decel=1.0, margin=0.15):
@@ -82,6 +90,9 @@ class ObstacleMonitor:
         self.stops = 0
         self.replans = 0
         self.static_cells_added = 0
+        self.policy = os.environ.get("LM_MOVER_POLICY", "wait")
+        self.yields = 0
+        self._yielding = False
 
     # called every control step from Agent.go_to
     def __call__(self, agent, follower):
@@ -154,6 +165,38 @@ class ObstacleMonitor:
                         return True
         return False
 
+    def _path_points(self, agent, follower, dist):
+        """Points along the remaining path at the given arc lengths from the robot."""
+        x, y, _ = agent.pose
+        pts = [(x, y)] + [tuple(p) for p in follower.path[follower.seg + 1:]]
+        out, acc, k = [], 0.0, 0
+        for d in dist:
+            while k < len(pts) - 1 and acc + math.hypot(pts[k + 1][0] - pts[k][0], pts[k + 1][1] - pts[k][1]) < d:
+                acc += math.hypot(pts[k + 1][0] - pts[k][0], pts[k + 1][1] - pts[k][1])
+                k += 1
+            if k >= len(pts) - 1:
+                out.append(pts[-1])
+                continue
+            (ax, ay), (bx, by) = pts[k], pts[k + 1]
+            seg = math.hypot(bx - ax, by - ay)
+            s = (d - acc) / seg if seg > 1e-6 else 0.0
+            out.append((ax + s * (bx - ax), ay + s * (by - ay)))
+        return np.array(out)
+
+    def _safe_speed(self, agent, follower, v_top):
+        """Predictive yielding: the highest speed whose 3 s roll-out keeps clear of every moving track."""
+        movers = [tr for tr in self.tracks if tr.speed() >= MOVING_SPEED]
+        if not movers:
+            return v_top
+        ts = np.arange(0.0, HORIZON + 1e-9, 0.25)
+        for frac in SPEED_STEPS:
+            v = v_top * frac
+            robot = self._path_points(agent, follower, v * ts)
+            if all(np.min(np.linalg.norm(robot - (tr.centre + np.outer(ts, tr.velocity())), axis=1)) >= CLEAR_R
+                   for tr in movers):
+                return v
+        return 0.0
+
     def _gate(self, agent, follower):
         """Slow down in the obstacle zone, stop for close obstacles and wait for moving ones."""
         x, y, _ = agent.pose
@@ -163,7 +206,19 @@ class ObstacleMonitor:
         v_now = follower.v_max
         gap = self._corridor_gap(agent)
         must_stop = gap < stop_distance(v_now) - 0.05 and gap < 0.6
-        mover = self._mover_near_path(agent)
+        if self.policy == "predict":
+            v_safe = self._safe_speed(agent, follower, follower.v_max)
+            mover = v_safe <= 0.0
+            if 0.0 < v_safe < follower.v_max:
+                if not self._yielding:
+                    self.yields += 1
+                    self.log("YIELD", v=v_safe)
+                self._yielding = True
+                follower.v_max = v_safe
+            else:
+                self._yielding = False
+        else:
+            mover = self._mover_near_path(agent)
         if must_stop or mover:
             if not self.waiting:
                 self.waiting, self.wait_started = True, agent.io.time()

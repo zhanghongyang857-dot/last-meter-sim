@@ -13,6 +13,9 @@ export QT_PLUGIN_PATH="$APP/Contents/lib/webots/qt/plugins"
 export QT_QPA_PLATFORM_PLUGIN_PATH=$QT_PLUGIN_PATH/platforms
 RENDER_FLAG=--no-rendering
 [ "${LM_RENDER:-0}" = "1" ] && RENDER_FLAG=""        # needed for movie recording
+# A Webots killed on timeout leaves /tmp/webots/$USER/<port>; the next instance then hangs at start-up.
+# Clear it when no other Webots is running.
+pgrep -f "MacOS/webots" >/dev/null || rm -rf "/tmp/webots/$USER"
 "$WEBOTS" --batch --mode=fast $RENDER_FLAG --minimize --stdout --stderr "$WORLD" &
 PID=$!
 for ((i = 0; i < LIMIT; i++)); do
@@ -21,4 +24,6 @@ for ((i = 0; i < LIMIT; i++)); do
 done
 echo "run_batch: timeout after ${LIMIT}s, killing Webots" >&2
 kill -9 "$PID" 2>/dev/null
+sleep 1
+pgrep -f "MacOS/webots" >/dev/null || rm -rf "/tmp/webots/$USER"
 exit 124
