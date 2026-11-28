@@ -2,7 +2,7 @@
 
 **A Webots digital twin of the NTU EEE Robotics Hackathon 2026 Track B delivery task.** A Pioneer 3-AT with a simulated M10P LiDAR and an RGB-D camera completes the whole mission autonomously: read the task card, identify the item, avoid static and moving boxes, deliver and report, and park in a 60 × 80 cm bay. We also used the simulation to measure odometry drift, stopping distance and parking accuracy before getting the real robot.
 
-![Demo: one continuous run, played at 6× speed](docs/demo_preview.gif)
+<p align="center"><img src="docs/demo_preview.gif" width="720" alt="Demo: one continuous run, played at 6× speed"></p>
 
 *One continuous run at 6× speed, with the status log overlaid.* ▶ [Full video (85 s, MP4)](https://github.com/zhanghongyang857-dot/last-meter-sim/releases/download/v1.0/demo.mp4)
 
@@ -27,16 +27,16 @@ Built in November 2026 by ZHANG Hongyang (team Last Meter). Every result below c
 
 **B1. Why skid-steer odometry drifts, and how much LiDAR fixes it.** Turning on the spot, the encoders report about 1.46× the real rotation, so two commanded turns end about 230° off; a commanded 1 m square turns only about 61° at each corner and never closes, while raw odometry "sees" a perfect square. One calibration spin (encoders vs scan matching) gives an effective track width of 0.585 m (geometric 0.40 m) and cuts the error to 1–3°, but the residual grows with turn rate. Scan-to-map ICP keeps the error under 1 cm and about 1° on all 15 runs. [Table](results/b1_table.md)
 
-![B1 square](results/b1_square_paths.png)
-![B1 heading error](results/b1_heading_error.png)
+<p align="center"><img src="results/b1_square_paths.png" width="420" alt="B1: commanded 1 m square, odometry vs truth"></p>
+<p align="center"><img src="results/b1_heading_error.png" width="720" alt="B1: heading error over time"></p>
 
 **B2. Stopping distance with a 12 Hz LiDAR.** 60 runs over 4 speeds, 3 deceleration limits and 5 scan phases. With a 1 m/s² ramp the robot needs 27–30 cm from 0.7 m/s and 7.5 cm from 0.35 m/s, always inside the upper estimate v·(T_scan + T_step) + v²/2a. On the real robot the trigger distance is d = v·(T_scan + T_lat) + v²/2a + margin ≈ 0.56 m at 0.7 m/s (latency and deceleration still assumptions). [Table](results/b2_table.md)
 
-![B2](results/b2_stopping_distance.png)
+<p align="center"><img src="results/b2_stopping_distance.png" width="420" alt="B2: stopping distance vs speed"></p>
 
 **B3. Precise parking.** The lateral margin is only 5.5 cm per side. The robot is dropped within ±15 cm and ±10° of the pre-park point without knowing the offset, relocalises, aligns and enters at 0.1 m/s; 20/20 trials score full marks. [Table](results/park_table.md)
 
-![B3](results/park_errors.png)
+<p align="center"><img src="results/park_errors.png" width="420" alt="B3: parking errors over 20 trials"></p>
 
 Other tables: [recognition envelope](results/b5_table.md) (a tag cut by the image border is never misread, only not decided — which is why the item is read from 0.9 m), [navigation](results/nav_table.md), [obstacles](results/avoid_table.md), [stop-and-wait vs predictive yielding](results/yield_table.md), [box pushed at walking speed](results/walk_table.md).
 
