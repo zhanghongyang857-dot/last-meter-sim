@@ -2,11 +2,11 @@
 
 **A Webots digital twin of the NTU EEE Robotics Hackathon 2026 Track B delivery task.** A Pioneer 3-AT with a simulated M10P LiDAR and an RGB-D camera completes the whole mission autonomously: read the task card, identify the item, avoid static and moving boxes, deliver and report, and park in a 60 × 80 cm bay. We also used the simulation to measure odometry drift, stopping distance and parking accuracy before getting the real robot.
 
-[![Demo: one continuous run](docs/demo_frame.jpg)](docs/demo.mp4)
+![Demo: one continuous run, played at 6× speed](docs/demo_preview.gif)
 
-▶ [Demo video (85 s, one continuous run, status log overlaid)](docs/demo.mp4)
+*One continuous run at 6× speed, with the status log overlaid.* ▶ [Full video (85 s, MP4)](https://github.com/zhanghongyang857-dot/last-meter-sim/releases/download/v1.0/demo.mp4)
 
-Built in November 2026 by ZHANG Hongyang (team Last Meter). The code was written with an AI coding assistant; the design decisions, experiments and analysis were directed by the author. Every result below is simulation, and the layout of the arena is our own assumption until the official drawing is published.
+Built in November 2026 by ZHANG Hongyang (team Last Meter). Every result below comes from simulation, and the arena layout is our own assumption until the official drawing is published.
 
 ## Results at a glance
 
@@ -38,7 +38,7 @@ Built in November 2026 by ZHANG Hongyang (team Last Meter). The code was written
 
 ![B3](results/park_errors.png)
 
-Other tables: [recognition envelope](results/b5_table.md) (a tag cut by the image border is never misread, only not decided — which is why the item is read from 0.9 m), [navigation](results/nav_table.md), [obstacles](results/avoid_table.md).
+Other tables: [recognition envelope](results/b5_table.md) (a tag cut by the image border is never misread, only not decided — which is why the item is read from 0.9 m), [navigation](results/nav_table.md), [obstacles](results/avoid_table.md), [stop-and-wait vs predictive yielding](results/yield_table.md), [box pushed at walking speed](results/walk_table.md).
 
 ## How it works
 
@@ -80,7 +80,7 @@ The robot only uses what the real platform exposes (velocity in, wheel odometry 
 
 ## Limits
 
-Simulation is a best case: the map is exact, the floor friction is uniform, lighting is even and the boxes are perfect rectangles, so localisation is accurate to about a millimetre and every number above is an upper bound for the real robot. What carries over is the method and the margins: the calibration spin, the speed-dependent stop distance, reading tags from a distance, and a parking controller that checks itself and retries. On the real robot we will repeat the calibration on the real floor, measure latency and deceleration, and re-tune thresholds. Real-camera AprilTag accuracy is measured separately with the scripts in `apriltag_test/`.
+Simulation is a best case: the map is exact, the floor friction is uniform, lighting is even and the boxes are perfect rectangles, so localisation is accurate to about a millimetre and every number above is an upper bound for the real robot. What carries over is the method and the margins: the calibration spin, the speed-dependent stop distance, reading tags from a distance, and a parking controller that checks itself and retries. On the real robot we will repeat the calibration on the real floor, measure latency and deceleration, and re-tune thresholds. Scripts for a real-camera AprilTag accuracy test (calibration, distance and angle under different lighting) are in `apriltag_test/`.
 
 ## Reproduce
 
@@ -95,14 +95,14 @@ LM_MODE=smoke LM_QUIT_AFTER=8 tools/run_batch.sh            # sensor check
 .venv/bin/python experiments/mission_test.py 10             # full mission
 ```
 
-Every experiment script also accepts `--skip-runs` to rebuild its table from the logged runs. Tested with Webots R2025a (nightly 19/11/2026) on macOS 27; on macOS 27 the nightly build is needed (port-check fix), `QT_PLUGIN_PATH` must point at Webots' bundled Qt plugins (set in `tools/run_batch.sh`), and `tools/make_silent_webots.sh` makes a windowless copy for batch runs (with App Nap disabled; `tools/check_video.py` checks a recording for black frames).
+Every experiment script also accepts `--skip-runs` to rebuild its table from the logged runs. Tested with Webots R2025a on macOS; batch runs use a windowless copy of Webots made by `tools/make_silent_webots.sh`.
 
 ```
 lastmeter/     robot I/O, odometry, ICP, planning, avoidance, vision, behaviours, mission
 controllers/   agv (the robot) and referee (ground truth, scene control, scoring data, video overlay)
 experiments/   one script per result table
 results/       tables and figures
-apriltag_test/ real-webcam calibration and accuracy test
+apriltag_test/ real-camera calibration and accuracy test scripts
 worlds/        generated world and AprilTag textures
 tools/         setup, world and tag generators, batch runner
 ```
