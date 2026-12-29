@@ -33,7 +33,8 @@ def run(robot, io):
     except SystemExit:
         result, status = m.result, "simulation ended"
     out = {"status": status, "result": result, "status_log": m.status, "events": m.events,
-           "truth_at": snaps, "trajectory": traj, "stops": m.monitor.stops, "replans": m.monitor.replans}
+           "truth_at": snaps, "trajectory": traj, "stops": m.monitor.stops, "replans": m.monitor.replans,
+           "backoffs": m.monitor.backoffs}
     with open(os.environ["LM_OUT"], "w") as f:
         json.dump(out, f, indent=1, default=float)
     print("MISSION done", status)

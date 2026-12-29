@@ -66,11 +66,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 85.92,
+  "time_s": 88.08,
   "status": "completed",
   "stops": 3,
-  "replans": 15,
-  "min_clearance_cm": 21.979990540549565,
+  "replans": 17,
+  "min_clearance_cm": 22.952796799493242,
   "status_log": [
    {
     "t": 0.64,
@@ -88,37 +88,37 @@
     "msg": "to pickup station 1"
    },
    {
-    "t": 30.816,
+    "t": 31.792,
     "state": "IDENTIFY",
     "msg": "item identified: code 11, colour green"
    },
    {
-    "t": 34.16,
+    "t": 35.2,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 1"
    },
    {
-    "t": 34.224,
+    "t": 35.264,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 1"
    },
    {
-    "t": 53.856,
+    "t": 55.216,
     "state": "DELIVERED",
     "msg": "delivered item 11 (green) to drop-off station 1"
    },
    {
-    "t": 53.888,
+    "t": 55.312,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 85.888,
+    "t": 88.048,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 85.92,
+    "t": 88.08,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -191,11 +191,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 82.08,
+  "time_s": 82.896,
   "status": "completed",
-  "stops": 5,
-  "replans": 6,
-  "min_clearance_cm": 20.927664931770586,
+  "stops": 1,
+  "replans": 25,
+  "min_clearance_cm": 61.98304786875691,
   "status_log": [
    {
     "t": 0.64,
@@ -213,37 +213,37 @@
     "msg": "to pickup station 3"
    },
    {
-    "t": 36.864,
+    "t": 37.248,
     "state": "IDENTIFY",
     "msg": "item identified: code 10, colour red"
    },
    {
-    "t": 39.872,
+    "t": 40.688,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 3"
    },
    {
-    "t": 39.936,
+    "t": 40.752,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 1"
    },
    {
-    "t": 50.0,
+    "t": 50.848,
     "state": "DELIVERED",
     "msg": "delivered item 10 (red) to drop-off station 1"
    },
    {
-    "t": 50.032,
+    "t": 50.944,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 82.048,
+    "t": 82.864,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 82.08,
+    "t": 82.896,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -316,11 +316,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 84.016,
+  "time_s": 85.152,
   "status": "completed",
-  "stops": 6,
+  "stops": 1,
   "replans": 23,
-  "min_clearance_cm": 42.10191137329697,
+  "min_clearance_cm": 42.079310642703916,
   "status_log": [
    {
     "t": 0.64,
@@ -338,37 +338,37 @@
     "msg": "to pickup station 2"
    },
    {
-    "t": 33.072,
+    "t": 34.064,
     "state": "IDENTIFY",
     "msg": "item identified: code 11, colour green"
    },
    {
-    "t": 36.512,
+    "t": 37.552,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 2"
    },
    {
-    "t": 36.576,
+    "t": 37.616,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 2"
    },
    {
-    "t": 54.144,
+    "t": 55.168,
     "state": "DELIVERED",
     "msg": "delivered item 11 (green) to drop-off station 2"
    },
    {
-    "t": 54.176,
+    "t": 55.264,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 83.984,
+    "t": 85.12,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 84.016,
+    "t": 85.152,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -441,11 +441,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 82.4,
+  "time_s": 87.648,
   "status": "completed",
-  "stops": 13,
-  "replans": 4,
-  "min_clearance_cm": 19.394717919629155,
+  "stops": 1,
+  "replans": 28,
+  "min_clearance_cm": 25.52421891876344,
   "status_log": [
    {
     "t": 0.64,
@@ -463,37 +463,37 @@
     "msg": "to pickup station 3"
    },
    {
-    "t": 35.024,
+    "t": 39.92,
     "state": "IDENTIFY",
     "msg": "item identified: code 10, colour red"
    },
    {
-    "t": 38.032,
+    "t": 43.312,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 3"
    },
    {
-    "t": 38.096,
+    "t": 43.376,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 2"
    },
    {
-    "t": 52.416,
+    "t": 57.648,
     "state": "DELIVERED",
     "msg": "delivered item 10 (red) to drop-off station 2"
    },
    {
-    "t": 52.448,
+    "t": 57.744,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 82.368,
+    "t": 87.616,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 82.4,
+    "t": 87.648,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -566,11 +566,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 91.856,
+  "time_s": 97.472,
   "status": "completed",
-  "stops": 5,
-  "replans": 18,
-  "min_clearance_cm": 22.42306180455217,
+  "stops": 1,
+  "replans": 48,
+  "min_clearance_cm": 31.286761105882565,
   "status_log": [
    {
     "t": 0.64,
@@ -588,37 +588,37 @@
     "msg": "to pickup station 2"
    },
    {
-    "t": 41.376,
+    "t": 45.792,
     "state": "IDENTIFY",
     "msg": "item identified: code 10, colour red"
    },
    {
-    "t": 44.304,
+    "t": 49.856,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 2"
    },
    {
-    "t": 44.368,
+    "t": 49.92,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 2"
    },
    {
-    "t": 61.968,
+    "t": 67.472,
     "state": "DELIVERED",
     "msg": "delivered item 10 (red) to drop-off station 2"
    },
    {
-    "t": 62.0,
+    "t": 67.568,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 91.824,
+    "t": 97.44,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 91.856,
+    "t": 97.472,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -691,11 +691,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 81.264,
+  "time_s": 87.056,
   "status": "completed",
-  "stops": 6,
-  "replans": 1,
-  "min_clearance_cm": 23.780981481974994,
+  "stops": 2,
+  "replans": 23,
+  "min_clearance_cm": 50.35091814302874,
   "status_log": [
    {
     "t": 0.64,
@@ -713,37 +713,37 @@
     "msg": "to pickup station 3"
    },
    {
-    "t": 35.776,
+    "t": 41.216,
     "state": "IDENTIFY",
     "msg": "item identified: code 12, colour blue"
    },
    {
-    "t": 39.184,
+    "t": 44.736,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 3"
    },
    {
-    "t": 39.248,
+    "t": 44.8,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 1"
    },
    {
-    "t": 49.328,
+    "t": 54.896,
     "state": "DELIVERED",
     "msg": "delivered item 12 (blue) to drop-off station 1"
    },
    {
-    "t": 49.36,
+    "t": 54.992,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 81.232,
+    "t": 87.024,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 81.264,
+    "t": 87.056,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -816,11 +816,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 79.376,
+  "time_s": 78.88,
   "status": "completed",
-  "stops": 2,
-  "replans": 6,
-  "min_clearance_cm": 39.8624772893213,
+  "stops": 1,
+  "replans": 25,
+  "min_clearance_cm": 62.35038705565773,
   "status_log": [
    {
     "t": 0.64,
@@ -838,37 +838,37 @@
     "msg": "to pickup station 3"
    },
    {
-    "t": 33.248,
+    "t": 33.104,
     "state": "IDENTIFY",
     "msg": "item identified: code 10, colour red"
    },
    {
-    "t": 37.024,
+    "t": 36.464,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 3"
    },
    {
-    "t": 37.088,
+    "t": 36.528,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 1"
    },
    {
-    "t": 47.28,
+    "t": 46.768,
     "state": "DELIVERED",
     "msg": "delivered item 10 (red) to drop-off station 1"
    },
    {
-    "t": 47.312,
+    "t": 46.864,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 79.344,
+    "t": 78.848,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 79.376,
+    "t": 78.88,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -941,11 +941,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 93.616,
+  "time_s": 94.736,
   "status": "completed",
-  "stops": 9,
-  "replans": 15,
-  "min_clearance_cm": 16.7195535869795,
+  "stops": 1,
+  "replans": 32,
+  "min_clearance_cm": 26.16225786420291,
   "status_log": [
    {
     "t": 0.64,
@@ -963,37 +963,37 @@
     "msg": "to pickup station 3"
    },
    {
-    "t": 46.176,
+    "t": 47.136,
     "state": "IDENTIFY",
     "msg": "item identified: code 12, colour blue"
    },
    {
-    "t": 49.232,
+    "t": 50.272,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 3"
    },
    {
-    "t": 49.296,
+    "t": 50.336,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 2"
    },
    {
-    "t": 63.616,
+    "t": 64.656,
     "state": "DELIVERED",
     "msg": "delivered item 12 (blue) to drop-off station 2"
    },
    {
-    "t": 63.648,
+    "t": 64.752,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 93.584,
+    "t": 94.704,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 93.616,
+    "t": 94.736,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -1066,11 +1066,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 84.4,
+  "time_s": 84.816,
   "status": "completed",
-  "stops": 13,
-  "replans": 14,
-  "min_clearance_cm": 56.25733879285689,
+  "stops": 1,
+  "replans": 11,
+  "min_clearance_cm": 56.28290163850532,
   "status_log": [
    {
     "t": 0.64,
@@ -1088,37 +1088,37 @@
     "msg": "to pickup station 1"
    },
    {
-    "t": 29.68,
+    "t": 29.904,
     "state": "IDENTIFY",
     "msg": "item identified: code 10, colour red"
    },
    {
-    "t": 33.088,
+    "t": 33.344,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 1"
    },
    {
-    "t": 33.152,
+    "t": 33.408,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 1"
    },
    {
-    "t": 52.32,
+    "t": 52.656,
     "state": "DELIVERED",
     "msg": "delivered item 10 (red) to drop-off station 1"
    },
    {
-    "t": 52.352,
+    "t": 52.752,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 84.368,
+    "t": 84.784,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 84.4,
+    "t": 84.816,
     "state": "DONE",
     "msg": "mission complete"
    }
@@ -1191,11 +1191,11 @@
   "total": 100,
   "mover_started": true,
   "mover_engaged": true,
-  "time_s": 86.88,
+  "time_s": 89.696,
   "status": "completed",
   "stops": 4,
   "replans": 23,
-  "min_clearance_cm": 22.20608214419623,
+  "min_clearance_cm": 21.842665306487497,
   "status_log": [
    {
     "t": 0.64,
@@ -1213,37 +1213,37 @@
     "msg": "to pickup station 1"
    },
    {
-    "t": 31.376,
+    "t": 32.336,
     "state": "IDENTIFY",
     "msg": "item identified: code 11, colour green"
    },
    {
-    "t": 34.752,
+    "t": 35.744,
     "state": "AT_PICKUP",
     "msg": "stopped at pickup station 1"
    },
    {
-    "t": 34.816,
+    "t": 35.808,
     "state": "GO_DROPOFF",
     "msg": "to drop-off station 2"
    },
    {
-    "t": 57.008,
+    "t": 59.728,
     "state": "DELIVERED",
     "msg": "delivered item 11 (green) to drop-off station 2"
    },
    {
-    "t": 57.04,
+    "t": 59.824,
     "state": "PARK",
     "msg": "parking"
    },
    {
-    "t": 86.848,
+    "t": 89.664,
     "state": "PARKED",
     "msg": "parked"
    },
    {
-    "t": 86.88,
+    "t": 89.696,
     "state": "DONE",
     "msg": "mission complete"
    }

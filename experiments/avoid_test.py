@@ -1,4 +1,4 @@
-"""T7 obstacle avoidance: static boxes (item 5) and a box pushed across the path (item 6).
+"""Obstacle avoidance: static boxes (item 5) and a box pushed across the path (item 6).
 
 static: 10 missions, 2-3 boxes placed at random in the obstacle zone (at least 0.8 m apart).
 moving: 10 missions, the referee pushes the moving box across the card-view -> pickup leg at
@@ -133,7 +133,7 @@ def main(which, skip):
             "moving box follows a straight scripted path at constant speed. The referee's pushed box in the final may "
             "start, stop or change speed; the stop-and-wait rule does not rely on constant speed, but the detection "
             "threshold (0.08 m/s) and the 1.5 s prediction horizon are tuned on this simulation only."]
-    (OUT / f"avoid_summary_{which}.json").write_text(json.dumps(summary, indent=2, default=str))
+    (OUT / "data" / f"avoid_summary_{which}.json").write_text(json.dumps(summary, indent=2, default=str))
     (OUT / f"avoid_table{'' if which == 'all' else '_' + which}.md").write_text("\n".join(out) + "\n")
     print("\n".join(out))
 

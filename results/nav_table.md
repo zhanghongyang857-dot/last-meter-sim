@@ -10,7 +10,7 @@
 
 Footprint fully inside the 70 × 70 cm box: **36/36** stops (arrived 36/36). Mission time: mean 39 s.
 
-Obstacles are removed in this test; avoidance is tested separately (T7).
+Obstacles are removed in this test; avoidance is tested separately (avoid_table.md).
 
 ## Limits
 

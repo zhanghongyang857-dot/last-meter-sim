@@ -1,6 +1,6 @@
 """Arena geometry, shared by the world generator, the planner and the evaluator.
 
-The rules (v1.4, 6.3) give: flat arena about 8 x 6 m with walls, a start zone, a task-card
+The rules (v1.5, 6.3) give: flat arena about 8 x 6 m with walls, a start zone, a task-card
 stand, three pickup stations (70 x 70 cm boxes), two drop-off stations, an obstacle zone and
 a 60 x 80 cm parking bay. The exact drawing is published at training, so the positions below
 are our own assumption and will be replaced then.

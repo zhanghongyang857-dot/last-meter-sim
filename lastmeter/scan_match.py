@@ -10,6 +10,7 @@ import numpy as np
 from scipy.spatial import cKDTree
 
 from . import arena as A
+from . import disturb
 
 
 def _segment_points(x0, y0, x1, y1, step):
@@ -28,14 +29,20 @@ def _rect_points(cx, cy, sx, sy, step):
 
 def arena_map_points(step=0.02) -> np.ndarray:
     hx, hy = A.ARENA_X / 2, A.ARENA_Y / 2
-    pts = [_rect_points(0, 0, 2 * hx, 2 * hy, step)]                      # inner wall faces
+    if disturb.MAP_ERR:      # walls misplaced along their normals (disturbance tests only)
+        e, w, n, s = hx + disturb.offset(), -hx + disturb.offset(), hy + disturb.offset(), -hy + disturb.offset()
+        pts = [_segment_points(w, s, e, s, step), _segment_points(e, s, e, n, step),
+               _segment_points(e, n, w, n, step), _segment_points(w, n, w, s, step)]
+    else:
+        pts = [_rect_points(0, 0, 2 * hx, 2 * hy, step)]                  # inner wall faces
     cx, cy = A.CARD_STAND
-    pts.append(_rect_points(cx, cy, 0.3, 0.04, step))
+    off = disturb.offset
+    pts.append(_rect_points(cx + off(), cy + off(), 0.3, 0.04, step))
     for i in range(len(A.PICKUPS)):
         ix, iy = A.item_xy(i)
-        pts.append(_rect_points(ix, iy, A.ITEM_SIZE, A.ITEM_SIZE, step))
+        pts.append(_rect_points(ix + off(), iy + off(), A.ITEM_SIZE, A.ITEM_SIZE, step))
     for z in A.DROPOFFS:
-        pts.append(_rect_points(z.x + z.sx / 2 + 0.15, z.y, 0.2, 0.2, step))
+        pts.append(_rect_points(z.x + z.sx / 2 + 0.15 + off(), z.y + off(), 0.2, 0.2, step))
     return np.vstack(pts)
 
 

@@ -1,4 +1,4 @@
-"""T5 navigation stop accuracy and T6 precise parking (B3).
+"""Navigation stop accuracy and precise parking (B3).
 
 nav:  3 pickups x 2 drop-offs x 2 start placements (the robot is dropped anywhere in the start zone
       with up to +-15 deg heading; it only assumes it is at the start-zone centre).
@@ -65,13 +65,13 @@ def nav(skip):
              "", f"Footprint fully inside the 70 × 70 cm box: **{inside}/{len(stops)}** stops "
              f"(arrived {sum(s['arrived'] for s in stops)}/{len(stops)}). "
              f"Mission time: mean {np.mean([r['duration_s'] for r in rows]):.0f} s.",
-             "", "Obstacles are removed in this test; avoidance is tested separately (T7).",
+             "", "Obstacles are removed in this test; avoidance is tested separately (avoid_table.md).",
              "", "## Limits", "",
              "Localisation here is nearly perfect (about 1 mm) because the simulated map is exact and the arena is small "
              "and wall-rich; the stop error is therefore set by the controller tolerances (4 cm, 1.5°), not by sensing. "
              "On the real robot the localisation error will be larger (see B1 limits), so the 10 cm margin in the "
              "70 × 70 cm box is what we rely on."]
-    (OUT / "nav_summary.json").write_text(json.dumps(rows, indent=2))
+    (OUT / "data" / "nav_summary.json").write_text(json.dumps(rows, indent=2))
     (OUT / "nav_table.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
@@ -114,7 +114,7 @@ def park(skip):
              "On the real robot the error budget is dominated by localisation (expected a few cm from LiDAR on the real "
              "floor), which is why the controller re-checks and backs out to retry above 3 cm, and why we plan to add the "
              "bay's own markings (camera) for the final centimetres if the official bay has them."]
-    (OUT / "park_summary.json").write_text(json.dumps(rows, indent=2))
+    (OUT / "data" / "park_summary.json").write_text(json.dumps(rows, indent=2))
     (OUT / "park_table.md").write_text("\n".join(lines) + "\n")
     plot_park(rows)
     print("\n".join(lines))

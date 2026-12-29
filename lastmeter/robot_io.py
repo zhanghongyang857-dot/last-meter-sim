@@ -6,8 +6,11 @@ odometry (encoder angles) out, plus the LiDAR and camera. Ground truth is NOT av
 here; it comes from the referee and is only used for evaluation (see truth.py).
 """
 import math
+from collections import deque
 
 import numpy as np
+
+from . import disturb
 
 WHEEL_RADIUS = 0.11          # Pioneer 3-AT wheel radius (m)
 TRACK_WIDTH = 0.40           # nominal distance between left and right wheels (m)
@@ -35,10 +38,18 @@ class RobotIO:
         self.camera_on = False
         self.accel_limit = None   # m/s^2; models the base controller's velocity ramp when set
         self._v = 0.0
+        self._slip = disturb.SlipModel() if disturb.SLIP else None
+        self._pending = deque()   # delayed commands (only used when disturb.LATENCY > 0)
 
     # --- actuation -------------------------------------------------------------------
     def set_velocity(self, v: float, w: float) -> None:
         """Body velocity command: v forward (m/s), w yaw rate (rad/s), clipped to the platform limit."""
+        if disturb.LATENCY:
+            self._pending.append((self.time() + disturb.LATENCY, v, w))
+        else:
+            self._apply(v, w)
+
+    def _apply(self, v: float, w: float) -> None:
         v = max(-TOP_SPEED, min(TOP_SPEED, v))
         if self.accel_limit:
             dv = self.accel_limit * self.dt_ms / 1000
@@ -58,7 +69,8 @@ class RobotIO:
     def wheel_angles(self) -> tuple[float, float]:
         """Mean left and right wheel angles (rad)."""
         v = [e.getValue() for e in self.encoders]
-        return (v[0] + v[1]) / 2, (v[2] + v[3]) / 2
+        a = (v[0] + v[1]) / 2, (v[2] + v[3]) / 2
+        return self._slip(a) if self._slip else a
 
     def scan(self) -> np.ndarray:
         """LiDAR ranges (m) as an array; index 0 points forward, angles increase anticlockwise."""
@@ -67,7 +79,7 @@ class RobotIO:
         n = r.size
         r = r[::-1]
         r = np.roll(r, -n // 2)
-        return r
+        return disturb.lidar(r) if disturb.LIDAR_DROP else r
 
     def scan_angles(self) -> np.ndarray:
         n = self.lidar.getHorizontalResolution()
@@ -85,10 +97,12 @@ class RobotIO:
     def image_bgr(self) -> np.ndarray:
         w, h = self.camera.getWidth(), self.camera.getHeight()
         buf = np.frombuffer(self.camera.getImage(), np.uint8).reshape(h, w, 4)
-        return buf[:, :, :3].copy()
+        return disturb.light(buf[:, :, :3]) if disturb.LIGHT else buf[:, :, :3].copy()
 
     def time(self) -> float:
         return self.robot.getTime()
 
     def step(self) -> bool:
+        while self._pending and self._pending[0][0] <= self.time() + 1e-6:
+            self._apply(*self._pending.popleft()[1:])
         return self.robot.step(self.dt_ms) != -1

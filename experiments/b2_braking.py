@@ -46,7 +46,7 @@ def main(skip_runs=False):
             for k in range(5):
                 path = RAW / f"b2_v{v}_a{a}_k{k}.json"
                 results.append(json.loads(path.read_text()) if skip_runs else run(v, a, k))
-    (OUT / "b2_summary.json").write_text(json.dumps(results, indent=2))
+    (OUT / "data" / "b2_summary.json").write_text(json.dumps(results, indent=2))
 
     lines = [
         "# B2 results: stopping distance with a 12 Hz LiDAR",

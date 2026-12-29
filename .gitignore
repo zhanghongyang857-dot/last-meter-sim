@@ -2,7 +2,14 @@ __pycache__/
 *.pyc
 .DS_Store
 results/raw/
+apriltag_test/calib.json
 .venv/
 protos/
 .webots-batch/
 controllers/*/runtime.ini
+
+# the full video is on the releases page
+docs/demo.mp4
+# Webots window layout and sensor-check output, local only
+.*.wbproj
+results/smoke.json

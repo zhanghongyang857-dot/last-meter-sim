@@ -1,17 +1,11 @@
 # Real-camera AprilTag test
 
-Scripts to measure AprilTag (36h11) detection rate and distance error with a real camera under real lighting.
+Measures AprilTag (36h11) detection rate, distance error and box-colour recognition with a real camera under real lighting, using the same functions as the robot (`lastmeter/vision.py`).
 
-1. Print `../worlds/textures/tag36h11_00.png` and a 9 × 6 OpenCV chessboard at actual size; measure the tag and square sizes.
-2. Calibrate the camera (press Space to keep a view, Q to finish; 15+ views):
+1. Print `print_me.pdf` at 100 % (`make_print.py` makes it): a chessboard, tag 0 and three coloured item tags.
+2. Run the guided test. It calibrates the camera, then steps through 18 conditions (3 lights × 2 angles × 3 distances, 30 frames each) and writes `report.md` and `accuracy.png`. It continues where it stopped.
    ```bash
-   ../.venv/bin/python calibrate.py --cols 9 --rows 6 --square 0.025
+   ../.venv/bin/python guided.py --colour
    ```
-3. Measure each condition (30 frames each, appended to `measurements.csv`), e.g. 0.5 / 1.0 / 1.5 m × 0° / 30° × bright / dim:
-   ```bash
-   ../.venv/bin/python measure.py --distance 0.5 --angle 0 --light bright --tag-size 0.12
-   ```
-4. Build the report (`report.md`, `accuracy.png`):
-   ```bash
-   ../.venv/bin/python report.py
-   ```
+
+`calibrate.py`, `measure.py` and `report.py` are the single steps, for other distances or cameras.

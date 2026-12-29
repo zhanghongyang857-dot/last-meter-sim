@@ -11,11 +11,13 @@ APP=/Applications/Webots.app
 WEBOTS="$APP/Contents/MacOS/webots"
 export QT_PLUGIN_PATH="$APP/Contents/lib/webots/qt/plugins"
 export QT_QPA_PLATFORM_PLUGIN_PATH=$QT_PLUGIN_PATH/platforms
+export QT_MAC_DISABLE_FOREGROUND_APPLICATION_TRANSFORM=1   # Qt must not turn the silent copy into a Dock app
 RENDER_FLAG=--no-rendering
 [ "${LM_RENDER:-0}" = "1" ] && RENDER_FLAG=""        # needed for movie recording
 # A Webots killed on timeout leaves /tmp/webots/$USER/<port>; the next instance then hangs at start-up.
 # Clear it when no other Webots is running.
-pgrep -f "MacOS/webots" >/dev/null || rm -rf "/tmp/webots/$USER"
+# Parallel runs set LM_KEEP_TMP=1: a clean-up here could remove the folder of an instance that is just starting.
+[ "${LM_KEEP_TMP:-0}" = "1" ] || pgrep -f "MacOS/webots" >/dev/null || rm -rf "/tmp/webots/$USER"
 "$WEBOTS" --batch --mode=fast $RENDER_FLAG --minimize --stdout --stderr "$WORLD" &
 PID=$!
 for ((i = 0; i < LIMIT; i++)); do

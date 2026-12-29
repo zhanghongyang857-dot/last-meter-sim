@@ -19,6 +19,7 @@ class GridMap:
         self.static = np.zeros((self.nx, self.ny), bool)
         self.dynamic = np.zeros_like(self.static)
         self.inflate = inflate
+        self.live = np.zeros_like(self.static)    # wide berth around boxes that moved recently (a preference, not a wall)
         hx, hy = A.ARENA_X / 2, A.ARENA_Y / 2
         self.static[0, :] = self.static[-1, :] = self.static[:, 0] = self.static[:, -1] = True
         cx, cy = A.CARD_STAND
@@ -65,15 +66,36 @@ class GridMap:
             self.dynamic |= new
             self._update()
 
+    def set_live(self, centres, radius, robot):
+        """Keep the robot's centre `radius` m away from these points if there is another way. True if it changed.
+
+        A robot that is already closer gets a smaller zone (never nearer than now), so that it is not walled in."""
+        new = np.zeros_like(self.live)
+        if len(centres):
+            xs = (np.arange(self.nx) + 0.5) * self.res - A.ARENA_X / 2
+            ys = (np.arange(self.ny) + 0.5) * self.res - A.ARENA_Y / 2
+            for cx, cy in centres:
+                new |= np.hypot(xs[:, None] - cx, ys[None, :] - cy) < min(radius, math.hypot(robot[0] - cx, robot[1] - cy) - 0.1)
+        changed = bool((new & ~self.live).any())
+        self.live = new
+        return changed
+
     def free(self, x, y):
         i, j = self.cell(x, y)
         return 0 <= i < self.nx and 0 <= j < self.ny and not self.blocked[i, j]
 
     def plan(self, start, goal):
-        """A* on the grid; returns a list of (x, y) waypoints or None."""
+        """A* on the grid; returns a list of (x, y) waypoints or None. Tries to respect the live zones first."""
+        if self.live.any():
+            path = self._plan(start, goal, self.blocked | self.live)
+            if path is not None:
+                return path
+        return self._plan(start, goal, self.blocked)
+
+    def _plan(self, start, goal, blocked):
         si, sj = self.cell(*start)
         gi, gj = self.cell(*goal)
-        blocked = self.blocked.copy()
+        blocked = blocked.copy()
         # the robot's own cell and the goal may sit inside the inflation (e.g. at a station): allow them
         for ci, cj in ((si, sj), (gi, gj)):
             blocked[max(ci - 4, 0):ci + 5, max(cj - 4, 0):cj + 5] &= self.static[max(ci - 4, 0):ci + 5, max(cj - 4, 0):cj + 5]
@@ -140,6 +162,7 @@ class PurePursuit:
         self.turn_in_place = turn_in_place   # rad: rotate on the spot above this heading error
         self.seg = 0
         self.hold = False
+        self.align = False      # turn on the spot towards the path before driving (after a back-off)
 
     def command(self, pose):
         x, y, yaw = pose
@@ -154,7 +177,8 @@ class PurePursuit:
         gx, gy = self.path[-1]
         dist_goal = math.hypot(gx - x, gy - y)
         alpha = wrap(math.atan2(ty - y, tx - x) - yaw)
-        if abs(alpha) > self.turn_in_place:
+        self.align = self.align and abs(alpha) > 0.15
+        if abs(alpha) > self.turn_in_place or self.align:
             return 0.0, math.copysign(min(self.w_max, 1.5 * abs(alpha)), alpha), dist_goal
         v = min(self.v_max, 0.6 * dist_goal + 0.05) * max(0.3, math.cos(alpha))
         w = 2 * v * math.sin(alpha) / max(self.ld, 1e-3)

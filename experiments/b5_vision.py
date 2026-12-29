@@ -65,7 +65,7 @@ def main(skip_runs=False):
         rows.append({"tag": tag, "target": target, "offset": oname, "correct": r["correct"],
                      "code_correct": r["code_correct"], "frames": r["frames_used"], "result": r["result"],
                      "expect": r["expect"]})
-    (OUT / "b5_summary.json").write_text(json.dumps(rows, indent=2))
+    (OUT / "data" / "b5_summary.json").write_text(json.dumps(rows, indent=2))
     lines = ["# Recognition results (simulation)", "",
              "Robot placed by the referee at the stop pose or with an offset; 7-frame vote, accept at 4 agreeing frames, "
              "give up after 30 frames. Per offset: 2 task cards and the item at each of the 3 stations. "

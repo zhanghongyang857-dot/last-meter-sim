@@ -84,7 +84,7 @@ def main(skip_runs=False):
                 r[f"{name}_yaw_max"] = yaw.max()
             r["icp_ok"] = 100 * d["icp_ok"].mean()
             rows.append(r)
-    (OUT / "b1_summary.json").write_text(json.dumps({"calib": calib, "runs": rows}, indent=2))
+    (OUT / "data" / "b1_summary.json").write_text(json.dumps({"calib": calib, "runs": rows}, indent=2))
     write_table(calib, rows)
     plot(track)
     print((OUT / "b1_table.md").read_text())

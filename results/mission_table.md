@@ -15,7 +15,7 @@
 | 9 park precisely | 20 | 20.0 | 10/10 |
 | **Total (after penalties)** | 100 | **100.0** | 10/10 |
 
-Mission time: mean 85 s, max 94 s (limit 480 s). Minimum clearance to any box: 16.7 cm.
+Mission time: mean 88 s, max 97 s (limit 480 s). Minimum clearance to any box: 21.8 cm.
 
 The pushed box was triggered in 10/10 scenes and the robot stopped for it in 10/10. Scorer check: the same scorer gives 54/100 to scene 0 with a wrong card, wrong colour, a 6 cm parking offset and two contacts injected.
 
@@ -25,13 +25,13 @@ The pushed box was triggered in 10/10 scenes and the robot stopped for it in 10/
 [   0.64 s] START        autonomous start
 [   8.06 s] READ_CARD    card read: pickup station 1, drop-off station 1
 [   8.10 s] GO_PICKUP    to pickup station 1
-[  30.82 s] IDENTIFY     item identified: code 11, colour green
-[  34.16 s] AT_PICKUP    stopped at pickup station 1
-[  34.22 s] GO_DROPOFF   to drop-off station 1
-[  53.86 s] DELIVERED    delivered item 11 (green) to drop-off station 1
-[  53.89 s] PARK         parking
-[  85.89 s] PARKED       parked
-[  85.92 s] DONE         mission complete
+[  31.79 s] IDENTIFY     item identified: code 11, colour green
+[  35.20 s] AT_PICKUP    stopped at pickup station 1
+[  35.26 s] GO_DROPOFF   to drop-off station 1
+[  55.22 s] DELIVERED    delivered item 11 (green) to drop-off station 1
+[  55.31 s] PARK         parking
+[  88.05 s] PARKED       parked
+[  88.08 s] DONE         mission complete
 ```
 
 ## Limits

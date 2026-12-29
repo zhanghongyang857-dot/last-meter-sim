@@ -1,4 +1,4 @@
-"""T8: the full delivery mission on random scenes, scored item by item with the rules (v1.4, 6.3 and 6.5).
+"""The full delivery mission on random scenes, scored item by item with the rules (v1.5, 6.3 and 6.5).
 
 Each scene draws: task card (pickup, drop-off), item arrangement, 2-3 static boxes in the obstacle zone,
 a box pushed across the card-view -> pickup leg, and a start placement (±20 cm, ±10°). One run per scene,
@@ -146,7 +146,7 @@ def main(n, skip):
               "Everything here inherits the simulation's best-case sensing (see the B1, recognition, parking and "
               "obstacle tables). The arena layout is our assumption until the official drawing is published; only "
               "lastmeter/arena.py needs to change when it is."]
-    (OUT / "mission_summary.json").write_text(json.dumps(rows, indent=1))
+    (OUT / "data" / "mission_summary.json").write_text(json.dumps(rows, indent=1))
     (OUT / "mission_table.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 

@@ -1,4 +1,4 @@
-"""Innovation D: stop-and-wait vs predictive yielding for the box pushed across the path.
+"""Stop-and-wait vs predictive yielding for the box pushed across the path.
 
 Same scenes (10 by default) for both policies (seed 44): the box is pushed across the card-view -> pickup leg at
 0.25-0.4 m/s once the robot is within 2 m of the crossing point, plus two static boxes. "wait" is the
@@ -9,7 +9,7 @@ the referee is used only for contacts and clearance.
 Metric: time of the card-view -> pickup leg (the one the box crosses), paired by scene.
 
 With --walk: the box is pushed at walking speed (0.8-1.2 m/s, the B2 wording) and only the default
-stop-and-wait policy is run; the table goes to results/walk_table.md.
+stop-and-wait policy is run; the table goes to results/walk_nov_table.md.
 
 Runs whose logs already exist are not repeated (delete results/raw/yield_* to start over).
 
@@ -114,8 +114,8 @@ def walk(n, skip):
              f"{np.mean([r['clear_cm'] for r in rows]):.1f} |",
              f"| Missions completed | {sum(r['arrived'] for r in rows)}/{n} |",
              f"| Leg time card view → pickup (s), mean | {np.mean([r['leg_s'] for r in rows]):.1f} |", ""]
-    (OUT / "walk_summary.json").write_text(json.dumps(rows, indent=1))
-    (OUT / "walk_table.md").write_text("\n".join(lines) + "\n")
+    (OUT / "data" / "walk_nov_summary.json").write_text(json.dumps(rows, indent=1))
+    (OUT / "walk_nov_table.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
 
@@ -177,7 +177,7 @@ def main(n, skip):
               "front-gap stop as the last line of defence (unchanged in both policies). Item 6 is scored on "
               "avoiding contact, not on time, so on the real robot we keep stop-and-wait as the default and switch "
               "on predictive yielding only after it is tested with a hand-pushed box."]
-    (OUT / "yield_summary.json").write_text(json.dumps(rows, indent=1))
+    (OUT / "data" / "yield_summary.json").write_text(json.dumps(rows, indent=1))
     (OUT / "yield_table.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 

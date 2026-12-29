@@ -1,4 +1,4 @@
-"""Controller side of the navigation (T5) and parking (T6) tests.
+"""Controller side of the navigation and parking tests.
 
 nav:  start -> card view -> pickup LM_PICKUP -> drop-off LM_DROPOFF; at each stop the referee's truth
       checks whether the footprint is fully inside the 70 x 70 cm box.

@@ -30,8 +30,13 @@ def detect_tags(img_bgr, tag_size=None, K=None, dist=None):
     """Return a list of dicts: id, corners (4x2), centre, and if K is given, distance (m) and bearing (deg)."""
     gray = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2GRAY)
     corners, ids, _ = DETECTOR.detectMarkers(gray)
+    if ids is None or len(ids) == 0:      # dim or noisy image: smooth, stretch the contrast and look again
+        g = cv2.GaussianBlur(gray, (5, 5), 0).astype(np.float32)
+        lo, hi = np.percentile(g, (1, 99))
+        if hi - lo > 4:
+            corners, ids, _ = DETECTOR.detectMarkers(np.clip((g - lo) * 255 / (hi - lo), 0, 255).astype(np.uint8))
     out = []
-    if ids is None:
+    if ids is None or len(ids) == 0:
         return out
     for c, i in zip(corners, ids.flatten()):
         c = c.reshape(4, 2)
@@ -51,14 +56,21 @@ def detect_tags(img_bgr, tag_size=None, K=None, dist=None):
 
 
 def box_colour(img_bgr, tag):
-    """Classify the colour of the box face around a detected tag (ring between 1.1 and 1.6 tag widths)."""
+    """Classify the colour of the box face around a detected tag.
+
+    The tag's own white border is the white reference: dividing by it removes dim light and colour casts."""
     c = tag["corners"]
     side = float(np.linalg.norm(c[0] - c[1]))
     cx, cy = tag["centre"]
     h, w = img_bgr.shape[:2]
     yy, xx = np.mgrid[0:h, 0:w]
     r = np.maximum(np.abs(xx - cx), np.abs(yy - cy))
-    ring = (r > 0.55 * side * 1.1) & (r < 0.55 * side * 1.6)
+    ring = (r > 0.70 * side) & (r < 0.88 * side)
+    img_bgr = cv2.GaussianBlur(img_bgr, (5, 5), 0)
+    border = img_bgr[(r > 0.54 * side) & (r < 0.60 * side)]
+    if len(border):
+        white = np.maximum(np.percentile(border, 60, axis=0), 5.0)
+        img_bgr = np.clip(img_bgr.astype(np.float32) * (230.0 / white), 0, 255).astype(np.uint8)
     hsv = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2HSV)[ring]
     hsv = hsv[(hsv[:, 1] > 80) & (hsv[:, 2] > 50)]
     if len(hsv) < 30:

@@ -1,0 +1,2752 @@
+{
+ "0": [
+  {
+   "tag": "stress3005_L0_00",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 81.92,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_01",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 92.24,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_02",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 92.128,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_03",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 102.336,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_04",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.04,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_05",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 82.096,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_06",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 106.256,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_07",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 89.92,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_08",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 87.152,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_09",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 138.192,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 43,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_10",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 132.352,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 9,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_11",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 94.016,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_12",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 80.576,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_13",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.456,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_14",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.136,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_15",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.576,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_16",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 108.08,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_17",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 86.96,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_18",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 103.68,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L0_19",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 136.384,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 9,
+   "false_alarms": []
+  }
+ ],
+ "1": [
+  {
+   "tag": "stress3005_L1_00",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 80.944,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_01",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 92.064,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_02",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 91.648,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_03",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 104.112,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_04",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.656,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_05",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 80.368,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_06",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 101.552,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_07",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 91.648,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_08",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 86.896,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_09",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.2,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_10",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 131.504,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 9,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_11",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 95.2,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_12",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 80.432,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_13",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 86.368,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_14",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.736,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_15",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.904,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_16",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 103.312,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_17",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.056,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_18",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 105.2,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L1_19",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 142.928,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 9,
+   "false_alarms": []
+  }
+ ],
+ "2": [
+  {
+   "tag": "stress3005_L2_00",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 80.928,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_01",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 91.984,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_02",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 95.76,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 4,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_03",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 102.704,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_04",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.464,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_05",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 79.424,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_06",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 104.608,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_07",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 95.424,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_08",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 86.672,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_09",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 96.976,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_10",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 135.824,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 9,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_11",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 94.864,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_12",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 79.328,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_13",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.912,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_14",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.464,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_15",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 81.856,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_16",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 104.736,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_17",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.376,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_18",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 102.72,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L2_19",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 137.024,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 9,
+   "false_alarms": []
+  }
+ ],
+ "3": [
+  {
+   "tag": "stress3005_L3_00",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 79.152,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_01",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 91.824,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_02",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 78.848,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_03",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 109.28,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_04",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 83.312,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_05",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 78.8,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_06",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 95.808,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_07",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 93.712,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_08",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.304,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_09",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.408,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_10",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 138.064,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 9,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_11",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 100.192,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_12",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 78.624,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_13",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.032,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_14",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.536,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_15",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 86.928,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_16",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 98.576,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_17",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 81.968,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_18",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 99.52,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 4,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L3_19",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 142.72,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 9,
+   "false_alarms": []
+  }
+ ],
+ "4": [
+  {
+   "tag": "stress3005_L4_00",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 82.992,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_01",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 95.456,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_02",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 79.072,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_03",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 99.696,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_04",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.808,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_05",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 78.352,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_06",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 121.344,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_07",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 92.224,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_08",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.864,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_09",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 89.888,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_10",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 104.368,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_11",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 96.832,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_12",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 77.984,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_13",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.288,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_14",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 85.312,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_15",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 81.456,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_16",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 109.52,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_17",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 84.16,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_18",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 99.44,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L4_19",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 186.88,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 15,
+   "false_alarms": []
+  }
+ ],
+ "5": [
+  {
+   "tag": "stress3005_L5_00",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 96.992,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_01",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 101.584,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_02",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 91.104,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_03",
+   "total": 87,
+   "contacts": 1,
+   "time_s": 111.056,
+   "lost": [
+    "6 moving obstacle -10"
+   ],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {
+    "MOVER": 1
+   },
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_04",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 104.992,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_05",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 87.184,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_06",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 121.408,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 3,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_07",
+   "total": 87,
+   "contacts": 1,
+   "time_s": 117.92,
+   "lost": [
+    "6 moving obstacle -10"
+   ],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {
+    "MOVER": 1
+   },
+   "backoffs": 3,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_08",
+   "total": 90,
+   "contacts": 0,
+   "time_s": 95.696,
+   "lost": [
+    "9 park precisely -10"
+   ],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_09",
+   "total": 90,
+   "contacts": 0,
+   "time_s": 93.072,
+   "lost": [
+    "9 park precisely -10"
+   ],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_10",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 97.936,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_11",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 112.992,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_12",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 87.232,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_13",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 109.648,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_14",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 104.672,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_15",
+   "total": 90,
+   "contacts": 0,
+   "time_s": 95.952,
+   "lost": [
+    "9 park precisely -10"
+   ],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_16",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 110.032,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_17",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 91.888,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_18",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 111.04,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L5_19",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 150.816,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 10,
+   "false_alarms": []
+  }
+ ],
+ "6": [
+  {
+   "tag": "stress3005_L6_00",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 96.784,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_01",
+   "total": 60,
+   "contacts": 0,
+   "time_s": 148.32,
+   "lost": [
+    "3 reach pickup -5",
+    "4 identify item -15",
+    "9 park precisely -20"
+   ],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": [
+    "pickup_empty"
+   ]
+  },
+  {
+   "tag": "stress3005_L6_02",
+   "total": 27,
+   "contacts": 1,
+   "time_s": 117.6,
+   "lost": [
+    "3 reach pickup -10",
+    "4 identify item -15",
+    "5 static obstacles -5",
+    "7 deliver and report -15",
+    "8 status log -5",
+    "9 park precisely -20"
+   ],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": null,
+   "contacts_by": {
+    "OBS_1": 1
+   },
+   "backoffs": 9,
+   "false_alarms": [
+    "pickup_empty"
+   ]
+  },
+  {
+   "tag": "stress3005_L6_03",
+   "total": 35,
+   "contacts": 0,
+   "time_s": 62.848,
+   "lost": [
+    "3 reach pickup -10",
+    "4 identify item -15",
+    "7 deliver and report -15",
+    "8 status log -5",
+    "9 park precisely -20"
+   ],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 3,
+   "false_alarms": [
+    "pickup_empty"
+   ]
+  },
+  {
+   "tag": "stress3005_L6_04",
+   "total": 35,
+   "contacts": 0,
+   "time_s": 142.64,
+   "lost": [
+    "3 reach pickup -10",
+    "4 identify item -15",
+    "7 deliver and report -15",
+    "8 status log -5",
+    "9 park precisely -20"
+   ],
+   "status": "completed",
+   "card": [
+    1,
+    0
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": [
+    "pickup_empty"
+   ]
+  },
+  {
+   "tag": "stress3005_L6_05",
+   "total": 35,
+   "contacts": 0,
+   "time_s": 8.512,
+   "lost": [
+    "3 reach pickup -10",
+    "4 identify item -15",
+    "7 deliver and report -15",
+    "8 status log -5",
+    "9 park precisely -20"
+   ],
+   "status": "simulation ended",
+   "card": [
+    2,
+    0
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 28,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_06",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 175.296,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_07",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 168.976,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    0
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 6,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_08",
+   "total": 90,
+   "contacts": 0,
+   "time_s": 134.16,
+   "lost": [
+    "9 park precisely -10"
+   ],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_09",
+   "total": 70,
+   "contacts": 0,
+   "time_s": 144.128,
+   "lost": [
+    "3 reach pickup -5",
+    "4 identify item -15",
+    "9 park precisely -10"
+   ],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 5,
+   "false_alarms": [
+    "pickup_empty"
+   ]
+  },
+  {
+   "tag": "stress3005_L6_10",
+   "total": 92,
+   "contacts": 1,
+   "time_s": 121.056,
+   "lost": [
+    "5 static obstacles -5"
+   ],
+   "status": "completed",
+   "card": [
+    1,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {
+    "OBS_1": 1
+   },
+   "backoffs": 2,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_11",
+   "total": 60,
+   "contacts": 0,
+   "time_s": 158.224,
+   "lost": [
+    "3 reach pickup -5",
+    "4 identify item -15",
+    "9 park precisely -20"
+   ],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": [
+    "pickup_empty"
+   ]
+  },
+  {
+   "tag": "stress3005_L6_12",
+   "total": 100,
+   "contacts": 0,
+   "time_s": 109.488,
+   "lost": [],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    11,
+    "green"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_13",
+   "total": 44,
+   "contacts": 2,
+   "time_s": 140.768,
+   "lost": [
+    "5 static obstacles -10",
+    "7 deliver and report -15",
+    "8 status log -5",
+    "9 park precisely -20"
+   ],
+   "status": "completed",
+   "card": [
+    0,
+    1
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {
+    "OBS_1": 1,
+    "OBS_0": 1
+   },
+   "backoffs": 5,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_14",
+   "total": 85,
+   "contacts": 0,
+   "time_s": 143.648,
+   "lost": [
+    "4 identify item -15"
+   ],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": [
+    "pickup_empty"
+   ]
+  },
+  {
+   "tag": "stress3005_L6_15",
+   "total": 85,
+   "contacts": 0,
+   "time_s": 92.912,
+   "lost": [
+    "3 reach pickup -5",
+    "9 park precisely -10"
+   ],
+   "status": "completed",
+   "card": [
+    2,
+    1
+   ],
+   "item": [
+    12,
+    "blue"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_16",
+   "total": 65,
+   "contacts": 0,
+   "time_s": 105.648,
+   "lost": [
+    "7 deliver and report -15",
+    "9 park precisely -20"
+   ],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 0,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_17",
+   "total": 95,
+   "contacts": 0,
+   "time_s": 123.36,
+   "lost": [
+    "3 reach pickup -5"
+   ],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": [
+    10,
+    "red"
+   ],
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": []
+  },
+  {
+   "tag": "stress3005_L6_18",
+   "total": 25,
+   "contacts": 0,
+   "time_s": 136.736,
+   "lost": [
+    "2 read task card -10",
+    "3 reach pickup -10",
+    "4 identify item -15",
+    "7 deliver and report -15",
+    "8 status log -5",
+    "9 park precisely -20"
+   ],
+   "status": "completed",
+   "card": [
+    0,
+    0
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 1,
+   "false_alarms": [
+    "pickup_empty"
+   ]
+  },
+  {
+   "tag": "stress3005_L6_19",
+   "total": 35,
+   "contacts": 0,
+   "time_s": 30.768,
+   "lost": [
+    "3 reach pickup -10",
+    "4 identify item -15",
+    "7 deliver and report -15",
+    "8 status log -5",
+    "9 park precisely -20"
+   ],
+   "status": "simulation ended",
+   "card": [
+    1,
+    0
+   ],
+   "item": null,
+   "contacts_by": {},
+   "backoffs": 32,
+   "false_alarms": []
+  }
+ ]
+}

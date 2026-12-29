@@ -3,7 +3,7 @@
 set -eu
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
-[ -x .venv/bin/python ] || { uv venv --python 3.14 .venv && uv pip install --python .venv/bin/python numpy scipy opencv-python matplotlib; }
+[ -x .venv/bin/python ] || { uv venv --python 3.14 .venv && uv pip install --python .venv/bin/python -r requirements.txt; }
 tools/fetch_protos.sh
 # Webots must run the controllers with this project's Python (written locally, not committed)
 for c in agv referee; do printf '[python]\nCOMMAND = %s\n' "$ROOT/.venv/bin/python" > "controllers/$c/runtime.ini"; done

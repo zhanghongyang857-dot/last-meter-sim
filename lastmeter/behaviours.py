@@ -5,6 +5,7 @@ Everything here uses only the robot's own estimate (wheel odometry + scan-to-map
 import math
 
 from . import arena as A
+from . import disturb
 from .nav import GridMap, PurePursuit, wrap
 from .odometry import WheelOdometry
 from .robot_io import LIDAR_PERIOD_MS
@@ -21,7 +22,7 @@ class Agent:
         guess = start_guess or (A.START.x, A.START.y, A.START.yaw)
         for _ in range(10):
             io.step()
-        odo = WheelOdometry(track_width=TRACK_EFFECTIVE)
+        odo = WheelOdometry(track_width=TRACK_EFFECTIVE * disturb.TRACK_SCALE)
         odo.reset(*guess, io.wheel_angles())
         self.loc = Localizer(odo, MapMatcher())
         self.map = GridMap(inflate=inflate)
@@ -38,8 +39,10 @@ class Agent:
         t = self.io.time()
         if t - self._last_scan_t >= LIDAR_PERIOD_MS / 1000 - 1e-6:
             self._last_scan_t = t
-            self.scan_pts = scan_to_points(self.io.scan(), self.angles)
-            self.loc.correct(self.scan_pts)
+            pts = scan_to_points(self.io.scan(), self.angles)
+            if len(pts):                  # a lost scan is no information, not free space
+                self.scan_pts = pts
+                self.loc.correct(pts)
         return t
 
     def relocalise(self, steps=30):
@@ -85,15 +88,21 @@ class Agent:
         follower = PurePursuit(path, v_max=v_max)
         t0 = self.io.time()
         while self.io.time() - t0 < timeout:
-            if on_step and on_step(self, follower) == "replan":
+            action = on_step(self, follower) if on_step else None
+            if action == "abort":
+                self.io.stop()
+                self.tick()
+                return False
+            if action in ("replan", "replan_align"):
                 path = self.map.plan(self.pose[:2], goal_xy)
                 if path is None:
                     self.io.stop()
                     self.tick()
                     continue
                 follower = PurePursuit(path, v_max=v_max)
+                follower.align = action == "replan_align"
             if getattr(follower, "hold", False):
-                self.io.set_velocity(0.0, 0.0)
+                self.io.set_velocity(getattr(follower, "hold_v", 0.0), 0.0)   # hold_v < 0: backing off
                 self.tick()
                 continue
             v, w, d = follower.command(self.pose)

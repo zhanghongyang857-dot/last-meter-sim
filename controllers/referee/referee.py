@@ -6,8 +6,12 @@ Environment variables (set when launching Webots in batch mode):
   LM_SCENE       JSON {"DEF_NAME": [x, y] or [x, y, yaw], ...}: move these objects before the run starts
   LM_CARD        task-card tag id shown on the card stand
   LM_ITEMS       JSON list: LM_ITEMS[station] = index of the item box placed at that station
+  LM_EMPTY       station index whose item box is taken away
+  LM_ITEM_COLOUR JSON [item index, [r, g, b]]: repaint one item box (its tag stays)
   LM_MOVER       JSON {"from": [x, y], "to": [x, y], "speed": m/s, "trigger": m, "after": s}: push the MOVER
+                 (optional "halt": [share of the way, seconds] stops the push there; "turn": [x, y] is then the new goal)
                  box from -> to once the AGV is within `trigger` of the crossing midpoint (not before `after`)
+  LM_QUIT_ON_DONE 1: end the run 3 s after the robot logs DONE instead of waiting for LM_QUIT_AFTER
   LM_MOVIE       mp4 path: record the 3D view (needs rendering) with the robot's status log overlaid
   LM_REFEREE_OUT JSON path: contacts with obstacles and minimum clearance (rewritten every second)
 """
@@ -47,6 +51,12 @@ for name, xy in json.loads(os.environ.get("LM_SCENE", "{}")).items():
 if "LM_ITEMS" in os.environ:
     for station, item in enumerate(json.loads(os.environ["LM_ITEMS"])):
         place(f"ITEM_{item}", A.item_xy(station))
+if "LM_EMPTY" in os.environ:
+    place(f"ITEM_{json.loads(os.environ['LM_ITEMS'])[int(os.environ['LM_EMPTY'])]}", [10, 5])
+if "LM_ITEM_COLOUR" in os.environ:
+    idx, rgb = json.loads(os.environ["LM_ITEM_COLOUR"])
+    box = sup.getFromDef(f"ITEM_{idx}").getField("children").getMFNode(0)
+    box.getField("appearance").getSFNode().getField("baseColor").setSFColor(rgb)
 if "LM_CARD" in os.environ:
     shape = sup.getFromDef("CARD_TAG").getField("children").getMFNode(0)
     tex = shape.getField("appearance").getSFNode().getField("baseColorMap").getSFNode()
@@ -77,6 +87,8 @@ mover_cfg = json.loads(os.environ["LM_MOVER"]) if "LM_MOVER" in os.environ else 
 mover = sup.getFromDef("MOVER")
 mover_active = False
 mover_started_at = None
+halt_until = None
+target = None
 obstacles = [(f"OBS_{k}", A.STATIC_OBSTACLE_SIZE / 2) for k in range(3)] + [("MOVER", A.MOVER_SIZE / 2)]
 ref_out = os.environ.get("LM_REFEREE_OUT")
 stats = {"contacts": 0, "contacts_by": {}, "min_clearance": math.inf, "min_clearance_to": None,
@@ -88,6 +100,7 @@ status_rx.enable(dt)
 status_lines = []
 movie = os.environ.get("LM_MOVIE")
 done_at = None
+quit_on_done = os.environ.get("LM_QUIT_ON_DONE") == "1"
 if movie:
     sup.movieStartRecording(movie, 1280, 720, 0, 90, 1, False)
 
@@ -119,7 +132,14 @@ while sup.step(dt) != -1:
             mover_active, mover_started_at = True, t
             stats["mover_started_at"] = t
             place("MOVER", [fx, fy])
-        if mover_active:
+        if mover_active and "halt" in mover_cfg and halt_until is None:
+            px, py, _ = mover.getField("translation").getSFVec3f()
+            if math.hypot(px - fx, py - fy) >= mover_cfg["halt"][0] * math.hypot(gx - fx, gy - fy):
+                halt_until = t + mover_cfg["halt"][1]
+                target = mover_cfg.get("turn", [gx, gy])
+        if mover_active and target is not None:
+            gx, gy = target
+        if mover_active and not (halt_until is not None and t < halt_until):
             f = mover.getField("translation")
             px, py, pz = f.getSFVec3f()
             d = math.hypot(gx - px, gy - py)
@@ -151,7 +171,7 @@ while sup.step(dt) != -1:
             last_write = t
             with open(ref_out, "w") as fh:
                 json.dump(stats, fh)
-    if movie and status_lines and "DONE" in status_lines[-1] and done_at is None:
+    if (movie or quit_on_done) and status_lines and "DONE" in status_lines[-1] and done_at is None:
         done_at = t
     if t >= quit_after or (done_at is not None and t > done_at + 3.0):
         if ref_out:

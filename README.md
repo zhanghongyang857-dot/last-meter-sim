@@ -1,117 +1,107 @@
 # Last Meter Sim
 
-**A Webots digital twin of the NTU EEE Robotics Hackathon 2026 Track B delivery task.** A Pioneer 3-AT with a simulated M10P LiDAR and an RGB-D camera completes the whole mission autonomously: read the task card, identify the item, avoid static and moving boxes, deliver and report, and park in a 60 × 80 cm bay. We also used the simulation to measure odometry drift, stopping distance and parking accuracy before getting the real robot.
+A small delivery robot in simulation. It reads a task card, picks the right station, drives around boxes, delivers, and parks itself.
 
-<p align="center"><img src="docs/demo_preview.gif" width="720" alt="Demo: one continuous run, played at 6× speed"></p>
+We are team Last Meter, and we built this for Track B of the NTU EEE Robotics Innovation Hackathon 2026. The real robot is a Pioneer 3-AT that we can only use in booked lab slots, so we built a copy of it in [Webots](https://cyberbotics.com) to try our ideas first.
 
-*One continuous run at 6× speed, with the status log overlaid.* ▶ [Full video (85 s, MP4)](https://github.com/zhanghongyang857-dot/last-meter-sim/releases/download/v1.0/demo.mp4)
+<p align="center"><img src="docs/demo_preview.gif" width="720" alt="One full delivery in simulation, 6 times faster than real time"></p>
 
-Built in November 2026 by ZHANG Hongyang (team Last Meter). Every result below comes from simulation, and the arena layout is our own assumption until the official drawing is published.
+<p align="center"><i>One full run, sped up 6×.</i> <a href="https://github.com/zhanghongyang857-dot/last-meter-sim/releases/download/v1.0/demo.mp4">Watch the full video (85 s)</a></p>
 
-## Results at a glance
+## What happens in a run
 
-| Competition item (rules 6.3) | Max | How | Simulation result |
-|---|---|---|---|
-| 1 Autonomous start | 5 | One launch, state machine | 10/10 scenes |
-| 2 Read task card | 10 | AprilTag 36h11, 7-frame vote | 10/10 scenes; 100% when the whole tag is in view |
-| 3 Reach pickup station | 10 | Wheel odometry + scan-to-map ICP, A\*, pure pursuit | 36/36 stops inside the 70 × 70 cm box (mean 3.8 cm from centre) |
-| 4 Identify item | 15 | Tag code + HSV colour, read on the approach at ~0.9 m | 10/10 scenes |
-| 5 Static obstacles | 10 | Unmapped LiDAR clusters → map → A\* replans | 10/10 runs, 0 contacts, ≥ 17 cm clearance |
-| 6 Moving obstacle | 10 | Track clusters; stop and wait while a moving one is near the path | 10/10 runs, robot stopped for the box in 10/10, 0 contacts |
-| 7 Deliver and report | 15 | Navigate to the drawn station, log the delivery | 10/10 scenes |
-| 8 Status log | 5 | Time-stamped log (also overlaid on the video) | 10/10 scenes |
-| 9 Park precisely | 20 | Pre-park pose → align → slow entry with lateral/heading feedback → check, retry | 20/20 full score; lateral ≤ 0.93 cm, heading ≤ 0.71° |
-| **Full mission** | **100** | | **100/100 on 10 random scenes**, 85 s mean ([table](results/mission_table.md)) |
+1. The robot leaves the start zone and reads the AprilTag on the task card. The tag says where to pick up and where to deliver.
+2. It drives to the pickup station and checks the item's tag and colour on the way in.
+3. It crosses a zone with two or three boxes in random places. Another box gets pushed across its path.
+4. It stops at the drop-off station and logs the delivery.
+5. It parks in a 60 × 80 cm bay, with only 5.5 cm to spare on each side.
 
-## The three technical questions, measured
+The arena is known in advance, but the boxes are not. The robot finds those with its LiDAR.
 
-**B1. Why skid-steer odometry drifts, and how much LiDAR fixes it.** Turning on the spot, the encoders report about 1.46× the real rotation, so two commanded turns end about 230° off; a commanded 1 m square turns only about 61° at each corner and never closes, while raw odometry "sees" a perfect square. One calibration spin (encoders vs scan matching) gives an effective track width of 0.585 m (geometric 0.40 m) and cuts the error to 1–3°, but the residual grows with turn rate. Scan-to-map ICP keeps the error under 1 cm and about 1° on all 15 runs. [Table](results/b1_table.md)
+## How well does it work?
 
-<p align="center"><img src="results/b1_square_paths.png" width="420" alt="B1: commanded 1 m square, odometry vs truth"></p>
-<p align="center"><img src="results/b1_heading_error.png" width="720" alt="B1: heading error over time"></p>
+Everything here is from simulation. We have not run it on the real robot yet.
 
-**B2. Stopping distance with a 12 Hz LiDAR.** 60 runs over 4 speeds, 3 deceleration limits and 5 scan phases. With a 1 m/s² ramp the robot needs 27–30 cm from 0.7 m/s and 7.5 cm from 0.35 m/s, always inside the upper estimate v·(T_scan + T_step) + v²/2a. On the real robot the trigger distance is d = v·(T_scan + T_lat) + v²/2a + margin ≈ 0.56 m at 0.7 m/s (latency and deceleration still assumptions). [Table](results/b2_table.md)
+| Test | Result |
+|---|---|
+| Full delivery, 30 random scenes | 100/100 points in all 30 |
+| Box pushed at walking speed, 30 scenes | No contact, closest 14 cm |
+| Parking, exact map | 20/20 full marks, at most 0.93 cm off to the side |
+| Parking, map wrong by up to ±4 cm | 20/20 full marks |
+| Parking, map wrong by up to ±6 cm | 18/20 full marks |
 
-<p align="center"><img src="results/b2_stopping_distance.png" width="420" alt="B2: stopping distance vs speed"></p>
+The points follow the competition rules, and the scenes in the full-delivery tests were not used for tuning. All tables are in [results/](results/README.md).
 
-**B3. Precise parking.** The lateral margin is only 5.5 cm per side. The robot is dropped within ±15 cm and ±10° of the pre-park point without knowing the offset, relocalises, aligns and enters at 0.1 m/s; 20/20 trials score full marks. [Table](results/park_table.md)
+**When does it break?** We made the map wrong, delayed the commands, added wheel slip, dropped LiDAR points and dimmed the light, all at once, then turned everything up step by step. It kept full marks up to level 4 (map wrong by ±6 cm, 350 ms delay, 40% of LiDAR points lost). At level 5 it got full marks in 15 of 20 runs, and at level 6 in only 4 of 20. Parking is the first thing to go. [Details](results/stress_table.md)
 
-<p align="center"><img src="results/park_errors.png" width="420" alt="B3: parking errors over 20 trials"></p>
+## Three things we measured
 
-Other tables: [recognition envelope](results/b5_table.md) (a tag cut by the image border is never misread, only not decided — which is why the item is read from 0.9 m), [navigation](results/nav_table.md), [obstacles](results/avoid_table.md), [stop-and-wait vs predictive yielding](results/yield_table.md), [box pushed at walking speed](results/walk_table.md).
+**The wheels lie when the robot turns.** A skid-steer robot has to drag its wheels sideways to turn, so the encoders report about 1.46 times the real rotation. Below, the robot was told to drive a 1 m square. The wheels think it did. It didn't. Matching each LiDAR scan to the map keeps the error below 1 cm. [Details](results/b1_table.md)
+
+<p align="center"><img src="results/b1_square_paths.png" width="420" alt="Path the wheels report, compared with the real path"></p>
+
+**It needs about 0.56 m to stop from full speed.** That covers the wait for the next LiDAR scan, the delay, the braking and a safety margin. The delay and braking values are assumptions until we can measure them on the robot. Near the boxes we drive at half speed. [Details](results/b2_table.md)
+
+**Parking is only as good as the map.** With an exact map the error stays below 1 cm. If the map is wrong, the robot parks in the wrong place and its own check says everything is fine. So the arena has to be measured carefully. [Details](results/park_robust_table.md)
+
+## An extra: noticing when a delivery goes wrong
+
+The competition assumes that the right item is waiting and the drop-off is free. We added checks for the wrong item, an empty pickup station and a blocked drop-off. The robot logs the problem, takes a photo and finishes the run. It caught all 30 problems we staged and raised no false alarms in 30 normal runs. [Details](results/anomaly_table.md)
 
 ## How it works
 
 ```mermaid
 flowchart LR
-  subgraph Sensors
-    ENC[Wheel encoders]
-    LID[2D LiDAR 12 Hz]
-    CAM[RGB camera]
-  end
-  ENC --> ODO[Odometry<br/>effective track 0.585 m]
-  LID --> ICP[Scan-to-map ICP]
-  ODO --> LOC[Pose estimate]
-  ICP --> LOC
-  LID --> OBS[Unmapped points →<br/>clusters → tracks]
-  OBS -->|static| MAP[Grid map]
-  MAP --> PLAN[A* planner]
-  OBS -->|moving / too close| GATE[Stop and wait]
-  LOC --> PP[Pure pursuit]
-  PLAN --> PP
-  CAM --> VIS[AprilTag + colour,<br/>multi-frame vote]
-  VIS --> SM[Mission state machine<br/>+ status log]
-  LOC --> PARK[Staged parking]
-  SM --> PP
-  SM --> PARK
-  GATE --> CMD[Velocity command]
-  PP --> CMD
-  PARK --> CMD
+  ENC[Wheel encoders] --> POSE[Where am I?]
+  LID[LiDAR] --> POSE
+  LID --> BOX[Where are the boxes?]
+  CAM[Camera] --> TAG[Read tag and colour]
+  TAG --> MIS[Mission steps]
+  MIS --> PLAN[Plan a path, A*]
+  POSE --> PLAN
+  BOX --> PLAN
+  PLAN --> DRIVE[Follow the path or park]
+  POSE --> DRIVE
+  DRIVE --> SAFE[Safety stop]
+  BOX --> SAFE
+  SAFE --> CMD[Wheel speeds]
 ```
 
-The robot only uses what the real platform exposes (velocity in, wheel odometry out, LiDAR, camera) through `lastmeter/robot_io.py`. Ground truth comes from a separate referee (a Webots supervisor) and is used only for scoring.
+There is no machine learning in it. It uses classic methods: ICP scan matching to find its position, A\* to plan, pure pursuit to follow the path, and OpenCV to read tags and colours.
 
-| Competition (rules v1.4) | In this simulation |
-|---|---|
-| Pioneer 3-AT, skid steering, ~0.7 m/s | Webots Pioneer 3-AT, velocity clipped to 0.7 m/s |
-| LSLIDAR M10P: 360°, 12 Hz, 0.22°, ±3 cm | 360°, 1636 points, 12.5 Hz (80 ms, nearest multiple of the 16 ms step), 3 cm noise |
-| Orbbec Astra Pro, depth 0.6–8 m | Colour camera 640 × 480 and depth camera 0.6–8 m, 60° field of view |
-| Arena ~8 × 6 m with stations, obstacle zone and bay | `lastmeter/arena.py` (assumed layout) |
+The robot code only sees what the real robot would see: wheel readings, LiDAR and camera. A separate referee program knows the true positions and keeps the score. All robot access goes through `lastmeter/robot_io.py`, so that is the main file to replace for the real robot.
 
-## Limits
+## Try it
 
-Simulation is a best case: the map is exact, the floor friction is uniform, lighting is even and the boxes are perfect rectangles, so localisation is accurate to about a millimetre and every number above is an upper bound for the real robot. What carries over is the method and the margins: the calibration spin, the speed-dependent stop distance, reading tags from a distance, and a parking controller that checks itself and retries. On the real robot we will repeat the calibration on the real floor, measure latency and deceleration, and re-tune thresholds. Scripts for a real-camera AprilTag accuracy test (calibration, distance and angle under different lighting) are in `apriltag_test/`.
-
-## Reproduce
+You need macOS, [Webots R2025a](https://cyberbotics.com) in `/Applications`, and [uv](https://docs.astral.sh/uv/). We have only tested it on a Mac.
 
 ```bash
-tools/setup.sh                                              # venv, robot model, runtime files, world
-LM_MODE=smoke LM_QUIT_AFTER=8 tools/run_batch.sh            # sensor check
-.venv/bin/python experiments/b1_drift.py                    # B1
-.venv/bin/python experiments/b2_braking.py                  # B2
-.venv/bin/python experiments/b5_vision.py                   # recognition
-.venv/bin/python experiments/nav_park.py                    # navigation and parking (B3)
-.venv/bin/python experiments/avoid_test.py                  # obstacles
-.venv/bin/python experiments/mission_test.py 10             # full mission
+git clone https://github.com/zhanghongyang857-dot/last-meter-sim.git
+cd last-meter-sim
+tools/setup.sh                                   # Python packages, robot model, world
+LM_MODE=smoke LM_QUIT_AFTER=8 tools/run_batch.sh  # quick check that the sensors work
+.venv/bin/python experiments/mission_test.py 1   # one full delivery
 ```
 
-Every experiment script also accepts `--skip-runs` to rebuild its table from the logged runs. Tested with Webots R2025a on macOS; batch runs use a windowless copy of Webots made by `tools/make_silent_webots.sh`.
+Webots runs in the background, so no window opens. Each script in `experiments/` makes one or two of the tables in `results/` and overwrites the old ones.
 
-```
-lastmeter/     robot I/O, odometry, ICP, planning, avoidance, vision, behaviours, mission
-controllers/   agv (the robot) and referee (ground truth, scene control, scoring data, video overlay)
-experiments/   one script per result table
-results/       tables and figures
-apriltag_test/ real-camera calibration and accuracy test scripts
-worlds/        generated world and AprilTag textures
-tools/         setup, world and tag generators, batch runner
-```
+| Folder | What is in it |
+|---|---|
+| `lastmeter/` | The robot's code. Start with `mission.py`. The `exp_*.py` files are the robot's side of the experiments |
+| `controllers/` | The Webots programs for the robot and the referee |
+| `experiments/` | Test scripts |
+| `results/` | Tables, plots and data |
+| `apriltag_test/` | Test for reading tags with a real camera (not done yet) |
+| `worlds/`, `tools/` | The arena, setup and helper scripts |
 
-## Third-party resources and AI use
+## What to keep in mind
 
-| Resource | Licence | Use |
-|---|---|---|
-| Webots R2025a (Cyberbotics) | Apache 2.0 | simulator |
-| Pioneer 3-AT PROTO and textures | Webots assets licence (use with Webots only) | robot model, downloaded by `tools/fetch_protos.sh`, not committed |
-| NumPy, SciPy, OpenCV, Matplotlib | BSD / Apache 2.0 | algorithms, AprilTag detection, plots |
-| Claude (Anthropic), AI coding assistant | — | drafted the code under the author's direction; all results were produced by running it |
+- The arena layout is our guess. The official drawing is not out yet; when it is, `lastmeter/arena.py` is the file to change.
+- Simulation is kinder than reality. Uneven floor, glare and motion blur are not modelled, so expect lower numbers on the real robot.
+- The video shows the version from November 2026. The robot has since learned to back away from boxes that come too close.
+
+## Credits
+
+Built by ZHANG Hongyang for team Last Meter.
+
+It uses [Webots](https://cyberbotics.com) (Apache 2.0), NumPy, SciPy, OpenCV and Matplotlib. The Pioneer 3-AT model comes from Webots under its [assets licence](https://cyberbotics.com/webots_assets_license); it is downloaded during setup and is not included here. We used Claude as a coding assistant.
